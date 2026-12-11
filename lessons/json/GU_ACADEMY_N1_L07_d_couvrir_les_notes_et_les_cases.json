@@ -1,0 +1,224 @@
+{
+  "id": "N1-L07",
+  "level": {
+    "id": "N1",
+    "name_fr": "Débutant",
+    "name_en": "Beginner"
+  },
+  "order": 7,
+  "title": {
+    "fr": "Découvrir les notes et les cases",
+    "en": "Discovering Notes and Frets"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Comprendre la relation entre les cases, les demi-tons et les noms de notes.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Chaque case fait monter la note d’un demi-ton. La 12e case correspond à l’octave de la corde à vide. Les notes naturelles sont Do, Ré, Mi, Fa, Sol, La et Si."
+    },
+    {
+      "title": "🖼 Les notes sur la corde de La",
+      "content": "<figure class=\"ill\"><svg viewBox=\"0 0 624 174\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><rect x=\"110\" y=\"10\" width=\"504\" height=\"130\" rx=\"4\" fill=\"#3b2418\" stroke=\"none\"/><line x1=\"110\" y1=\"10\" x2=\"110\" y2=\"140\" stroke=\"#ede6d6\" stroke-width=\"6\"/><line x1=\"152\" y1=\"10\" x2=\"152\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"194\" y1=\"10\" x2=\"194\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"236\" y1=\"10\" x2=\"236\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"278\" y1=\"10\" x2=\"278\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"320\" y1=\"10\" x2=\"320\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"362\" y1=\"10\" x2=\"362\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"404\" y1=\"10\" x2=\"404\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"446\" y1=\"10\" x2=\"446\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"488\" y1=\"10\" x2=\"488\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"530\" y1=\"10\" x2=\"530\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"572\" y1=\"10\" x2=\"572\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"614\" y1=\"10\" x2=\"614\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"102\" y1=\"15\" x2=\"614\" y2=\"15\" stroke=\"#d9d2c4\" stroke-width=\"1.0\"/><text x=\"96\" y=\"19\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Mi aigu (1)</text><line x1=\"102\" y1=\"39\" x2=\"614\" y2=\"39\" stroke=\"#d9d2c4\" stroke-width=\"1.5\"/><text x=\"96\" y=\"43\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Si (2)</text><line x1=\"102\" y1=\"63\" x2=\"614\" y2=\"63\" stroke=\"#d9d2c4\" stroke-width=\"2.0\"/><text x=\"96\" y=\"67\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Sol (3)</text><line x1=\"102\" y1=\"87\" x2=\"614\" y2=\"87\" stroke=\"#d9d2c4\" stroke-width=\"2.5\"/><text x=\"96\" y=\"91\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Ré (4)</text><line x1=\"102\" y1=\"111\" x2=\"614\" y2=\"111\" stroke=\"#d9d2c4\" stroke-width=\"3.0\"/><text x=\"96\" y=\"115\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">La (5)</text><line x1=\"102\" y1=\"135\" x2=\"614\" y2=\"135\" stroke=\"#d9d2c4\" stroke-width=\"3.5\"/><text x=\"96\" y=\"139\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Mi grave (6)</text><text x=\"108\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\"></text><text x=\"131.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 1</text><text x=\"173.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 2</text><text x=\"215.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 3</text><text x=\"257.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 4</text><text x=\"299.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 5</text><text x=\"341.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 6</text><text x=\"383.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 7</text><text x=\"425.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 8</text><text x=\"467.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 9</text><text x=\"509.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 10</text><text x=\"551.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 11</text><text x=\"593.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 12</text><circle cx=\"108\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">La</text><circle cx=\"173.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"173.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Si</text><circle cx=\"215.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"215.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Do</text><circle cx=\"299.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"299.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Ré</text><circle cx=\"383.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"383.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Mi</text><circle cx=\"425.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"425.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Fa</text><circle cx=\"509.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"509.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Sol</text><circle cx=\"593.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"593.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">La</text></svg></figure><figcaption>Entre deux notes voisines, il y a 2 cases, sauf entre Si et Do, et entre Mi et Fa, où il n’y en a qu’une. À la case 12, on retrouve la même note qu’à vide.</figcaption>"
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Sur la corde Mi grave, repère Mi à vide, Fa en case 1, Sol en case 3 et La en case 5. Observe que certaines notes sont séparées d’un ton et d’autres d’un demi-ton."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue lentement les notes de Mi à La sur la corde grave en nommant chaque case et chaque note."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue lentement les notes de Mi à La sur la corde grave en nommant chaque case et chaque note."
+    },
+    {
+      "id": "ex_b",
+      "title": "Le quiz du manche",
+      "instruction": "Dans l’onglet Outils, fais le quiz « Trouve la note sur le manche » jusqu’à atteindre une série de 10 bonnes réponses."
+    },
+    {
+      "id": "ex_c",
+      "title": "Les notes naturelles",
+      "instruction": "Sur la corde de La, joue et nomme à voix haute toutes les notes naturelles de la case 0 à la case 12 (La, Si, Do, Ré, Mi, Fa, Sol, La). Recommence sur la corde de Mi grave."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Que produit une case supplémentaire ?",
+      "answer": "Un demi-ton de plus."
+    },
+    {
+      "question": "Que trouve-t-on à la 12e case ?",
+      "answer": "La même note que la corde à vide, une octave plus haut."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Discovering Notes and Frets",
+      "objective": "Understand the relationship between frets, semitones and note names.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "Each fret raises the pitch by one semitone. The 12th fret produces the octave of the open string. The natural notes are C, D, E, F, G, A and B."
+        },
+        {
+          "title": "🖼 Notes on the A string",
+          "content": "<figure class=\"ill\"><svg viewBox=\"0 0 624 174\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><rect x=\"110\" y=\"10\" width=\"504\" height=\"130\" rx=\"4\" fill=\"#3b2418\" stroke=\"none\"/><line x1=\"110\" y1=\"10\" x2=\"110\" y2=\"140\" stroke=\"#ede6d6\" stroke-width=\"6\"/><line x1=\"152\" y1=\"10\" x2=\"152\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"194\" y1=\"10\" x2=\"194\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"236\" y1=\"10\" x2=\"236\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"278\" y1=\"10\" x2=\"278\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"320\" y1=\"10\" x2=\"320\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"362\" y1=\"10\" x2=\"362\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"404\" y1=\"10\" x2=\"404\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"446\" y1=\"10\" x2=\"446\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"488\" y1=\"10\" x2=\"488\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"530\" y1=\"10\" x2=\"530\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"572\" y1=\"10\" x2=\"572\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"614\" y1=\"10\" x2=\"614\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"102\" y1=\"15\" x2=\"614\" y2=\"15\" stroke=\"#d9d2c4\" stroke-width=\"1.0\"/><text x=\"96\" y=\"19\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">high E (1)</text><line x1=\"102\" y1=\"39\" x2=\"614\" y2=\"39\" stroke=\"#d9d2c4\" stroke-width=\"1.5\"/><text x=\"96\" y=\"43\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">B (2)</text><line x1=\"102\" y1=\"63\" x2=\"614\" y2=\"63\" stroke=\"#d9d2c4\" stroke-width=\"2.0\"/><text x=\"96\" y=\"67\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">G (3)</text><line x1=\"102\" y1=\"87\" x2=\"614\" y2=\"87\" stroke=\"#d9d2c4\" stroke-width=\"2.5\"/><text x=\"96\" y=\"91\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">D (4)</text><line x1=\"102\" y1=\"111\" x2=\"614\" y2=\"111\" stroke=\"#d9d2c4\" stroke-width=\"3.0\"/><text x=\"96\" y=\"115\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">A (5)</text><line x1=\"102\" y1=\"135\" x2=\"614\" y2=\"135\" stroke=\"#d9d2c4\" stroke-width=\"3.5\"/><text x=\"96\" y=\"139\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">low E (6)</text><text x=\"108\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\"></text><text x=\"131.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 1</text><text x=\"173.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 2</text><text x=\"215.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 3</text><text x=\"257.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 4</text><text x=\"299.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 5</text><text x=\"341.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 6</text><text x=\"383.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 7</text><text x=\"425.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 8</text><text x=\"467.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 9</text><text x=\"509.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 10</text><text x=\"551.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 11</text><text x=\"593.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 12</text><circle cx=\"108\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">A</text><circle cx=\"173.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"173.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">B</text><circle cx=\"215.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"215.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">C</text><circle cx=\"299.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"299.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">D</text><circle cx=\"383.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"383.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">E</text><circle cx=\"425.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"425.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">F</text><circle cx=\"509.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"509.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">G</text><circle cx=\"593.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"593.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">A</text></svg></figure><figcaption>Most natural notes are 2 frets apart, except B–C and E–F, which are only 1 fret apart. At fret 12 you get the same note as the open string.</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "On the low E string, locate open E, F at fret 1, G at fret 3 and A at fret 5. Notice that some notes are a whole tone apart and others are a semitone apart."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play the notes from E to A slowly on the low string, naming each fret and note as you go."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Slowly play the notes from E to A on the low string, naming each fret and each note."
+        },
+        {
+          "id": "ex_b",
+          "title": "Neck quiz",
+          "instruction": "In the Tools tab, play “Find the note on the neck” until you reach a streak of 10 correct answers."
+        },
+        {
+          "id": "ex_c",
+          "title": "Natural notes",
+          "instruction": "On the A string, play and say out loud every natural note from fret 0 to 12 (A, B, C, D, E, F, G, A). Repeat on the low E string."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What happens when you move up one fret?",
+          "answer": "The pitch rises by one semitone."
+        },
+        {
+          "question": "What do you find at the 12th fret?",
+          "answer": "The same note name as the open string, one octave higher."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Découvrir les notes et les cases",
+      "objective": "Comprendre la relation entre les cases, les demi-tons et les noms de notes.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Chaque case fait monter la note d’un demi-ton. La 12e case correspond à l’octave de la corde à vide. Les notes naturelles sont Do, Ré, Mi, Fa, Sol, La et Si."
+        },
+        {
+          "title": "🖼 Les notes sur la corde de La",
+          "content": "<figure class=\"ill\"><svg viewBox=\"0 0 624 174\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><rect x=\"110\" y=\"10\" width=\"504\" height=\"130\" rx=\"4\" fill=\"#3b2418\" stroke=\"none\"/><line x1=\"110\" y1=\"10\" x2=\"110\" y2=\"140\" stroke=\"#ede6d6\" stroke-width=\"6\"/><line x1=\"152\" y1=\"10\" x2=\"152\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"194\" y1=\"10\" x2=\"194\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"236\" y1=\"10\" x2=\"236\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"278\" y1=\"10\" x2=\"278\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"320\" y1=\"10\" x2=\"320\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"362\" y1=\"10\" x2=\"362\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"404\" y1=\"10\" x2=\"404\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"446\" y1=\"10\" x2=\"446\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"488\" y1=\"10\" x2=\"488\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"530\" y1=\"10\" x2=\"530\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"572\" y1=\"10\" x2=\"572\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"614\" y1=\"10\" x2=\"614\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"102\" y1=\"15\" x2=\"614\" y2=\"15\" stroke=\"#d9d2c4\" stroke-width=\"1.0\"/><text x=\"96\" y=\"19\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Mi aigu (1)</text><line x1=\"102\" y1=\"39\" x2=\"614\" y2=\"39\" stroke=\"#d9d2c4\" stroke-width=\"1.5\"/><text x=\"96\" y=\"43\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Si (2)</text><line x1=\"102\" y1=\"63\" x2=\"614\" y2=\"63\" stroke=\"#d9d2c4\" stroke-width=\"2.0\"/><text x=\"96\" y=\"67\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Sol (3)</text><line x1=\"102\" y1=\"87\" x2=\"614\" y2=\"87\" stroke=\"#d9d2c4\" stroke-width=\"2.5\"/><text x=\"96\" y=\"91\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Ré (4)</text><line x1=\"102\" y1=\"111\" x2=\"614\" y2=\"111\" stroke=\"#d9d2c4\" stroke-width=\"3.0\"/><text x=\"96\" y=\"115\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">La (5)</text><line x1=\"102\" y1=\"135\" x2=\"614\" y2=\"135\" stroke=\"#d9d2c4\" stroke-width=\"3.5\"/><text x=\"96\" y=\"139\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Mi grave (6)</text><text x=\"108\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\"></text><text x=\"131.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 1</text><text x=\"173.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 2</text><text x=\"215.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 3</text><text x=\"257.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 4</text><text x=\"299.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 5</text><text x=\"341.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 6</text><text x=\"383.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 7</text><text x=\"425.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 8</text><text x=\"467.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 9</text><text x=\"509.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 10</text><text x=\"551.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 11</text><text x=\"593.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 12</text><circle cx=\"108\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">La</text><circle cx=\"173.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"173.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Si</text><circle cx=\"215.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"215.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Do</text><circle cx=\"299.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"299.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Ré</text><circle cx=\"383.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"383.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Mi</text><circle cx=\"425.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"425.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Fa</text><circle cx=\"509.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"509.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Sol</text><circle cx=\"593.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"593.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">La</text></svg></figure><figcaption>Entre deux notes voisines, il y a 2 cases, sauf entre Si et Do, et entre Mi et Fa, où il n’y en a qu’une. À la case 12, on retrouve la même note qu’à vide.</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Sur la corde Mi grave, repère Mi à vide, Fa en case 1, Sol en case 3 et La en case 5. Observe que certaines notes sont séparées d’un ton et d’autres d’un demi-ton."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue lentement les notes de Mi à La sur la corde grave en nommant chaque case et chaque note."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue lentement les notes de Mi à La sur la corde grave en nommant chaque case et chaque note."
+        },
+        {
+          "id": "ex_b",
+          "title": "Le quiz du manche",
+          "instruction": "Dans l’onglet Outils, fais le quiz « Trouve la note sur le manche » jusqu’à atteindre une série de 10 bonnes réponses."
+        },
+        {
+          "id": "ex_c",
+          "title": "Les notes naturelles",
+          "instruction": "Sur la corde de La, joue et nomme à voix haute toutes les notes naturelles de la case 0 à la case 12 (La, Si, Do, Ré, Mi, Fa, Sol, La). Recommence sur la corde de Mi grave."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Que produit une case supplémentaire ?",
+          "answer": "Un demi-ton de plus."
+        },
+        {
+          "question": "Que trouve-t-on à la 12e case ?",
+          "answer": "La même note que la corde à vide, une octave plus haut."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  },
+  "translation_status": {
+    "fr": "source",
+    "en": "translated_level_1_v1"
+  }
+}

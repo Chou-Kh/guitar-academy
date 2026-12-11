@@ -1,0 +1,208 @@
+{
+  "id": "N4-L12",
+  "level": {
+    "id": "N4",
+    "name_fr": "Avancé",
+    "name_en": "Advanced"
+  },
+  "order": 12,
+  "title": {
+    "fr": "Projet musical final",
+    "en": "Final Musical Project"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 30,
+    "max": 50
+  },
+  "objective": "Préparer, interpréter et évaluer une pièce complète mobilisant les compétences des quatre niveaux.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Le projet final rassemble technique, rythme, harmonie, son et interprétation. Il doit être adapté à ton niveau réel et présenté dans une forme complète, même avec un arrangement simple."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Choisis un morceau ou compose une pièce courte. Prépare le tempo, la structure, les accords ou le riff, les transitions, le son et une méthode d’enregistrement. Répète par sections avant les prises complètes."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Enregistre une interprétation complète. Évalue la justesse, le rythme, la propreté, la cohérence du son et la continuité, puis réalise une seconde prise après corrections."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Enregistre une interprétation complète. Évalue la justesse, le rythme, la propreté, la cohérence du son et la continuité, puis réalise une seconde prise après corrections."
+    },
+    {
+      "id": "ex_b",
+      "title": "Écoute et contrôle",
+      "instruction": "Enregistre-toi si possible, puis écoute la régularité, la netteté des notes et les éventuels bruits parasites. Recommence à un tempo plus lent si nécessaire."
+    },
+    {
+      "id": "ex_c",
+      "title": "Mémorisation",
+      "instruction": "Explique à voix haute le principe de la leçon et rejoue l’exercice sans regarder la fiche."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quels aspects doivent être évalués dans le projet ?",
+      "answer": "Rythme, précision, technique, harmonie, son et interprétation."
+    },
+    {
+      "question": "Pourquoi enregistrer une seconde prise ?",
+      "answer": "Pour appliquer les corrections identifiées lors de l'écoute."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Final Musical Project",
+      "objective": "Prepare, perform and evaluate a complete piece using skills from all four levels.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "The final project brings together technique, rhythm, harmony, tone and performance. It should suit your actual level and be presented in a complete form, even with a simple arrangement."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Choose a song or compose a short piece. Prepare the tempo, structure, chords or riff, transitions, tone and a recording method. Rehearse section by section before making complete takes."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Record a complete performance. Evaluate accuracy, rhythm, clarity, tonal consistency and continuity, then make a second take after applying corrections."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Record a complete performance. Evaluate accuracy, rhythm, clarity, tonal consistency and continuity, then make a second take after applying corrections."
+        },
+        {
+          "id": "ex_b",
+          "title": "Listen and check",
+          "instruction": "Record yourself if possible, then listen for evenness, clear notes and any unwanted noise. Start again at a slower tempo if necessary."
+        },
+        {
+          "id": "ex_c",
+          "title": "Recall",
+          "instruction": "Explain the main principle of the lesson aloud, then repeat the exercise without looking at the lesson sheet."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Which aspects should be evaluated in the project?",
+          "answer": "Rhythm, accuracy, technique, harmony, tone and performance."
+        },
+        {
+          "question": "Why record a second take?",
+          "answer": "To apply the corrections identified while listening back."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Projet musical final",
+      "objective": "Préparer, interpréter et évaluer une pièce complète mobilisant les compétences des quatre niveaux.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Le projet final rassemble technique, rythme, harmonie, son et interprétation. Il doit être adapté à ton niveau réel et présenté dans une forme complète, même avec un arrangement simple."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Choisis un morceau ou compose une pièce courte. Prépare le tempo, la structure, les accords ou le riff, les transitions, le son et une méthode d’enregistrement. Répète par sections avant les prises complètes."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Enregistre une interprétation complète. Évalue la justesse, le rythme, la propreté, la cohérence du son et la continuité, puis réalise une seconde prise après corrections."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Enregistre une interprétation complète. Évalue la justesse, le rythme, la propreté, la cohérence du son et la continuité, puis réalise une seconde prise après corrections."
+        },
+        {
+          "id": "ex_b",
+          "title": "Écoute et contrôle",
+          "instruction": "Enregistre-toi si possible, puis écoute la régularité, la netteté des notes et les éventuels bruits parasites. Recommence à un tempo plus lent si nécessaire."
+        },
+        {
+          "id": "ex_c",
+          "title": "Mémorisation",
+          "instruction": "Explique à voix haute le principe de la leçon et rejoue l’exercice sans regarder la fiche."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quels aspects doivent être évalués dans le projet ?",
+          "answer": "Rythme, précision, technique, harmonie, son et interprétation."
+        },
+        {
+          "question": "Pourquoi enregistrer une seconde prise ?",
+          "answer": "Pour appliquer les corrections identifiées lors de l'écoute."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

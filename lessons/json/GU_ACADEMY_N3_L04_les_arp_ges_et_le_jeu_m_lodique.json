@@ -1,0 +1,208 @@
+{
+  "id": "N3-L04",
+  "level": {
+    "id": "N3",
+    "name_fr": "Intermédiaire",
+    "name_en": "Intermediate"
+  },
+  "order": 4,
+  "title": {
+    "fr": "Les arpèges et le jeu mélodique",
+    "en": "Arpeggios and Melodic Playing"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Jouer les notes d’un accord séparément et utiliser les arpèges dans les solos.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Un arpège déroule les notes d’un accord au lieu de les jouer simultanément. Il permet de faire entendre l’harmonie dans une ligne mélodique."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Travaille les arpèges majeurs, mineurs et de septième sur trois cordes. Utilise un doigt par note lorsque c’est confortable et relie les formes aux accords voisins."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue l’arpège de La mineur sur une octave, puis crée une phrase qui cible la tierce et la fondamentale."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue l’arpège de La mineur sur une octave, puis crée une phrase qui cible la tierce et la fondamentale."
+    },
+    {
+      "id": "ex_b",
+      "title": "Arpèges sur la grille",
+      "instruction": "Sur La m – Fa – Do – Sol, joue uniquement les 3 notes de chaque accord, une mesure par accord, à 70 BPM."
+    },
+    {
+      "id": "ex_c",
+      "title": "Viser la tierce",
+      "instruction": "Improvise sur la même grille, mais fais tomber la première note de chaque mesure sur la tierce de l’accord. Enregistre-toi et vérifie que les changements s’entendent."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quelle différence entre un accord plaqué et un arpège ?",
+      "answer": "Les notes sont jouées ensemble dans l’accord, séparément dans l’arpège."
+    },
+    {
+      "question": "Quelles notes composent un arpège de triade ?",
+      "answer": "Fondamentale, tierce et quinte."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Arpeggios and Melodic Playing",
+      "objective": "Play chord notes separately and use arpeggios in solos.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "An arpeggio plays the notes of a chord one at a time instead of simultaneously. It makes the harmony audible within a melodic line."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Practise major, minor and seventh arpeggios on three strings. Use one finger per note where comfortable and connect the shapes to neighbouring chords."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play an A minor arpeggio over one octave, then create a phrase that targets the third and the root."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play an A minor arpeggio over one octave, then create a phrase that targets the third and the root."
+        },
+        {
+          "id": "ex_b",
+          "title": "Arpeggios over changes",
+          "instruction": "Over Am – F – C – G, play only the 3 notes of each chord, one bar per chord, at 70 BPM."
+        },
+        {
+          "id": "ex_c",
+          "title": "Target the third",
+          "instruction": "Improvise over the same progression, landing the first note of each bar on the chord’s third. Record yourself and check that you can hear the changes."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What is the difference between a block chord and an arpeggio?",
+          "answer": "The notes are played together in a chord and separately in an arpeggio."
+        },
+        {
+          "question": "Which notes make up a triad arpeggio?",
+          "answer": "Root, third and fifth."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Les arpèges et le jeu mélodique",
+      "objective": "Jouer les notes d’un accord séparément et utiliser les arpèges dans les solos.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Un arpège déroule les notes d’un accord au lieu de les jouer simultanément. Il permet de faire entendre l’harmonie dans une ligne mélodique."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Travaille les arpèges majeurs, mineurs et de septième sur trois cordes. Utilise un doigt par note lorsque c’est confortable et relie les formes aux accords voisins."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue l’arpège de La mineur sur une octave, puis crée une phrase qui cible la tierce et la fondamentale."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue l’arpège de La mineur sur une octave, puis crée une phrase qui cible la tierce et la fondamentale."
+        },
+        {
+          "id": "ex_b",
+          "title": "Arpèges sur la grille",
+          "instruction": "Sur La m – Fa – Do – Sol, joue uniquement les 3 notes de chaque accord, une mesure par accord, à 70 BPM."
+        },
+        {
+          "id": "ex_c",
+          "title": "Viser la tierce",
+          "instruction": "Improvise sur la même grille, mais fais tomber la première note de chaque mesure sur la tierce de l’accord. Enregistre-toi et vérifie que les changements s’entendent."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quelle différence entre un accord plaqué et un arpège ?",
+          "answer": "Les notes sont jouées ensemble dans l’accord, séparément dans l’arpège."
+        },
+        {
+          "question": "Quelles notes composent un arpège de triade ?",
+          "answer": "Fondamentale, tierce et quinte."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

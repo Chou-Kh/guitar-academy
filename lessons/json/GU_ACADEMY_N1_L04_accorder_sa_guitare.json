@@ -1,0 +1,224 @@
+{
+  "id": "N1-L04",
+  "level": {
+    "id": "N1",
+    "name_fr": "Débutant",
+    "name_en": "Beginner"
+  },
+  "order": 4,
+  "title": {
+    "fr": "Accorder sa guitare",
+    "en": "Tuning Your Guitar"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Accorder les six cordes avec un accordeur et contrôler la stabilité de l’accordage.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Un accordeur indique si la note est trop basse ou trop haute. Tourne la mécanique par petits mouvements et vérifie à nouveau la note après chaque correction."
+    },
+    {
+      "title": "🖼 La méthode de la 5e case",
+      "content": "<figure class=\"ill\"><svg viewBox=\"0 0 420 174\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><rect x=\"110\" y=\"10\" width=\"300\" height=\"130\" rx=\"4\" fill=\"#3b2418\" stroke=\"none\"/><line x1=\"110\" y1=\"10\" x2=\"110\" y2=\"140\" stroke=\"#ede6d6\" stroke-width=\"6\"/><line x1=\"170\" y1=\"10\" x2=\"170\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"230\" y1=\"10\" x2=\"230\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"290\" y1=\"10\" x2=\"290\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"350\" y1=\"10\" x2=\"350\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"410\" y1=\"10\" x2=\"410\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"102\" y1=\"15\" x2=\"410\" y2=\"15\" stroke=\"#d9d2c4\" stroke-width=\"1.0\"/><text x=\"96\" y=\"19\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Mi aigu (1)</text><line x1=\"102\" y1=\"39\" x2=\"410\" y2=\"39\" stroke=\"#d9d2c4\" stroke-width=\"1.5\"/><text x=\"96\" y=\"43\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Si (2)</text><line x1=\"102\" y1=\"63\" x2=\"410\" y2=\"63\" stroke=\"#d9d2c4\" stroke-width=\"2.0\"/><text x=\"96\" y=\"67\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Sol (3)</text><line x1=\"102\" y1=\"87\" x2=\"410\" y2=\"87\" stroke=\"#d9d2c4\" stroke-width=\"2.5\"/><text x=\"96\" y=\"91\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Ré (4)</text><line x1=\"102\" y1=\"111\" x2=\"410\" y2=\"111\" stroke=\"#d9d2c4\" stroke-width=\"3.0\"/><text x=\"96\" y=\"115\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">La (5)</text><line x1=\"102\" y1=\"135\" x2=\"410\" y2=\"135\" stroke=\"#d9d2c4\" stroke-width=\"3.5\"/><text x=\"96\" y=\"139\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Mi grave (6)</text><text x=\"108\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\"></text><text x=\"140.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 1</text><text x=\"200.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 2</text><text x=\"260.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 3</text><text x=\"320.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 4</text><text x=\"380.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 5</text><circle cx=\"380.0\" cy=\"135\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"380.0\" y=\"139\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">La</text><circle cx=\"108\" cy=\"111\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"108\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">La</text><circle cx=\"380.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"380.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Ré</text><circle cx=\"108\" cy=\"87\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"108\" y=\"91\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Ré</text><circle cx=\"380.0\" cy=\"87\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"380.0\" y=\"91\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Sol</text><circle cx=\"108\" cy=\"63\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"108\" y=\"67\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Sol</text><circle cx=\"320.0\" cy=\"63\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"320.0\" y=\"67\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Si</text><circle cx=\"108\" cy=\"39\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"108\" y=\"43\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Si</text><circle cx=\"380.0\" cy=\"39\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"380.0\" y=\"43\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Mi</text><circle cx=\"108\" cy=\"15\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"108\" y=\"19\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Mi</text></svg></figure><figcaption>Appuie sur la case 5 d’une corde (bleu) : la note doit sonner exactement comme la corde suivante jouée à vide (violet). Seule exception : sur la corde de Sol, on appuie sur la case 4.</figcaption>"
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Accorde en E–A–D–G–B–E. Pince une seule corde à la fois, laisse la note sonner et ajuste doucement. Évite de tendre brusquement une corde déjà trop aiguë."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Accorde les six cordes avec un accordeur chromatique. Rejoue chaque corde après avoir terminé pour vérifier l’ensemble."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Accorde les six cordes avec un accordeur chromatique. Rejoue chaque corde après avoir terminé pour vérifier l’ensemble."
+    },
+    {
+      "id": "ex_b",
+      "title": "Accordage chronométré",
+      "instruction": "Désaccorde légèrement deux cordes, puis réaccorde toute la guitare avec l’accordeur de l’onglet Outils. Note ton temps et essaie de passer sous 2 minutes."
+    },
+    {
+      "id": "ex_c",
+      "title": "Accorder à l’oreille",
+      "instruction": "Une fois la corde de Mi grave juste, accorde les autres à l’oreille avec la méthode de la 5e case (4e case pour le Si), puis contrôle avec l’accordeur."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quel accordage standard utilise six cordes ?",
+      "answer": "E–A–D–G–B–E."
+    },
+    {
+      "question": "Pourquoi accorder par petits mouvements ?",
+      "answer": "Pour éviter les corrections excessives et limiter le risque de casser une corde."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Tuning Your Guitar",
+      "objective": "Tune all six strings with a tuner and check that the tuning is stable.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "A tuner indicates whether a note is too low or too high. Turn the tuning machine in small movements and check the note again after each adjustment."
+        },
+        {
+          "title": "🖼 The 5th-fret method",
+          "content": "<figure class=\"ill\"><svg viewBox=\"0 0 420 174\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><rect x=\"110\" y=\"10\" width=\"300\" height=\"130\" rx=\"4\" fill=\"#3b2418\" stroke=\"none\"/><line x1=\"110\" y1=\"10\" x2=\"110\" y2=\"140\" stroke=\"#ede6d6\" stroke-width=\"6\"/><line x1=\"170\" y1=\"10\" x2=\"170\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"230\" y1=\"10\" x2=\"230\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"290\" y1=\"10\" x2=\"290\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"350\" y1=\"10\" x2=\"350\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"410\" y1=\"10\" x2=\"410\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"102\" y1=\"15\" x2=\"410\" y2=\"15\" stroke=\"#d9d2c4\" stroke-width=\"1.0\"/><text x=\"96\" y=\"19\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">high E (1)</text><line x1=\"102\" y1=\"39\" x2=\"410\" y2=\"39\" stroke=\"#d9d2c4\" stroke-width=\"1.5\"/><text x=\"96\" y=\"43\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">B (2)</text><line x1=\"102\" y1=\"63\" x2=\"410\" y2=\"63\" stroke=\"#d9d2c4\" stroke-width=\"2.0\"/><text x=\"96\" y=\"67\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">G (3)</text><line x1=\"102\" y1=\"87\" x2=\"410\" y2=\"87\" stroke=\"#d9d2c4\" stroke-width=\"2.5\"/><text x=\"96\" y=\"91\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">D (4)</text><line x1=\"102\" y1=\"111\" x2=\"410\" y2=\"111\" stroke=\"#d9d2c4\" stroke-width=\"3.0\"/><text x=\"96\" y=\"115\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">A (5)</text><line x1=\"102\" y1=\"135\" x2=\"410\" y2=\"135\" stroke=\"#d9d2c4\" stroke-width=\"3.5\"/><text x=\"96\" y=\"139\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">low E (6)</text><text x=\"108\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\"></text><text x=\"140.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 1</text><text x=\"200.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 2</text><text x=\"260.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 3</text><text x=\"320.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 4</text><text x=\"380.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 5</text><circle cx=\"380.0\" cy=\"135\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"380.0\" y=\"139\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">A</text><circle cx=\"108\" cy=\"111\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"108\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">A</text><circle cx=\"380.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"380.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">D</text><circle cx=\"108\" cy=\"87\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"108\" y=\"91\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">D</text><circle cx=\"380.0\" cy=\"87\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"380.0\" y=\"91\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">G</text><circle cx=\"108\" cy=\"63\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"108\" y=\"67\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">G</text><circle cx=\"320.0\" cy=\"63\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"320.0\" y=\"67\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">B</text><circle cx=\"108\" cy=\"39\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"108\" y=\"43\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">B</text><circle cx=\"380.0\" cy=\"39\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"380.0\" y=\"43\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">E</text><circle cx=\"108\" cy=\"15\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"108\" y=\"19\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">E</text></svg></figure><figcaption>Press fret 5 on one string (blue): it should sound exactly like the next string played open (purple). Only exception: on the G string, press fret 4.</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Tune to E–A–D–G–B–E. Pluck one string at a time, let the note ring and adjust gently. Avoid tightening a string abruptly when it is already too sharp."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Tune all six strings with a chromatic tuner. Play each string again when you have finished to check the overall tuning."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Tune all six strings with a chromatic tuner. When you have finished, play each string again to check the tuning as a whole."
+        },
+        {
+          "id": "ex_b",
+          "title": "Timed tuning",
+          "instruction": "Slightly detune two strings, then retune the whole guitar with the tuner in the Tools tab. Time yourself and aim for under 2 minutes."
+        },
+        {
+          "id": "ex_c",
+          "title": "Tune by ear",
+          "instruction": "Once the low E is in tune, tune the others by ear using the 5th-fret method (4th fret for the B string), then check with the tuner."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What is the standard tuning for a six-string guitar?",
+          "answer": "E–A–D–G–B–E."
+        },
+        {
+          "question": "Why should you tune using small movements?",
+          "answer": "To avoid overshooting the target pitch and reduce the risk of breaking a string."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Accorder sa guitare",
+      "objective": "Accorder les six cordes avec un accordeur et contrôler la stabilité de l’accordage.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Un accordeur indique si la note est trop basse ou trop haute. Tourne la mécanique par petits mouvements et vérifie à nouveau la note après chaque correction."
+        },
+        {
+          "title": "🖼 La méthode de la 5e case",
+          "content": "<figure class=\"ill\"><svg viewBox=\"0 0 420 174\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><rect x=\"110\" y=\"10\" width=\"300\" height=\"130\" rx=\"4\" fill=\"#3b2418\" stroke=\"none\"/><line x1=\"110\" y1=\"10\" x2=\"110\" y2=\"140\" stroke=\"#ede6d6\" stroke-width=\"6\"/><line x1=\"170\" y1=\"10\" x2=\"170\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"230\" y1=\"10\" x2=\"230\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"290\" y1=\"10\" x2=\"290\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"350\" y1=\"10\" x2=\"350\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"410\" y1=\"10\" x2=\"410\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"102\" y1=\"15\" x2=\"410\" y2=\"15\" stroke=\"#d9d2c4\" stroke-width=\"1.0\"/><text x=\"96\" y=\"19\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Mi aigu (1)</text><line x1=\"102\" y1=\"39\" x2=\"410\" y2=\"39\" stroke=\"#d9d2c4\" stroke-width=\"1.5\"/><text x=\"96\" y=\"43\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Si (2)</text><line x1=\"102\" y1=\"63\" x2=\"410\" y2=\"63\" stroke=\"#d9d2c4\" stroke-width=\"2.0\"/><text x=\"96\" y=\"67\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Sol (3)</text><line x1=\"102\" y1=\"87\" x2=\"410\" y2=\"87\" stroke=\"#d9d2c4\" stroke-width=\"2.5\"/><text x=\"96\" y=\"91\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Ré (4)</text><line x1=\"102\" y1=\"111\" x2=\"410\" y2=\"111\" stroke=\"#d9d2c4\" stroke-width=\"3.0\"/><text x=\"96\" y=\"115\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">La (5)</text><line x1=\"102\" y1=\"135\" x2=\"410\" y2=\"135\" stroke=\"#d9d2c4\" stroke-width=\"3.5\"/><text x=\"96\" y=\"139\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Mi grave (6)</text><text x=\"108\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\"></text><text x=\"140.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 1</text><text x=\"200.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 2</text><text x=\"260.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 3</text><text x=\"320.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 4</text><text x=\"380.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 5</text><circle cx=\"380.0\" cy=\"135\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"380.0\" y=\"139\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">La</text><circle cx=\"108\" cy=\"111\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"108\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">La</text><circle cx=\"380.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"380.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Ré</text><circle cx=\"108\" cy=\"87\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"108\" y=\"91\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Ré</text><circle cx=\"380.0\" cy=\"87\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"380.0\" y=\"91\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Sol</text><circle cx=\"108\" cy=\"63\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"108\" y=\"67\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Sol</text><circle cx=\"320.0\" cy=\"63\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"320.0\" y=\"67\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Si</text><circle cx=\"108\" cy=\"39\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"108\" y=\"43\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Si</text><circle cx=\"380.0\" cy=\"39\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"380.0\" y=\"43\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Mi</text><circle cx=\"108\" cy=\"15\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"108\" y=\"19\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">Mi</text></svg></figure><figcaption>Appuie sur la case 5 d’une corde (bleu) : la note doit sonner exactement comme la corde suivante jouée à vide (violet). Seule exception : sur la corde de Sol, on appuie sur la case 4.</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Accorde en E–A–D–G–B–E. Pince une seule corde à la fois, laisse la note sonner et ajuste doucement. Évite de tendre brusquement une corde déjà trop aiguë."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Accorde les six cordes avec un accordeur chromatique. Rejoue chaque corde après avoir terminé pour vérifier l’ensemble."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Accorde les six cordes avec un accordeur chromatique. Rejoue chaque corde après avoir terminé pour vérifier l’ensemble."
+        },
+        {
+          "id": "ex_b",
+          "title": "Accordage chronométré",
+          "instruction": "Désaccorde légèrement deux cordes, puis réaccorde toute la guitare avec l’accordeur de l’onglet Outils. Note ton temps et essaie de passer sous 2 minutes."
+        },
+        {
+          "id": "ex_c",
+          "title": "Accorder à l’oreille",
+          "instruction": "Une fois la corde de Mi grave juste, accorde les autres à l’oreille avec la méthode de la 5e case (4e case pour le Si), puis contrôle avec l’accordeur."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quel accordage standard utilise six cordes ?",
+          "answer": "E–A–D–G–B–E."
+        },
+        {
+          "question": "Pourquoi accorder par petits mouvements ?",
+          "answer": "Pour éviter les corrections excessives et limiter le risque de casser une corde."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  },
+  "translation_status": {
+    "fr": "source",
+    "en": "translated_level_1_v1"
+  }
+}

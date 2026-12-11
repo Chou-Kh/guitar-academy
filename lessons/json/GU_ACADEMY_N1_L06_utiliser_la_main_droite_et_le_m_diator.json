@@ -1,0 +1,224 @@
+{
+  "id": "N1-L06",
+  "level": {
+    "id": "N1",
+    "name_fr": "Débutant",
+    "name_en": "Beginner"
+  },
+  "order": 6,
+  "title": {
+    "fr": "Utiliser la main droite et le médiator",
+    "en": "Using Your Picking Hand and Pick"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Tenir le médiator souplement et attaquer les cordes avec régularité.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "La main droite détermine l’attaque, la dynamique et une grande part de la précision rythmique. Le médiator est tenu entre le pouce et l’index, avec une petite pointe exposée."
+    },
+    {
+      "title": "🖼 L’aller-retour du médiator",
+      "content": "<figure class=\"ill\"><svg viewBox=\"0 0 460 130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><text x=\"30\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">1</text><path d=\"M30 45 L30 95 M23 85 L30 95 L37 85\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><text x=\"85\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">et</text><path d=\"M85 95 L85 45 M78 55 L85 45 L92 55\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"3\"/><text x=\"140\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">2</text><path d=\"M140 45 L140 95 M133 85 L140 95 L147 85\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><text x=\"195\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">et</text><path d=\"M195 95 L195 45 M188 55 L195 45 L202 55\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"3\"/><text x=\"250\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">3</text><path d=\"M250 45 L250 95 M243 85 L250 95 L257 85\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><text x=\"305\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">et</text><path d=\"M305 95 L305 45 M298 55 L305 45 L312 55\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"3\"/><text x=\"360\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">4</text><path d=\"M360 45 L360 95 M353 85 L360 95 L367 85\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><text x=\"415\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">et</text><path d=\"M415 95 L415 45 M408 55 L415 45 L422 55\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"3\"/><text x=\"230\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">↓ vers le bas   ↑ vers le haut</text></svg></figure><figcaption>Le médiator descend sur le temps (« 1, 2, 3, 4 ») et remonte entre les temps (« et »). Les deux sens doivent sonner aussi fort.</figcaption>"
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Garde le poignet souple. Commence par des coups vers le bas sur une corde, puis alterne bas et haut. Attaque près de la zone entre micros manche et chevalet, sans geste ample."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Sur une corde à vide, joue huit coups vers le bas puis huit coups alternés à tempo lent."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Sur une corde à vide, joue huit coups vers le bas puis huit coups alternés à tempo lent."
+    },
+    {
+      "id": "ex_b",
+      "title": "Aller-retour régulier",
+      "instruction": "Sur la corde de Mi grave à vide, alterne médiator vers le bas et vers le haut au métronome à 70 BPM, 2 notes par temps. Le volume doit être identique dans les deux sens."
+    },
+    {
+      "id": "ex_c",
+      "title": "Changer de corde",
+      "instruction": "Joue 4 allers-retours sur chaque corde, de la plus grave à la plus aiguë puis retour, sans regarder ta main droite. Ralentis dès qu’une autre corde sonne par erreur."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quel mouvement permet le jeu alterné ?",
+      "answer": "Un coup vers le bas puis un coup vers le haut."
+    },
+    {
+      "question": "Comment tenir le médiator ?",
+      "answer": "Souplement entre le pouce et l’index."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Using Your Picking Hand and Pick",
+      "objective": "Hold the pick comfortably and strike the strings consistently.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "The picking hand determines the attack, dynamics and much of your rhythmic accuracy. Hold the pick between your thumb and index finger, with only a small tip exposed."
+        },
+        {
+          "title": "🖼 Alternate picking",
+          "content": "<figure class=\"ill\"><svg viewBox=\"0 0 460 130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><text x=\"30\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">1</text><path d=\"M30 45 L30 95 M23 85 L30 95 L37 85\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><text x=\"85\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">and</text><path d=\"M85 95 L85 45 M78 55 L85 45 L92 55\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"3\"/><text x=\"140\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">2</text><path d=\"M140 45 L140 95 M133 85 L140 95 L147 85\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><text x=\"195\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">and</text><path d=\"M195 95 L195 45 M188 55 L195 45 L202 55\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"3\"/><text x=\"250\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">3</text><path d=\"M250 45 L250 95 M243 85 L250 95 L257 85\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><text x=\"305\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">and</text><path d=\"M305 95 L305 45 M298 55 L305 45 L312 55\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"3\"/><text x=\"360\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">4</text><path d=\"M360 45 L360 95 M353 85 L360 95 L367 85\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><text x=\"415\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">and</text><path d=\"M415 95 L415 45 M408 55 L415 45 L422 55\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"3\"/><text x=\"230\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">↓ down   ↑ up</text></svg></figure><figcaption>The pick goes down on the beat (“1, 2, 3, 4”) and up between beats (“and”). Both directions should sound equally loud.</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Keep your wrist relaxed. Start with downstrokes on one string, then alternate downstrokes and upstrokes. Pick near the area between the neck and bridge pickups, using a small movement."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "On an open string, play eight downstrokes followed by eight alternate-picked strokes at a slow tempo."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "On an open string, play eight downstrokes followed by eight alternate-picked strokes at a slow tempo."
+        },
+        {
+          "id": "ex_b",
+          "title": "Even alternate picking",
+          "instruction": "On the open low E, alternate down and up strokes with the metronome at 70 BPM, 2 notes per beat. Both directions should sound equally loud."
+        },
+        {
+          "id": "ex_c",
+          "title": "String crossing",
+          "instruction": "Play 4 down-up strokes on each string, low to high and back, without looking at your picking hand. Slow down as soon as another string rings by mistake."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Which movement creates alternate picking?",
+          "answer": "One downstroke followed by one upstroke."
+        },
+        {
+          "question": "How should you hold the pick?",
+          "answer": "Loosely between your thumb and index finger."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Utiliser la main droite et le médiator",
+      "objective": "Tenir le médiator souplement et attaquer les cordes avec régularité.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "La main droite détermine l’attaque, la dynamique et une grande part de la précision rythmique. Le médiator est tenu entre le pouce et l’index, avec une petite pointe exposée."
+        },
+        {
+          "title": "🖼 L’aller-retour du médiator",
+          "content": "<figure class=\"ill\"><svg viewBox=\"0 0 460 130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><text x=\"30\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">1</text><path d=\"M30 45 L30 95 M23 85 L30 95 L37 85\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><text x=\"85\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">et</text><path d=\"M85 95 L85 45 M78 55 L85 45 L92 55\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"3\"/><text x=\"140\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">2</text><path d=\"M140 45 L140 95 M133 85 L140 95 L147 85\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><text x=\"195\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">et</text><path d=\"M195 95 L195 45 M188 55 L195 45 L202 55\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"3\"/><text x=\"250\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">3</text><path d=\"M250 45 L250 95 M243 85 L250 95 L257 85\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><text x=\"305\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">et</text><path d=\"M305 95 L305 45 M298 55 L305 45 L312 55\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"3\"/><text x=\"360\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">4</text><path d=\"M360 45 L360 95 M353 85 L360 95 L367 85\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><text x=\"415\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">et</text><path d=\"M415 95 L415 45 M408 55 L415 45 L422 55\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"3\"/><text x=\"230\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">↓ vers le bas   ↑ vers le haut</text></svg></figure><figcaption>Le médiator descend sur le temps (« 1, 2, 3, 4 ») et remonte entre les temps (« et »). Les deux sens doivent sonner aussi fort.</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Garde le poignet souple. Commence par des coups vers le bas sur une corde, puis alterne bas et haut. Attaque près de la zone entre micros manche et chevalet, sans geste ample."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Sur une corde à vide, joue huit coups vers le bas puis huit coups alternés à tempo lent."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Sur une corde à vide, joue huit coups vers le bas puis huit coups alternés à tempo lent."
+        },
+        {
+          "id": "ex_b",
+          "title": "Aller-retour régulier",
+          "instruction": "Sur la corde de Mi grave à vide, alterne médiator vers le bas et vers le haut au métronome à 70 BPM, 2 notes par temps. Le volume doit être identique dans les deux sens."
+        },
+        {
+          "id": "ex_c",
+          "title": "Changer de corde",
+          "instruction": "Joue 4 allers-retours sur chaque corde, de la plus grave à la plus aiguë puis retour, sans regarder ta main droite. Ralentis dès qu’une autre corde sonne par erreur."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quel mouvement permet le jeu alterné ?",
+          "answer": "Un coup vers le bas puis un coup vers le haut."
+        },
+        {
+          "question": "Comment tenir le médiator ?",
+          "answer": "Souplement entre le pouce et l’index."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  },
+  "translation_status": {
+    "fr": "source",
+    "en": "translated_level_1_v1"
+  }
+}

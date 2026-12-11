@@ -1,0 +1,208 @@
+{
+  "id": "N4-L10",
+  "level": {
+    "id": "N4",
+    "name_fr": "Avancé",
+    "name_en": "Advanced"
+  },
+  "order": 10,
+  "title": {
+    "fr": "Composition et arrangement de parties de guitare",
+    "en": "Composing and Arranging Guitar Parts"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 30,
+    "max": 50
+  },
+  "objective": "Composer une partie cohérente en choisissant registre, texture, rythme et rôle dans l’arrangement.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Une partie de guitare peut être un riff, un accompagnement en accords, une nappe, une ligne mélodique ou un contrechant. Le choix dépend de l’espace disponible et de la fonction de la section."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Définis le rôle de la guitare dans chaque section. Alterne densité et espace, varie les registres et évite de doubler systématiquement la basse ou la voix."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Écris une partie de guitare pour couplet et refrain en différenciant clairement les textures et les dynamiques."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Écris une partie de guitare pour couplet et refrain en différenciant clairement les textures et les dynamiques."
+    },
+    {
+      "id": "ex_b",
+      "title": "Écoute et contrôle",
+      "instruction": "Enregistre-toi si possible, puis écoute la régularité, la netteté des notes et les éventuels bruits parasites. Recommence à un tempo plus lent si nécessaire."
+    },
+    {
+      "id": "ex_c",
+      "title": "Mémorisation",
+      "instruction": "Explique à voix haute le principe de la leçon et rejoue l’exercice sans regarder la fiche."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quels paramètres distinguent deux arrangements de guitare ?",
+      "answer": "Le registre, le rythme, la densité, le timbre et le rôle musical."
+    },
+    {
+      "question": "Pourquoi laisser de l’espace ?",
+      "answer": "Pour clarifier l’arrangement et mettre en valeur les autres éléments."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Composing and Arranging Guitar Parts",
+      "objective": "Compose a coherent part by choosing register, texture, rhythm and role within the arrangement.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "A guitar part can be a riff, chord accompaniment, sustained texture, melodic line or countermelody. The choice depends on the available space and the function of the section."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Define the guitar's role in each section. Alternate density and space, vary the registers and avoid automatically doubling the bass or vocals."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Write a guitar part for a verse and chorus, clearly differentiating the textures and dynamics."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Write a guitar part for a verse and chorus, clearly differentiating the textures and dynamics."
+        },
+        {
+          "id": "ex_b",
+          "title": "Listen and check",
+          "instruction": "Record yourself if possible, then listen for evenness, clear notes and any unwanted noise. Start again at a slower tempo if necessary."
+        },
+        {
+          "id": "ex_c",
+          "title": "Recall",
+          "instruction": "Explain the main principle of the lesson aloud, then repeat the exercise without looking at the lesson sheet."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Which parameters distinguish two guitar arrangements?",
+          "answer": "Register, rhythm, density, tone and musical role."
+        },
+        {
+          "question": "Why leave space?",
+          "answer": "To clarify the arrangement and bring out the other elements."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Composition et arrangement de parties de guitare",
+      "objective": "Composer une partie cohérente en choisissant registre, texture, rythme et rôle dans l’arrangement.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Une partie de guitare peut être un riff, un accompagnement en accords, une nappe, une ligne mélodique ou un contrechant. Le choix dépend de l’espace disponible et de la fonction de la section."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Définis le rôle de la guitare dans chaque section. Alterne densité et espace, varie les registres et évite de doubler systématiquement la basse ou la voix."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Écris une partie de guitare pour couplet et refrain en différenciant clairement les textures et les dynamiques."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Écris une partie de guitare pour couplet et refrain en différenciant clairement les textures et les dynamiques."
+        },
+        {
+          "id": "ex_b",
+          "title": "Écoute et contrôle",
+          "instruction": "Enregistre-toi si possible, puis écoute la régularité, la netteté des notes et les éventuels bruits parasites. Recommence à un tempo plus lent si nécessaire."
+        },
+        {
+          "id": "ex_c",
+          "title": "Mémorisation",
+          "instruction": "Explique à voix haute le principe de la leçon et rejoue l’exercice sans regarder la fiche."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quels paramètres distinguent deux arrangements de guitare ?",
+          "answer": "Le registre, le rythme, la densité, le timbre et le rôle musical."
+        },
+        {
+          "question": "Pourquoi laisser de l’espace ?",
+          "answer": "Pour clarifier l’arrangement et mettre en valeur les autres éléments."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

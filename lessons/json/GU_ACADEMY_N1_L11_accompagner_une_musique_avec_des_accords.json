@@ -1,0 +1,212 @@
+{
+  "id": "N1-L11",
+  "level": {
+    "id": "N1",
+    "name_fr": "Débutant",
+    "name_en": "Beginner"
+  },
+  "order": 11,
+  "title": {
+    "fr": "Accompagner une musique avec des accords",
+    "en": "Accompanying Music with Chords"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Enchaîner quelques accords et accompagner une progression simple en gardant le tempo.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Une progression d’accords organise l’harmonie d’un morceau. L’accompagnement peut utiliser des attaques régulières vers le bas, un motif bas-haut ou un arpège simple."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Travaille la progression Em–C–G–D. Prépare le prochain doigté avant le changement et garde une pulsation constante, même si le mouvement est simplifié."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue chaque accord pendant quatre temps avec un métronome lent, puis enchaîne la progression sans t’arrêter."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue chaque accord pendant quatre temps avec un métronome lent, puis enchaîne la progression sans t’arrêter."
+    },
+    {
+      "id": "ex_b",
+      "title": "Grille à 4 accords",
+      "instruction": "Enchaîne Do, Sol, La m, Fa (ou Ré m si le Fa est trop dur) à raison d’une mesure par accord, au métronome à 60 BPM, pendant 2 minutes."
+    },
+    {
+      "id": "ex_c",
+      "title": "Jouer avec un morceau",
+      "instruction": "Choisis une chanson simple que tu connais avec ces accords et accompagne-la. Si tu perds le fil, continue le rythme et retombe sur le prochain changement."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Que représente une progression d’accords ?",
+      "answer": "Une succession organisée d’accords."
+    },
+    {
+      "question": "Quelle priorité garder lors des changements ?",
+      "answer": "La régularité du tempo et la propreté des accords."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Accompanying Music with Chords",
+      "objective": "Change between a few chords and accompany a simple progression while keeping time.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "A chord progression organises the harmony of a song. Accompaniment can use steady downstrokes, a down-up pattern or a simple arpeggio."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Practise the progression Em–C–G–D. Prepare the next chord shape before the change and keep a steady pulse, even if you simplify the strumming pattern."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play each chord for four beats with a slow metronome, then move through the progression without stopping."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play each chord for four beats with a slow metronome, then move through the progression without stopping."
+        },
+        {
+          "id": "ex_b",
+          "title": "Four-chord loop",
+          "instruction": "Play C, G, Am, F (or Dm if F is too hard), one bar per chord, with the metronome at 60 BPM for 2 minutes."
+        },
+        {
+          "id": "ex_c",
+          "title": "Play along",
+          "instruction": "Pick a simple song you know with these chords and play along. If you get lost, keep strumming and jump back in on the next change."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What is a chord progression?",
+          "answer": "An organised sequence of chords."
+        },
+        {
+          "question": "What should you prioritise when changing chords?",
+          "answer": "Steady timing and clean-sounding chords."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Accompagner une musique avec des accords",
+      "objective": "Enchaîner quelques accords et accompagner une progression simple en gardant le tempo.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Une progression d’accords organise l’harmonie d’un morceau. L’accompagnement peut utiliser des attaques régulières vers le bas, un motif bas-haut ou un arpège simple."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Travaille la progression Em–C–G–D. Prépare le prochain doigté avant le changement et garde une pulsation constante, même si le mouvement est simplifié."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue chaque accord pendant quatre temps avec un métronome lent, puis enchaîne la progression sans t’arrêter."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue chaque accord pendant quatre temps avec un métronome lent, puis enchaîne la progression sans t’arrêter."
+        },
+        {
+          "id": "ex_b",
+          "title": "Grille à 4 accords",
+          "instruction": "Enchaîne Do, Sol, La m, Fa (ou Ré m si le Fa est trop dur) à raison d’une mesure par accord, au métronome à 60 BPM, pendant 2 minutes."
+        },
+        {
+          "id": "ex_c",
+          "title": "Jouer avec un morceau",
+          "instruction": "Choisis une chanson simple que tu connais avec ces accords et accompagne-la. Si tu perds le fil, continue le rythme et retombe sur le prochain changement."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Que représente une progression d’accords ?",
+          "answer": "Une succession organisée d’accords."
+        },
+        {
+          "question": "Quelle priorité garder lors des changements ?",
+          "answer": "La régularité du tempo et la propreté des accords."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  },
+  "translation_status": {
+    "fr": "source",
+    "en": "translated_level_1_v1"
+  }
+}

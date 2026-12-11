@@ -1,0 +1,208 @@
+{
+  "id": "N2-L07",
+  "level": {
+    "id": "N2",
+    "name_fr": "Fondamentaux",
+    "name_en": "Fundamentals"
+  },
+  "order": 7,
+  "title": {
+    "fr": "Les octaves et les repères du manche",
+    "en": "Octaves and Fretboard Landmarks"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Retrouver rapidement une note à l’octave et utiliser les formes d’octaves sur six cordes.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Une octave correspond à douze demi-tons. Les formes d’octaves permettent de déplacer une note vers une corde plus aiguë ou plus grave, en tenant compte de l’accordage particulier entre Sol et Si."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Apprends les formes d’octave depuis les cordes Mi, La et Ré. Vérifie les positions avec le nom de la note plutôt que de mémoriser uniquement une forme visuelle."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue un Sol sur la corde Mi grave puis retrouve ses octaves sur les cordes Ré et Si."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue un Sol sur la corde Mi grave puis retrouve ses octaves sur les cordes Ré et Si."
+    },
+    {
+      "id": "ex_b",
+      "title": "Le réseau d’octaves",
+      "instruction": "Choisis une note sur la corde de Mi grave et trouve toutes ses octaves jusqu’à la case 12 en moins de 30 secondes. Recommence avec une autre note."
+    },
+    {
+      "id": "ex_c",
+      "title": "Repères visuels",
+      "instruction": "Joue la note de chaque repère (cases 3, 5, 7, 9 et 12) sur les cordes de Mi et La en la nommant. Ces repères serviront de points d’appui pour tout le manche."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Combien de demi-tons séparent deux notes à l’octave ?",
+      "answer": "Douze."
+    },
+    {
+      "question": "Pourquoi certaines formes d’octaves changent-elles près de la corde Si ?",
+      "answer": "Parce que l’intervalle d’accordage entre Sol et Si est une tierce majeure."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Octaves and Fretboard Landmarks",
+      "objective": "Quickly find a note at the octave and use octave shapes across all six strings.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "An octave spans twelve semitones. Octave shapes let you move a note to a higher or lower string, taking into account the special tuning relationship between the G and B strings."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Learn octave shapes starting from the E, A and D strings. Check positions by naming the note rather than memorising only a visual shape."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play a G on the low E string, then find its octaves on the D and B strings."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play a G on the low E string, then find its octaves on the D and B strings."
+        },
+        {
+          "id": "ex_b",
+          "title": "Octave network",
+          "instruction": "Pick a note on the low E string and find all its octaves up to fret 12 in under 30 seconds. Repeat with another note."
+        },
+        {
+          "id": "ex_c",
+          "title": "Fret markers",
+          "instruction": "Play and name the note at each marker (frets 3, 5, 7, 9 and 12) on the E and A strings. These landmarks will anchor you across the whole neck."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "How many semitones separate two notes an octave apart?",
+          "answer": "Twelve."
+        },
+        {
+          "question": "Why do some octave shapes change near the B string?",
+          "answer": "Because the tuning interval between the G and B strings is a major third."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Les octaves et les repères du manche",
+      "objective": "Retrouver rapidement une note à l’octave et utiliser les formes d’octaves sur six cordes.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Une octave correspond à douze demi-tons. Les formes d’octaves permettent de déplacer une note vers une corde plus aiguë ou plus grave, en tenant compte de l’accordage particulier entre Sol et Si."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Apprends les formes d’octave depuis les cordes Mi, La et Ré. Vérifie les positions avec le nom de la note plutôt que de mémoriser uniquement une forme visuelle."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue un Sol sur la corde Mi grave puis retrouve ses octaves sur les cordes Ré et Si."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue un Sol sur la corde Mi grave puis retrouve ses octaves sur les cordes Ré et Si."
+        },
+        {
+          "id": "ex_b",
+          "title": "Le réseau d’octaves",
+          "instruction": "Choisis une note sur la corde de Mi grave et trouve toutes ses octaves jusqu’à la case 12 en moins de 30 secondes. Recommence avec une autre note."
+        },
+        {
+          "id": "ex_c",
+          "title": "Repères visuels",
+          "instruction": "Joue la note de chaque repère (cases 3, 5, 7, 9 et 12) sur les cordes de Mi et La en la nommant. Ces repères serviront de points d’appui pour tout le manche."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Combien de demi-tons séparent deux notes à l’octave ?",
+          "answer": "Douze."
+        },
+        {
+          "question": "Pourquoi certaines formes d’octaves changent-elles près de la corde Si ?",
+          "answer": "Parce que l’intervalle d’accordage entre Sol et Si est une tierce majeure."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

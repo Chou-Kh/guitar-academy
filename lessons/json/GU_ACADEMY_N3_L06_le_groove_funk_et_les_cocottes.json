@@ -1,0 +1,208 @@
+{
+  "id": "N3-L06",
+  "level": {
+    "id": "N3",
+    "name_fr": "Intermédiaire",
+    "name_en": "Intermediate"
+  },
+  "order": 6,
+  "title": {
+    "fr": "Le groove funk et les cocottes",
+    "en": "Funk Groove and Choppy Chord Patterns"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Construire un accompagnement funk précis avec accords étouffés, syncopes et accents.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Le funk repose souvent sur des subdivisions régulières, des accents déplacés et des cordes étouffées. Les cocottes utilisent des accords courts, parfois réduits à deux ou trois notes."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Garde le mouvement de la main droite régulier, même lorsque certaines attaques sont étouffées. Distingue les notes réellement jouées des coups fantômes et respecte les silences."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Sur un accord de E9 ou une triade, joue un motif de deux mesures en doubles croches lentes avec des accents sur les contretemps."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Sur un accord de E9 ou une triade, joue un motif de deux mesures en doubles croches lentes avec des accents sur les contretemps."
+    },
+    {
+      "id": "ex_b",
+      "title": "Main droite fantôme",
+      "instruction": "À 70 BPM, garde la main droite en mouvement continu (bas-haut en doubles croches) et ne touche les cordes que sur les accents. La main ne s’arrête jamais."
+    },
+    {
+      "id": "ex_c",
+      "title": "Cocotte étouffée",
+      "instruction": "Relâche légèrement la pression de la main gauche pour obtenir un « tchk » étouffé, puis alterne accord sonnant et accord étouffé sur un motif de 2 mesures."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Pourquoi garder la main droite en mouvement ?",
+      "answer": "Pour stabiliser les subdivisions et les attaques syncopées."
+    },
+    {
+      "question": "Qu’est-ce qu’une cocotte funk ?",
+      "answer": "Un motif d’accords courts, rythmiques et souvent étouffés."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Funk Groove and Choppy Chord Patterns",
+      "objective": "Build a precise funk accompaniment using muted chords, syncopation and accents.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "Funk often relies on steady subdivisions, displaced accents and muted strings. Choppy funk chord patterns use short chords, sometimes reduced to two or three notes."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Keep the picking hand moving steadily, even when some attacks are muted. Distinguish clearly played notes from ghost strokes and respect the rests."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "On an E9 chord or a triad, play a two-bar pattern in slow sixteenth notes, accenting the offbeats."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "On an E9 chord or a triad, play a two-bar pattern in slow sixteenth notes, accenting the offbeats."
+        },
+        {
+          "id": "ex_b",
+          "title": "Ghost strumming",
+          "instruction": "At 70 BPM, keep your strumming hand moving constantly (down-up sixteenths) and only hit the strings on the accents. Your hand never stops."
+        },
+        {
+          "id": "ex_c",
+          "title": "Muted scratch",
+          "instruction": "Ease off your left-hand pressure to get a muted “chk”, then alternate ringing and muted strums in a 2-bar pattern."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Why keep the picking hand moving?",
+          "answer": "To stabilise the subdivisions and syncopated attacks."
+        },
+        {
+          "question": "What is a funk “chank” pattern?",
+          "answer": "A short, rhythmic chord pattern that is often muted."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Le groove funk et les cocottes",
+      "objective": "Construire un accompagnement funk précis avec accords étouffés, syncopes et accents.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Le funk repose souvent sur des subdivisions régulières, des accents déplacés et des cordes étouffées. Les cocottes utilisent des accords courts, parfois réduits à deux ou trois notes."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Garde le mouvement de la main droite régulier, même lorsque certaines attaques sont étouffées. Distingue les notes réellement jouées des coups fantômes et respecte les silences."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Sur un accord de E9 ou une triade, joue un motif de deux mesures en doubles croches lentes avec des accents sur les contretemps."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Sur un accord de E9 ou une triade, joue un motif de deux mesures en doubles croches lentes avec des accents sur les contretemps."
+        },
+        {
+          "id": "ex_b",
+          "title": "Main droite fantôme",
+          "instruction": "À 70 BPM, garde la main droite en mouvement continu (bas-haut en doubles croches) et ne touche les cordes que sur les accents. La main ne s’arrête jamais."
+        },
+        {
+          "id": "ex_c",
+          "title": "Cocotte étouffée",
+          "instruction": "Relâche légèrement la pression de la main gauche pour obtenir un « tchk » étouffé, puis alterne accord sonnant et accord étouffé sur un motif de 2 mesures."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Pourquoi garder la main droite en mouvement ?",
+          "answer": "Pour stabiliser les subdivisions et les attaques syncopées."
+        },
+        {
+          "question": "Qu’est-ce qu’une cocotte funk ?",
+          "answer": "Un motif d’accords courts, rythmiques et souvent étouffés."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

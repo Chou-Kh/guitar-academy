@@ -1,0 +1,208 @@
+{
+  "id": "N2-L09",
+  "level": {
+    "id": "N2",
+    "name_fr": "Fondamentaux",
+    "name_en": "Fundamentals"
+  },
+  "order": 9,
+  "title": {
+    "fr": "Les croches et les doubles croches",
+    "en": "Eighth Notes and Sixteenth Notes"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Lire et jouer les croches et doubles croches avec une attaque régulière.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "En 4/4, deux croches occupent un temps et quatre doubles croches occupent un temps. La précision dépend d’une subdivision intérieure stable."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Compte les croches « 1 et 2 et » et les doubles croches « 1 e et a ». Commence lentement, avec des mouvements de médiator réduits et réguliers."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Au métronome, joue une note par clic, puis deux, puis quatre attaques par clic sans changer le tempo."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Au métronome, joue une note par clic, puis deux, puis quatre attaques par clic sans changer le tempo."
+    },
+    {
+      "id": "ex_b",
+      "title": "Échelle de vitesse",
+      "instruction": "Commence à 60 BPM en doubles croches sur une corde à vide pendant 4 mesures, puis monte de 5 BPM à chaque fois que c’est propre. Note ton tempo maximum."
+    },
+    {
+      "id": "ex_c",
+      "title": "Mélanger les valeurs",
+      "instruction": "Joue une mesure de croches, une de doubles croches, puis une de noires, en boucle à 65 BPM, sans perdre le temps fort."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Combien de doubles croches remplissent un temps en 4/4 ?",
+      "answer": "Quatre."
+    },
+    {
+      "question": "Quelle syllabation peut aider à compter les doubles croches ?",
+      "answer": "1-e-et-a."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Eighth Notes and Sixteenth Notes",
+      "objective": "Read and play eighth notes and sixteenth notes with an even attack.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "In 4/4 time, two eighth notes fill one beat and four sixteenth notes fill one beat. Accuracy depends on maintaining a steady internal subdivision."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Count eighth notes as “1 and 2 and” and sixteenth notes as “1 e and a”. Start slowly, using small and even picking movements."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "With a metronome, play one note per click, then two, then four attacks per click without changing the tempo."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "With a metronome, play one note per click, then two, then four attacks per click without changing the tempo."
+        },
+        {
+          "id": "ex_b",
+          "title": "Speed ladder",
+          "instruction": "Start at 60 BPM playing sixteenth notes on an open string for 4 bars, then go up 5 BPM each time it’s clean. Write down your top tempo."
+        },
+        {
+          "id": "ex_c",
+          "title": "Mix the values",
+          "instruction": "Play one bar of eighths, one of sixteenths, then one of quarters, looped at 65 BPM, without losing the downbeat."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "How many sixteenth notes fill one beat in 4/4?",
+          "answer": "Four."
+        },
+        {
+          "question": "Which syllables can help you count sixteenth notes?",
+          "answer": "1-e-and-a."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Les croches et les doubles croches",
+      "objective": "Lire et jouer les croches et doubles croches avec une attaque régulière.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "En 4/4, deux croches occupent un temps et quatre doubles croches occupent un temps. La précision dépend d’une subdivision intérieure stable."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Compte les croches « 1 et 2 et » et les doubles croches « 1 e et a ». Commence lentement, avec des mouvements de médiator réduits et réguliers."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Au métronome, joue une note par clic, puis deux, puis quatre attaques par clic sans changer le tempo."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Au métronome, joue une note par clic, puis deux, puis quatre attaques par clic sans changer le tempo."
+        },
+        {
+          "id": "ex_b",
+          "title": "Échelle de vitesse",
+          "instruction": "Commence à 60 BPM en doubles croches sur une corde à vide pendant 4 mesures, puis monte de 5 BPM à chaque fois que c’est propre. Note ton tempo maximum."
+        },
+        {
+          "id": "ex_c",
+          "title": "Mélanger les valeurs",
+          "instruction": "Joue une mesure de croches, une de doubles croches, puis une de noires, en boucle à 65 BPM, sans perdre le temps fort."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Combien de doubles croches remplissent un temps en 4/4 ?",
+          "answer": "Quatre."
+        },
+        {
+          "question": "Quelle syllabation peut aider à compter les doubles croches ?",
+          "answer": "1-e-et-a."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

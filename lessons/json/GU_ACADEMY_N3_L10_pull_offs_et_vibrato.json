@@ -1,0 +1,208 @@
+{
+  "id": "N3-L10",
+  "level": {
+    "id": "N3",
+    "name_fr": "Intermédiaire",
+    "name_en": "Intermediate"
+  },
+  "order": 10,
+  "title": {
+    "fr": "Pull-offs et vibrato",
+    "en": "Pull-offs and Vibrato"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Produire des pull-offs réguliers et un vibrato maîtrisé, sans désaccorder la note.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Le pull-off consiste à libérer une corde en effectuant un léger mouvement de pincement avec le doigt qui quitte la note. Le vibrato fait varier légèrement la hauteur autour de la note cible."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Prépare deux doigts sur la même corde. Pour le pull-off, évite de simplement lever le doigt : tire légèrement la corde vers le bas ou le côté. Pour le vibrato, utilise un mouvement contrôlé et régulier."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Travaille 7p5 sur plusieurs cordes, puis tiens une note et ajoute un vibrato lent avant d’augmenter progressivement sa régularité."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Travaille 7p5 sur plusieurs cordes, puis tiens une note et ajoute un vibrato lent avant d’augmenter progressivement sa régularité."
+    },
+    {
+      "id": "ex_b",
+      "title": "Pull-off propre",
+      "instruction": "Pose les doigts sur les cases 5 et 7, attaque la 7, puis tire légèrement la corde vers le bas en retirant le doigt pour faire sonner la 5. Fais-le sur chaque corde."
+    },
+    {
+      "id": "ex_c",
+      "title": "Vibrato au métronome",
+      "instruction": "Tiens une note case 7 sur la corde de Sol et fais un vibrato régulier : 2 oscillations par clic à 60 BPM, puis 4."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Que doit faire le doigt lors d’un pull-off ?",
+      "answer": "Un léger pincement en quittant la corde."
+    },
+    {
+      "question": "Quel est l’objectif du vibrato ?",
+      "answer": "Donner une variation contrôlée de hauteur et d’expression."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Pull-offs and Vibrato",
+      "objective": "Produce even pull-offs and controlled vibrato without pushing the note out of tune.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "A pull-off releases a string with a small plucking motion from the finger leaving the note. Vibrato slightly varies the pitch around the target note."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Place two fingers on the same string. For a pull-off, do not simply lift the finger: lightly pull the string down or to the side. For vibrato, use a controlled and even movement."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Practise 7p5 on several strings, then hold a note and add slow vibrato before gradually making it more even."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Practise 7p5 on several strings, then hold a note and add slow vibrato before gradually making it more even."
+        },
+        {
+          "id": "ex_b",
+          "title": "Clean pull-off",
+          "instruction": "Place fingers on frets 5 and 7, pick 7, then pull the string slightly down as you lift off to sound fret 5. Do it on every string."
+        },
+        {
+          "id": "ex_c",
+          "title": "Vibrato in time",
+          "instruction": "Hold fret 7 on the G string and add a steady vibrato: 2 bends per click at 60 BPM, then 4."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What should the finger do during a pull-off?",
+          "answer": "Make a small plucking motion as it leaves the string."
+        },
+        {
+          "question": "What is the purpose of vibrato?",
+          "answer": "To add a controlled pitch variation and expression."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Pull-offs et vibrato",
+      "objective": "Produire des pull-offs réguliers et un vibrato maîtrisé, sans désaccorder la note.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Le pull-off consiste à libérer une corde en effectuant un léger mouvement de pincement avec le doigt qui quitte la note. Le vibrato fait varier légèrement la hauteur autour de la note cible."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Prépare deux doigts sur la même corde. Pour le pull-off, évite de simplement lever le doigt : tire légèrement la corde vers le bas ou le côté. Pour le vibrato, utilise un mouvement contrôlé et régulier."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Travaille 7p5 sur plusieurs cordes, puis tiens une note et ajoute un vibrato lent avant d’augmenter progressivement sa régularité."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Travaille 7p5 sur plusieurs cordes, puis tiens une note et ajoute un vibrato lent avant d’augmenter progressivement sa régularité."
+        },
+        {
+          "id": "ex_b",
+          "title": "Pull-off propre",
+          "instruction": "Pose les doigts sur les cases 5 et 7, attaque la 7, puis tire légèrement la corde vers le bas en retirant le doigt pour faire sonner la 5. Fais-le sur chaque corde."
+        },
+        {
+          "id": "ex_c",
+          "title": "Vibrato au métronome",
+          "instruction": "Tiens une note case 7 sur la corde de Sol et fais un vibrato régulier : 2 oscillations par clic à 60 BPM, puis 4."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Que doit faire le doigt lors d’un pull-off ?",
+          "answer": "Un léger pincement en quittant la corde."
+        },
+        {
+          "question": "Quel est l’objectif du vibrato ?",
+          "answer": "Donner une variation contrôlée de hauteur et d’expression."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

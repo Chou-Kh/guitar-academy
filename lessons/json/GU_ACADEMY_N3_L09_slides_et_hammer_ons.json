@@ -1,0 +1,220 @@
+{
+  "id": "N3-L09",
+  "level": {
+    "id": "N3",
+    "name_fr": "Intermédiaire",
+    "name_en": "Intermediate"
+  },
+  "order": 9,
+  "title": {
+    "fr": "Slides et hammer-ons",
+    "en": "Slides and Hammer-ons"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Exécuter des liaisons ascendantes et des glissés propres sans réattaquer chaque note.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Le hammer-on produit une note plus aiguë par percussion d’un doigt de la main gauche. Le slide fait glisser le doigt vers une autre case en maintenant la pression nécessaire."
+    },
+    {
+      "title": "🖼 Lire une tablature",
+      "content": "<figure class=\"ill\"><svg viewBox=\"0 0 450 145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><line x1=\"40\" y1=\"20\" x2=\"430\" y2=\"20\" stroke-width=\"1\"/><text x=\"25\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">e</text><line x1=\"40\" y1=\"36\" x2=\"430\" y2=\"36\" stroke-width=\"1\"/><text x=\"25\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">B</text><line x1=\"40\" y1=\"52\" x2=\"430\" y2=\"52\" stroke-width=\"1\"/><text x=\"25\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">G</text><line x1=\"40\" y1=\"68\" x2=\"430\" y2=\"68\" stroke-width=\"1\"/><text x=\"25\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">D</text><line x1=\"40\" y1=\"84\" x2=\"430\" y2=\"84\" stroke-width=\"1\"/><text x=\"25\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">A</text><line x1=\"40\" y1=\"100\" x2=\"430\" y2=\"100\" stroke-width=\"1\"/><text x=\"25\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">E</text><text x=\"90\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"#22d3ee\" stroke=\"none\" font-weight=\"700\">5h7</text><text x=\"90\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">hammer-on</text><text x=\"220\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"#22d3ee\" stroke=\"none\" font-weight=\"700\">5/7</text><text x=\"220\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">slide</text><text x=\"350\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"#22d3ee\" stroke=\"none\" font-weight=\"700\">7p5</text><text x=\"350\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">pull-off</text></svg></figure><figcaption>Chaque ligne est une corde (en bas la plus grave), chaque chiffre une case. h = hammer-on (frapper), / = slide (glisser), p = pull-off (tirer).</figcaption>"
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Pour le hammer-on, attaque la première note puis frappe la case supérieure avec un autre doigt. Pour le slide, conserve une pression suffisante et garde le doigt en contact avec la corde pendant le déplacement."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue 5h7 sur la corde de La, puis 5/7 et 7/5 en contrôlant le volume et la netteté des notes."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue 5h7 sur la corde de La, puis 5/7 et 7/5 en contrôlant le volume et la netteté des notes."
+    },
+    {
+      "id": "ex_b",
+      "title": "Lire la tablature",
+      "instruction": "Lis le schéma : « 5h7 » = tu attaques la case 5 puis tu frappes la case 7 sans regratter ; « 5/7 » = tu glisses de 5 à 7. Joue chaque symbole 10 fois."
+    },
+    {
+      "id": "ex_c",
+      "title": "Même volume",
+      "instruction": "Joue 5h7 en boucle : la note frappée doit sonner aussi fort que la note attaquée. Enregistre-toi pour comparer."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quelle technique relie deux notes sans réattaquer au médiator ?",
+      "answer": "Le hammer-on."
+    },
+    {
+      "question": "Que faut-il maintenir pendant un slide ?",
+      "answer": "Le contact et une pression suffisante sur la corde."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Slides and Hammer-ons",
+      "objective": "Perform clean ascending legato connections and slides without picking every note again.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "A hammer-on produces a higher note by striking the string with another fretting-hand finger. A slide moves the finger to another fret while maintaining the necessary pressure."
+        },
+        {
+          "title": "🖼 Reading tab",
+          "content": "<figure class=\"ill\"><svg viewBox=\"0 0 450 145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><line x1=\"40\" y1=\"20\" x2=\"430\" y2=\"20\" stroke-width=\"1\"/><text x=\"25\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">e</text><line x1=\"40\" y1=\"36\" x2=\"430\" y2=\"36\" stroke-width=\"1\"/><text x=\"25\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">B</text><line x1=\"40\" y1=\"52\" x2=\"430\" y2=\"52\" stroke-width=\"1\"/><text x=\"25\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">G</text><line x1=\"40\" y1=\"68\" x2=\"430\" y2=\"68\" stroke-width=\"1\"/><text x=\"25\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">D</text><line x1=\"40\" y1=\"84\" x2=\"430\" y2=\"84\" stroke-width=\"1\"/><text x=\"25\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">A</text><line x1=\"40\" y1=\"100\" x2=\"430\" y2=\"100\" stroke-width=\"1\"/><text x=\"25\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">E</text><text x=\"90\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"#22d3ee\" stroke=\"none\" font-weight=\"700\">5h7</text><text x=\"90\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">hammer-on</text><text x=\"220\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"#22d3ee\" stroke=\"none\" font-weight=\"700\">5/7</text><text x=\"220\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">slide</text><text x=\"350\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"#22d3ee\" stroke=\"none\" font-weight=\"700\">7p5</text><text x=\"350\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">pull-off</text></svg></figure><figcaption>Each line is a string (lowest at the bottom), each number a fret. h = hammer-on, / = slide, p = pull-off.</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "For a hammer-on, pick the first note, then strike the higher fret with another finger. For a slide, maintain enough pressure and keep the finger in contact with the string as it moves."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play 5h7 on the A string, then 5/7 and 7/5, controlling the volume and clarity of the notes."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play 5h7 on the A string, then 5/7 and 7/5, controlling the volume and clarity of the notes."
+        },
+        {
+          "id": "ex_b",
+          "title": "Reading the tab",
+          "instruction": "Read the chart: “5h7” = pick fret 5 then hammer fret 7 without picking again; “5/7” = slide from 5 to 7. Play each symbol 10 times."
+        },
+        {
+          "id": "ex_c",
+          "title": "Even volume",
+          "instruction": "Loop 5h7: the hammered note should be as loud as the picked one. Record yourself to compare."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Which technique connects two notes without picking the second note again?",
+          "answer": "The hammer-on."
+        },
+        {
+          "question": "What should you maintain during a slide?",
+          "answer": "Contact and sufficient pressure on the string."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Slides et hammer-ons",
+      "objective": "Exécuter des liaisons ascendantes et des glissés propres sans réattaquer chaque note.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Le hammer-on produit une note plus aiguë par percussion d’un doigt de la main gauche. Le slide fait glisser le doigt vers une autre case en maintenant la pression nécessaire."
+        },
+        {
+          "title": "🖼 Lire une tablature",
+          "content": "<figure class=\"ill\"><svg viewBox=\"0 0 450 145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><line x1=\"40\" y1=\"20\" x2=\"430\" y2=\"20\" stroke-width=\"1\"/><text x=\"25\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">e</text><line x1=\"40\" y1=\"36\" x2=\"430\" y2=\"36\" stroke-width=\"1\"/><text x=\"25\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">B</text><line x1=\"40\" y1=\"52\" x2=\"430\" y2=\"52\" stroke-width=\"1\"/><text x=\"25\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">G</text><line x1=\"40\" y1=\"68\" x2=\"430\" y2=\"68\" stroke-width=\"1\"/><text x=\"25\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">D</text><line x1=\"40\" y1=\"84\" x2=\"430\" y2=\"84\" stroke-width=\"1\"/><text x=\"25\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">A</text><line x1=\"40\" y1=\"100\" x2=\"430\" y2=\"100\" stroke-width=\"1\"/><text x=\"25\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">E</text><text x=\"90\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"#22d3ee\" stroke=\"none\" font-weight=\"700\">5h7</text><text x=\"90\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">hammer-on</text><text x=\"220\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"#22d3ee\" stroke=\"none\" font-weight=\"700\">5/7</text><text x=\"220\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">slide</text><text x=\"350\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"#22d3ee\" stroke=\"none\" font-weight=\"700\">7p5</text><text x=\"350\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">pull-off</text></svg></figure><figcaption>Chaque ligne est une corde (en bas la plus grave), chaque chiffre une case. h = hammer-on (frapper), / = slide (glisser), p = pull-off (tirer).</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Pour le hammer-on, attaque la première note puis frappe la case supérieure avec un autre doigt. Pour le slide, conserve une pression suffisante et garde le doigt en contact avec la corde pendant le déplacement."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue 5h7 sur la corde de La, puis 5/7 et 7/5 en contrôlant le volume et la netteté des notes."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue 5h7 sur la corde de La, puis 5/7 et 7/5 en contrôlant le volume et la netteté des notes."
+        },
+        {
+          "id": "ex_b",
+          "title": "Lire la tablature",
+          "instruction": "Lis le schéma : « 5h7 » = tu attaques la case 5 puis tu frappes la case 7 sans regratter ; « 5/7 » = tu glisses de 5 à 7. Joue chaque symbole 10 fois."
+        },
+        {
+          "id": "ex_c",
+          "title": "Même volume",
+          "instruction": "Joue 5h7 en boucle : la note frappée doit sonner aussi fort que la note attaquée. Enregistre-toi pour comparer."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quelle technique relie deux notes sans réattaquer au médiator ?",
+          "answer": "Le hammer-on."
+        },
+        {
+          "question": "Que faut-il maintenir pendant un slide ?",
+          "answer": "Le contact et une pression suffisante sur la corde."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

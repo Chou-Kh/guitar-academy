@@ -1,0 +1,208 @@
+{
+  "id": "N3-L07",
+  "level": {
+    "id": "N3",
+    "name_fr": "Intermédiaire",
+    "name_en": "Intermediate"
+  },
+  "order": 7,
+  "title": {
+    "fr": "Le jeu au médiator : alternate picking",
+    "en": "Alternate Picking"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Développer une attaque alternée efficace et synchroniser les deux mains.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "L’alternate picking alterne systématiquement les coups vers le bas et vers le haut. Le mouvement vient principalement du poignet, avec une amplitude réduite."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Commence sur une corde à vide, puis joue une gamme sur une seule corde. Vérifie que le médiator traverse la corde sans se bloquer et que les deux mains restent synchronisées."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue une gamme chromatique sur une corde en croches, puis en doubles croches à un tempo confortable."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue une gamme chromatique sur une corde en croches, puis en doubles croches à un tempo confortable."
+    },
+    {
+      "id": "ex_b",
+      "title": "Le 1-2-3-4 en aller-retour",
+      "instruction": "Sur chaque corde, joue les cases 5-6-7-8 en aller-retour strict (bas, haut, bas, haut) à 80 BPM en croches. Monte de 5 BPM quand c’est propre."
+    },
+    {
+      "id": "ex_c",
+      "title": "Changement de corde extérieur / intérieur",
+      "instruction": "Joue deux notes par corde sur toute la gamme pentatonique en aller-retour strict. Repère les changements de corde qui accrochent et isole-les."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quel est le principe de l’alternate picking ?",
+      "answer": "Alterner les coups bas et haut."
+    },
+    {
+      "question": "Quelle partie doit rester souple ?",
+      "answer": "Le poignet de la main qui tient le médiator."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Alternate Picking",
+      "objective": "Develop efficient alternate picking and synchronise both hands.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "Alternate picking systematically alternates downstrokes and upstrokes. The movement mainly comes from the wrist, with a small range of motion."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Start on an open string, then play a scale on a single string. Check that the pick passes through the string without getting stuck and that both hands stay synchronised."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play a chromatic scale on one string in eighth notes, then sixteenth notes at a comfortable tempo."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play a chromatic scale on one string in eighth notes, then sixteenth notes at a comfortable tempo."
+        },
+        {
+          "id": "ex_b",
+          "title": "1-2-3-4 alternate",
+          "instruction": "On each string, play frets 5-6-7-8 with strict alternate picking (down, up, down, up) at 80 BPM in eighths. Go up 5 BPM when it’s clean."
+        },
+        {
+          "id": "ex_c",
+          "title": "Inside / outside picking",
+          "instruction": "Play two notes per string across the whole pentatonic scale with strict alternate picking. Find the string changes that snag and isolate them."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What is the principle of alternate picking?",
+          "answer": "Alternating downstrokes and upstrokes."
+        },
+        {
+          "question": "Which part should stay relaxed?",
+          "answer": "The wrist of the picking hand."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Le jeu au médiator : alternate picking",
+      "objective": "Développer une attaque alternée efficace et synchroniser les deux mains.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "L’alternate picking alterne systématiquement les coups vers le bas et vers le haut. Le mouvement vient principalement du poignet, avec une amplitude réduite."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Commence sur une corde à vide, puis joue une gamme sur une seule corde. Vérifie que le médiator traverse la corde sans se bloquer et que les deux mains restent synchronisées."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue une gamme chromatique sur une corde en croches, puis en doubles croches à un tempo confortable."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue une gamme chromatique sur une corde en croches, puis en doubles croches à un tempo confortable."
+        },
+        {
+          "id": "ex_b",
+          "title": "Le 1-2-3-4 en aller-retour",
+          "instruction": "Sur chaque corde, joue les cases 5-6-7-8 en aller-retour strict (bas, haut, bas, haut) à 80 BPM en croches. Monte de 5 BPM quand c’est propre."
+        },
+        {
+          "id": "ex_c",
+          "title": "Changement de corde extérieur / intérieur",
+          "instruction": "Joue deux notes par corde sur toute la gamme pentatonique en aller-retour strict. Repère les changements de corde qui accrochent et isole-les."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quel est le principe de l’alternate picking ?",
+          "answer": "Alterner les coups bas et haut."
+        },
+        {
+          "question": "Quelle partie doit rester souple ?",
+          "answer": "Le poignet de la main qui tient le médiator."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

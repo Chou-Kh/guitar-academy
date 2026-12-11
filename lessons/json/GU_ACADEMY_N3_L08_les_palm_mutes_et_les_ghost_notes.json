@@ -1,0 +1,208 @@
+{
+  "id": "N3-L08",
+  "level": {
+    "id": "N3",
+    "name_fr": "Intermédiaire",
+    "name_en": "Intermediate"
+  },
+  "order": 8,
+  "title": {
+    "fr": "Les palm mutes et les ghost notes",
+    "en": "Palm Muting and Ghost Notes"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Contrôler les sons étouffés pour enrichir les riffs et les motifs rythmiques.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Le palm mute atténue la vibration près du chevalet. Les ghost notes sont des attaques percussives dont la hauteur est peu définie, obtenues en relâchant la pression de la main gauche tout en gardant le contact avec la corde."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Dose le contact du bord de la main droite : trop loin du chevalet, le son devient étouffé ; trop peu, la note reste ouverte. Pour une ghost note, relâche la pression sans décoller complètement le doigt."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Alterne deux notes palm-muted et deux notes ouvertes, puis ajoute une ghost note entre les attaques."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Alterne deux notes palm-muted et deux notes ouvertes, puis ajoute une ghost note entre les attaques."
+    },
+    {
+      "id": "ex_b",
+      "title": "Dosage du palm mute",
+      "instruction": "Pose le tranchant de la main droite sur les cordes près du chevalet. Déplace-le petit à petit vers le manche : trouve le point où le son est étouffé mais garde sa note."
+    },
+    {
+      "id": "ex_c",
+      "title": "Riff étouffé / ouvert",
+      "instruction": "Joue un riff sur la corde de Mi grave : 3 notes étouffées, puis 1 accord ouvert, en boucle à 90 BPM. Les notes étouffées doivent rester au même volume."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Où placer le bord de la main pour un palm mute ?",
+      "answer": "Près du chevalet, sur les cordes."
+    },
+    {
+      "question": "Comment obtenir une ghost note ?",
+      "answer": "En relâchant la pression de la main gauche tout en gardant le contact."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Palm Muting and Ghost Notes",
+      "objective": "Control muted sounds to enrich riffs and rhythmic patterns.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "Palm muting reduces string vibration near the bridge. Ghost notes are percussive attacks with little defined pitch, produced by releasing the fretting-hand pressure while keeping contact with the string."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Adjust the contact of the edge of your picking hand: too far from the bridge and the sound becomes overly muted; too little contact and the note stays open. For a ghost note, release the pressure without fully lifting the finger."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Alternate two palm-muted notes with two open notes, then add a ghost note between the attacks."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Alternate two palm-muted notes with two open notes, then add a ghost note between the attacks."
+        },
+        {
+          "id": "ex_b",
+          "title": "Palm-mute sweet spot",
+          "instruction": "Rest the edge of your picking hand on the strings near the bridge. Slide it gradually toward the neck: find the spot where the sound is muted but still has pitch."
+        },
+        {
+          "id": "ex_c",
+          "title": "Muted / open riff",
+          "instruction": "Play a riff on the low E: 3 palm-muted notes, then 1 open chord, looped at 90 BPM. Keep the muted notes at an even volume."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Where should you place the edge of your hand for palm muting?",
+          "answer": "Near the bridge, on the strings."
+        },
+        {
+          "question": "How do you produce a ghost note?",
+          "answer": "Release the fretting-hand pressure while keeping contact with the string."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Les palm mutes et les ghost notes",
+      "objective": "Contrôler les sons étouffés pour enrichir les riffs et les motifs rythmiques.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Le palm mute atténue la vibration près du chevalet. Les ghost notes sont des attaques percussives dont la hauteur est peu définie, obtenues en relâchant la pression de la main gauche tout en gardant le contact avec la corde."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Dose le contact du bord de la main droite : trop loin du chevalet, le son devient étouffé ; trop peu, la note reste ouverte. Pour une ghost note, relâche la pression sans décoller complètement le doigt."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Alterne deux notes palm-muted et deux notes ouvertes, puis ajoute une ghost note entre les attaques."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Alterne deux notes palm-muted et deux notes ouvertes, puis ajoute une ghost note entre les attaques."
+        },
+        {
+          "id": "ex_b",
+          "title": "Dosage du palm mute",
+          "instruction": "Pose le tranchant de la main droite sur les cordes près du chevalet. Déplace-le petit à petit vers le manche : trouve le point où le son est étouffé mais garde sa note."
+        },
+        {
+          "id": "ex_c",
+          "title": "Riff étouffé / ouvert",
+          "instruction": "Joue un riff sur la corde de Mi grave : 3 notes étouffées, puis 1 accord ouvert, en boucle à 90 BPM. Les notes étouffées doivent rester au même volume."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Où placer le bord de la main pour un palm mute ?",
+          "answer": "Près du chevalet, sur les cordes."
+        },
+        {
+          "question": "Comment obtenir une ghost note ?",
+          "answer": "En relâchant la pression de la main gauche tout en gardant le contact."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

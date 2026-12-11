@@ -1,0 +1,208 @@
+{
+  "id": "N2-L12",
+  "level": {
+    "id": "N2",
+    "name_fr": "Fondamentaux",
+    "name_en": "Fundamentals"
+  },
+  "order": 12,
+  "title": {
+    "fr": "Évaluation des fondamentaux",
+    "en": "Fundamentals Assessment"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Vérifier l’accordage, les notes, les accords, les gammes et la régularité rythmique acquis aux niveaux précédents.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Cette évaluation rassemble les compétences fondamentales : accordage standard, repérage du manche, intervalles, gammes, accords et accompagnement rythmique."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Procède dans l’ordre : accorde, nomme les cordes, retrouve quelques notes, joue une gamme, forme trois accords et accompagne une progression simple au métronome."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Enregistre une courte séquence réunissant accordage vérifié, gamme de Do, accords Em–C–G–D et rythme régulier."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Enregistre une courte séquence réunissant accordage vérifié, gamme de Do, accords Em–C–G–D et rythme régulier."
+    },
+    {
+      "id": "ex_b",
+      "title": "Auto-évaluation",
+      "instruction": "Écoute ton enregistrement et note sur 5 : justesse, régularité, netteté des accords et aisance. Choisis le point le plus faible comme objectif de la semaine."
+    },
+    {
+      "id": "ex_c",
+      "title": "Défi des outils",
+      "instruction": "Sans t’arrêter : accorde ta guitare avec l’accordeur, fais une série de 15 au quiz du manche, puis joue Mi m – Do – Sol – Ré à 80 BPM pendant une minute."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quel accordage faut-il savoir contrôler ?",
+      "answer": "E–A–D–G–B–E."
+    },
+    {
+      "question": "Quelles compétences sont évaluées ?",
+      "answer": "Repérage des notes, gammes, accords, rythme et enchaînements."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Fundamentals Assessment",
+      "objective": "Check the tuning, notes, chords, scales and rhythmic consistency developed in the previous lessons.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "This assessment brings together the fundamental skills: standard tuning, fretboard navigation, intervals, scales, chords and rhythmic accompaniment."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Work in order: tune the guitar, name the strings, find a few notes, play a scale, form three chords and accompany a simple progression with a metronome."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Record a short sequence that includes a tuning check, the C major scale, the Em–C–G–D chords and a steady rhythm."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Record a short sequence that includes a tuning check, the C major scale, the Em–C–G–D chords and a steady rhythm."
+        },
+        {
+          "id": "ex_b",
+          "title": "Self-assessment",
+          "instruction": "Listen to your recording and score yourself out of 5 for tuning, timing, chord clarity and ease. Make the weakest point your goal for the week."
+        },
+        {
+          "id": "ex_c",
+          "title": "Tools challenge",
+          "instruction": "Without stopping: tune with the tuner, get a 15 streak on the neck quiz, then play Em – C – G – D at 80 BPM for one minute."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Which tuning should you be able to check?",
+          "answer": "E–A–D–G–B–E."
+        },
+        {
+          "question": "Which skills are assessed?",
+          "answer": "Finding notes, scales, chords, rhythm and chord changes."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Évaluation des fondamentaux",
+      "objective": "Vérifier l’accordage, les notes, les accords, les gammes et la régularité rythmique acquis aux niveaux précédents.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Cette évaluation rassemble les compétences fondamentales : accordage standard, repérage du manche, intervalles, gammes, accords et accompagnement rythmique."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Procède dans l’ordre : accorde, nomme les cordes, retrouve quelques notes, joue une gamme, forme trois accords et accompagne une progression simple au métronome."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Enregistre une courte séquence réunissant accordage vérifié, gamme de Do, accords Em–C–G–D et rythme régulier."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Enregistre une courte séquence réunissant accordage vérifié, gamme de Do, accords Em–C–G–D et rythme régulier."
+        },
+        {
+          "id": "ex_b",
+          "title": "Auto-évaluation",
+          "instruction": "Écoute ton enregistrement et note sur 5 : justesse, régularité, netteté des accords et aisance. Choisis le point le plus faible comme objectif de la semaine."
+        },
+        {
+          "id": "ex_c",
+          "title": "Défi des outils",
+          "instruction": "Sans t’arrêter : accorde ta guitare avec l’accordeur, fais une série de 15 au quiz du manche, puis joue Mi m – Do – Sol – Ré à 80 BPM pendant une minute."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quel accordage faut-il savoir contrôler ?",
+          "answer": "E–A–D–G–B–E."
+        },
+        {
+          "question": "Quelles compétences sont évaluées ?",
+          "answer": "Repérage des notes, gammes, accords, rythme et enchaînements."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

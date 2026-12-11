@@ -1,0 +1,208 @@
+{
+  "id": "N3-L11",
+  "level": {
+    "id": "N3",
+    "name_fr": "Intermédiaire",
+    "name_en": "Intermediate"
+  },
+  "order": 11,
+  "title": {
+    "fr": "Construire un solo mélodique",
+    "en": "Building a Melodic Solo"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Créer des phrases cohérentes en utilisant motifs, silences, répétitions et notes cibles.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Un solo efficace raconte une idée musicale. Les motifs répétés, les variations rythmiques, les silences et les notes d’accord donnent une direction à l’improvisation."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Commence avec trois ou quatre notes de la pentatonique. Répète une phrase, modifie sa fin, puis laisse un silence. Termine sur la fondamentale ou la tierce de l’accord en cours."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Improviser huit mesures sur un backing track lent en construisant deux phrases qui se répondent."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Improviser huit mesures sur un backing track lent en construisant deux phrases qui se répondent."
+    },
+    {
+      "id": "ex_b",
+      "title": "Raconter une histoire",
+      "instruction": "Improvise 8 mesures en 3 temps : commence avec peu de notes, monte en intensité au milieu, termine calmement sur La."
+    },
+    {
+      "id": "ex_c",
+      "title": "Le motif repris",
+      "instruction": "Invente un petit motif de 3 notes et répète-le en le modifiant légèrement (rythme, une note changée, plus aigu) tout au long du solo."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Qu’est-ce qui aide un solo à être cohérent ?",
+      "answer": "Des motifs, des répétitions, des variations, des silences et des notes cibles."
+    },
+    {
+      "question": "Pourquoi viser les notes de l’accord ?",
+      "answer": "Pour relier la mélodie à l’harmonie."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Building a Melodic Solo",
+      "objective": "Create coherent phrases using motifs, rests, repetition and target notes.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "An effective solo tells a musical story. Repeated motifs, rhythmic variations, rests and chord tones give improvisation a sense of direction."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Start with three or four notes from the pentatonic scale. Repeat a phrase, change its ending, then leave a rest. End on the root or third of the current chord."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Improvise eight bars over a slow backing track, building two phrases that answer each other."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Improvise eight bars over a slow backing track, building two phrases that answer each other."
+        },
+        {
+          "id": "ex_b",
+          "title": "Tell a story",
+          "instruction": "Improvise 8 bars in 3 parts: start with few notes, build intensity in the middle, end calmly on A."
+        },
+        {
+          "id": "ex_c",
+          "title": "Recurring motif",
+          "instruction": "Make up a 3-note motif and repeat it throughout the solo with small changes (rhythm, one note changed, higher)."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What helps a solo sound coherent?",
+          "answer": "Motifs, repetition, variation, rests and target notes."
+        },
+        {
+          "question": "Why target chord tones?",
+          "answer": "To connect the melody to the harmony."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Construire un solo mélodique",
+      "objective": "Créer des phrases cohérentes en utilisant motifs, silences, répétitions et notes cibles.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Un solo efficace raconte une idée musicale. Les motifs répétés, les variations rythmiques, les silences et les notes d’accord donnent une direction à l’improvisation."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Commence avec trois ou quatre notes de la pentatonique. Répète une phrase, modifie sa fin, puis laisse un silence. Termine sur la fondamentale ou la tierce de l’accord en cours."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Improviser huit mesures sur un backing track lent en construisant deux phrases qui se répondent."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Improviser huit mesures sur un backing track lent en construisant deux phrases qui se répondent."
+        },
+        {
+          "id": "ex_b",
+          "title": "Raconter une histoire",
+          "instruction": "Improvise 8 mesures en 3 temps : commence avec peu de notes, monte en intensité au milieu, termine calmement sur La."
+        },
+        {
+          "id": "ex_c",
+          "title": "Le motif repris",
+          "instruction": "Invente un petit motif de 3 notes et répète-le en le modifiant légèrement (rythme, une note changée, plus aigu) tout au long du solo."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Qu’est-ce qui aide un solo à être cohérent ?",
+          "answer": "Des motifs, des répétitions, des variations, des silences et des notes cibles."
+        },
+        {
+          "question": "Pourquoi viser les notes de l’accord ?",
+          "answer": "Pour relier la mélodie à l’harmonie."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

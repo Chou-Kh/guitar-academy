@@ -1,0 +1,208 @@
+{
+  "id": "N4-L09",
+  "level": {
+    "id": "N4",
+    "name_fr": "Avancé",
+    "name_en": "Advanced"
+  },
+  "order": 9,
+  "title": {
+    "fr": "Lecture et déchiffrage avancés",
+    "en": "Advanced Reading and Sight-Reading"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 30,
+    "max": 50
+  },
+  "objective": "Lire une tablature détaillée, comprendre les rythmes et relier tablature et notation standard.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "La tablature indique les cordes et les cases, tandis que la notation standard précise les hauteurs et les durées. Les symboles de bend, slide, hammer-on, pull-off et vibrato doivent être lus avec le contexte rythmique."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Lis d’abord la mesure et le rythme, puis repère les cordes et les cases. Vérifie le sens des symboles et compare avec l’enregistrement de référence lorsqu’il existe."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Déchiffre quatre mesures de tablature inconnue à tempo lent, puis joue-les au métronome sans t’arrêter."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Déchiffre quatre mesures de tablature inconnue à tempo lent, puis joue-les au métronome sans t’arrêter."
+    },
+    {
+      "id": "ex_b",
+      "title": "Écoute et contrôle",
+      "instruction": "Enregistre-toi si possible, puis écoute la régularité, la netteté des notes et les éventuels bruits parasites. Recommence à un tempo plus lent si nécessaire."
+    },
+    {
+      "id": "ex_c",
+      "title": "Mémorisation",
+      "instruction": "Explique à voix haute le principe de la leçon et rejoue l’exercice sans regarder la fiche."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Que précise la tablature ?",
+      "answer": "La corde à jouer et la case à frettter."
+    },
+    {
+      "question": "Que faut-il ajouter pour connaître précisément les durées ?",
+      "answer": "Les indications rythmiques ou la notation standard."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Advanced Reading and Sight-Reading",
+      "objective": "Read detailed tablature, understand rhythms and connect tablature with standard notation.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "Tablature indicates strings and frets, while standard notation specifies pitches and durations. The symbols for bends, slides, hammer-ons, pull-offs and vibrato must be read in their rhythmic context."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "First read the bar and its rhythm, then identify the strings and frets. Check the meaning of the symbols and compare with the reference recording when one is available."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Read four bars of unfamiliar tablature at a slow tempo, then play them with a metronome without stopping."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Read four bars of unfamiliar tablature at a slow tempo, then play them with a metronome without stopping."
+        },
+        {
+          "id": "ex_b",
+          "title": "Listen and check",
+          "instruction": "Record yourself if possible, then listen for evenness, clear notes and any unwanted noise. Start again at a slower tempo if necessary."
+        },
+        {
+          "id": "ex_c",
+          "title": "Recall",
+          "instruction": "Explain the main principle of the lesson aloud, then repeat the exercise without looking at the lesson sheet."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What does tablature specify?",
+          "answer": "Which string to play and which fret to use."
+        },
+        {
+          "question": "What is needed to know the exact durations?",
+          "answer": "Rhythmic indications or standard notation."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Lecture et déchiffrage avancés",
+      "objective": "Lire une tablature détaillée, comprendre les rythmes et relier tablature et notation standard.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "La tablature indique les cordes et les cases, tandis que la notation standard précise les hauteurs et les durées. Les symboles de bend, slide, hammer-on, pull-off et vibrato doivent être lus avec le contexte rythmique."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Lis d’abord la mesure et le rythme, puis repère les cordes et les cases. Vérifie le sens des symboles et compare avec l’enregistrement de référence lorsqu’il existe."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Déchiffre quatre mesures de tablature inconnue à tempo lent, puis joue-les au métronome sans t’arrêter."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Déchiffre quatre mesures de tablature inconnue à tempo lent, puis joue-les au métronome sans t’arrêter."
+        },
+        {
+          "id": "ex_b",
+          "title": "Écoute et contrôle",
+          "instruction": "Enregistre-toi si possible, puis écoute la régularité, la netteté des notes et les éventuels bruits parasites. Recommence à un tempo plus lent si nécessaire."
+        },
+        {
+          "id": "ex_c",
+          "title": "Mémorisation",
+          "instruction": "Explique à voix haute le principe de la leçon et rejoue l’exercice sans regarder la fiche."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Que précise la tablature ?",
+          "answer": "La corde à jouer et la case à frettter."
+        },
+        {
+          "question": "Que faut-il ajouter pour connaître précisément les durées ?",
+          "answer": "Les indications rythmiques ou la notation standard."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

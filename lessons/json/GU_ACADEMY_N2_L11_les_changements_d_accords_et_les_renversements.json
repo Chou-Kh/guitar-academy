@@ -1,0 +1,208 @@
+{
+  "id": "N2-L11",
+  "level": {
+    "id": "N2",
+    "name_fr": "Fondamentaux",
+    "name_en": "Fundamentals"
+  },
+  "order": 11,
+  "title": {
+    "fr": "Les changements d’accords et les renversements",
+    "en": "Chord Changes and Inversions"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Fluidifier les changements d’accords et découvrir les renversements pour limiter les déplacements.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Un renversement place une autre note de l’accord à la basse ou dans la voix la plus grave. Les positions rapprochées réduisent les déplacements et rendent l’accompagnement plus fluide."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Repère les notes communes entre deux accords. Garde les doigts qui peuvent rester en place et déplace seulement ceux qui doivent changer. Travaille les triades sur les cordes aiguës."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Enchaîne C–G–Am–F en cherchant les positions les plus proches, puis joue la progression en triades."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Enchaîne C–G–Am–F en cherchant les positions les plus proches, puis joue la progression en triades."
+    },
+    {
+      "id": "ex_b",
+      "title": "Changements sans pause",
+      "instruction": "Enchaîne Do – Sol – La m – Fa à 70 BPM, un accord par mesure, en préparant le suivant pendant le dernier temps. Aucun blanc ne doit s’entendre."
+    },
+    {
+      "id": "ex_c",
+      "title": "Trois positions de Do",
+      "instruction": "Trouve trois façons de jouer l’accord de Do (fondamentale, 1er et 2e renversement) sur les cordes aiguës et passe de l’une à l’autre en douceur."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Pourquoi utiliser des renversements ?",
+      "answer": "Pour rapprocher les voix et rendre les transitions plus fluides."
+    },
+    {
+      "question": "Quel doigt peut-on garder lors d’un changement ?",
+      "answer": "Tout doigt qui maintient une note commune."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Chord Changes and Inversions",
+      "objective": "Make chord changes smoother and explore inversions to reduce movement.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "An inversion places a different chord note in the bass or lowest voice. Close-position shapes reduce movement and make accompaniment smoother."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Identify notes shared by two chords. Keep any fingers that can stay in place and move only the ones that need to change. Practise triads on the higher strings."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Move through C–G–Am–F using the closest possible positions, then play the progression as triads."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Move through C–G–Am–F using the closest possible positions, then play the progression as triads."
+        },
+        {
+          "id": "ex_b",
+          "title": "Seamless changes",
+          "instruction": "Play C – G – Am – F at 70 BPM, one chord per bar, preparing the next one on the last beat. There should be no gaps."
+        },
+        {
+          "id": "ex_c",
+          "title": "Three C shapes",
+          "instruction": "Find three ways to play a C chord (root position, 1st and 2nd inversion) on the high strings and move smoothly between them."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Why use inversions?",
+          "answer": "To keep the voices close together and make transitions smoother."
+        },
+        {
+          "question": "Which finger can you keep in place during a chord change?",
+          "answer": "Any finger that holds a note shared by both chords."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Les changements d’accords et les renversements",
+      "objective": "Fluidifier les changements d’accords et découvrir les renversements pour limiter les déplacements.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Un renversement place une autre note de l’accord à la basse ou dans la voix la plus grave. Les positions rapprochées réduisent les déplacements et rendent l’accompagnement plus fluide."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Repère les notes communes entre deux accords. Garde les doigts qui peuvent rester en place et déplace seulement ceux qui doivent changer. Travaille les triades sur les cordes aiguës."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Enchaîne C–G–Am–F en cherchant les positions les plus proches, puis joue la progression en triades."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Enchaîne C–G–Am–F en cherchant les positions les plus proches, puis joue la progression en triades."
+        },
+        {
+          "id": "ex_b",
+          "title": "Changements sans pause",
+          "instruction": "Enchaîne Do – Sol – La m – Fa à 70 BPM, un accord par mesure, en préparant le suivant pendant le dernier temps. Aucun blanc ne doit s’entendre."
+        },
+        {
+          "id": "ex_c",
+          "title": "Trois positions de Do",
+          "instruction": "Trouve trois façons de jouer l’accord de Do (fondamentale, 1er et 2e renversement) sur les cordes aiguës et passe de l’une à l’autre en douceur."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Pourquoi utiliser des renversements ?",
+          "answer": "Pour rapprocher les voix et rendre les transitions plus fluides."
+        },
+        {
+          "question": "Quel doigt peut-on garder lors d’un changement ?",
+          "answer": "Tout doigt qui maintient une note commune."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

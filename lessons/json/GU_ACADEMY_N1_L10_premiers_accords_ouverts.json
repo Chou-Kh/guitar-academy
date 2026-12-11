@@ -1,0 +1,224 @@
+{
+  "id": "N1-L10",
+  "level": {
+    "id": "N1",
+    "name_fr": "Débutant",
+    "name_en": "Beginner"
+  },
+  "order": 10,
+  "title": {
+    "fr": "Premiers accords ouverts",
+    "en": "Your First Open Chords"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Former et faire sonner les accords ouverts majeurs et mineurs les plus courants.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Un accord rassemble plusieurs notes jouées ensemble. Les premiers accords ouverts utilisent des cordes à vide et des doigtés proches du sillet : Em, E, Am, A, D, Dm, C et G."
+    },
+    {
+      "title": "🖼 Lire un diagramme d’accord",
+      "content": "<figure class=\"ill\"><div style=\"display:flex;flex-wrap:wrap;gap:8px\"><svg viewBox=\"0 0 140 160\" width=\"140\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" stroke=\"currentColor\"><text x=\"70\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">Mi m</text><line x1=\"15\" y1=\"30\" x2=\"15\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"37\" y1=\"30\" x2=\"37\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"30\" x2=\"59\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"81\" y1=\"30\" x2=\"81\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"103\" y1=\"30\" x2=\"103\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"125\" y1=\"30\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"30\" x2=\"125\" y2=\"30\" stroke-width=\"5\"/><line x1=\"15\" y1=\"60\" x2=\"125\" y2=\"60\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"90\" x2=\"125\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"120\" x2=\"125\" y2=\"120\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"150\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"103\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"81\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"59\" cy=\"75\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"59\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">3</text><circle cx=\"37\" cy=\"75\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"37\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">2</text><circle cx=\"15\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/></svg><svg viewBox=\"0 0 140 160\" width=\"140\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" stroke=\"currentColor\"><text x=\"70\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">La m</text><line x1=\"15\" y1=\"30\" x2=\"15\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"37\" y1=\"30\" x2=\"37\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"30\" x2=\"59\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"81\" y1=\"30\" x2=\"81\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"103\" y1=\"30\" x2=\"103\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"125\" y1=\"30\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"30\" x2=\"125\" y2=\"30\" stroke-width=\"5\"/><line x1=\"15\" y1=\"60\" x2=\"125\" y2=\"60\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"90\" x2=\"125\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"120\" x2=\"125\" y2=\"120\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"150\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"103\" cy=\"45\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"103\" y=\"49\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">1</text><circle cx=\"81\" cy=\"75\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"81\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">3</text><circle cx=\"59\" cy=\"75\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"59\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">2</text><circle cx=\"37\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"15\" y=\"26\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">✕</text></svg><svg viewBox=\"0 0 140 160\" width=\"140\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" stroke=\"currentColor\"><text x=\"70\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">Do</text><line x1=\"15\" y1=\"30\" x2=\"15\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"37\" y1=\"30\" x2=\"37\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"30\" x2=\"59\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"81\" y1=\"30\" x2=\"81\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"103\" y1=\"30\" x2=\"103\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"125\" y1=\"30\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"30\" x2=\"125\" y2=\"30\" stroke-width=\"5\"/><line x1=\"15\" y1=\"60\" x2=\"125\" y2=\"60\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"90\" x2=\"125\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"120\" x2=\"125\" y2=\"120\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"150\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"103\" cy=\"45\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"103\" y=\"49\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">1</text><circle cx=\"81\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"59\" cy=\"75\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"59\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">2</text><circle cx=\"37\" cy=\"105\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"37\" y=\"109\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">3</text><text x=\"15\" y=\"26\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">✕</text></svg></div><figcaption>Chiffre = doigt à utiliser · ○ = corde jouée à vide · ✕ = ne pas jouer cette corde · Corde grave à gauche</figcaption></figure><figcaption>Le diagramme représente le manche vu de face : les traits verticaux sont les cordes, les traits horizontaux les frettes. Pose chaque doigt indiqué, puis gratte.</figcaption>"
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Place les doigts sans toucher les cordes voisines. Gratte lentement les cordes indiquées par le diagramme d’accord et vérifie chaque corde une par une."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Travaille Em, Am et D : forme l’accord, joue les cordes une à une, corrige les cordes étouffées puis gratte l’accord complet."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Travaille Em, Am et D : forme l’accord, joue les cordes une à une, corrige les cordes étouffées puis gratte l’accord complet."
+    },
+    {
+      "id": "ex_b",
+      "title": "Construire l’accord",
+      "instruction": "Dans l’onglet Outils, écoute Mi m, La m et Do. Place chaque accord doigt par doigt, puis joue les cordes une à une : chaque note doit sonner clairement."
+    },
+    {
+      "id": "ex_c",
+      "title": "Changements en une minute",
+      "instruction": "Alterne Mi m et La m pendant une minute en comptant les changements réussis. Note ton score et essaie de le battre à chaque séance, puis fais pareil avec La m et Do."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Que signifie « corde à vide » dans un accord ?",
+      "answer": "Une corde jouée sans être frettée."
+    },
+    {
+      "question": "Pourquoi vérifier les cordes une par une ?",
+      "answer": "Pour repérer les cordes étouffées ou qui frisent."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Your First Open Chords",
+      "objective": "Form and play some of the most common major and minor open chords.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "A chord combines several notes played together. The first open chords use open strings and finger shapes close to the nut: Em, E, Am, A, D, Dm, C and G."
+        },
+        {
+          "title": "🖼 Reading a chord chart",
+          "content": "<figure class=\"ill\"><div style=\"display:flex;flex-wrap:wrap;gap:8px\"><svg viewBox=\"0 0 140 160\" width=\"140\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" stroke=\"currentColor\"><text x=\"70\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">Em</text><line x1=\"15\" y1=\"30\" x2=\"15\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"37\" y1=\"30\" x2=\"37\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"30\" x2=\"59\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"81\" y1=\"30\" x2=\"81\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"103\" y1=\"30\" x2=\"103\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"125\" y1=\"30\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"30\" x2=\"125\" y2=\"30\" stroke-width=\"5\"/><line x1=\"15\" y1=\"60\" x2=\"125\" y2=\"60\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"90\" x2=\"125\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"120\" x2=\"125\" y2=\"120\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"150\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"103\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"81\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"59\" cy=\"75\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"59\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">3</text><circle cx=\"37\" cy=\"75\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"37\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">2</text><circle cx=\"15\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/></svg><svg viewBox=\"0 0 140 160\" width=\"140\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" stroke=\"currentColor\"><text x=\"70\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">Am</text><line x1=\"15\" y1=\"30\" x2=\"15\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"37\" y1=\"30\" x2=\"37\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"30\" x2=\"59\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"81\" y1=\"30\" x2=\"81\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"103\" y1=\"30\" x2=\"103\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"125\" y1=\"30\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"30\" x2=\"125\" y2=\"30\" stroke-width=\"5\"/><line x1=\"15\" y1=\"60\" x2=\"125\" y2=\"60\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"90\" x2=\"125\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"120\" x2=\"125\" y2=\"120\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"150\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"103\" cy=\"45\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"103\" y=\"49\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">1</text><circle cx=\"81\" cy=\"75\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"81\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">3</text><circle cx=\"59\" cy=\"75\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"59\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">2</text><circle cx=\"37\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"15\" y=\"26\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">✕</text></svg><svg viewBox=\"0 0 140 160\" width=\"140\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" stroke=\"currentColor\"><text x=\"70\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">C</text><line x1=\"15\" y1=\"30\" x2=\"15\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"37\" y1=\"30\" x2=\"37\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"30\" x2=\"59\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"81\" y1=\"30\" x2=\"81\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"103\" y1=\"30\" x2=\"103\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"125\" y1=\"30\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"30\" x2=\"125\" y2=\"30\" stroke-width=\"5\"/><line x1=\"15\" y1=\"60\" x2=\"125\" y2=\"60\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"90\" x2=\"125\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"120\" x2=\"125\" y2=\"120\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"150\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"103\" cy=\"45\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"103\" y=\"49\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">1</text><circle cx=\"81\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"59\" cy=\"75\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"59\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">2</text><circle cx=\"37\" cy=\"105\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"37\" y=\"109\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">3</text><text x=\"15\" y=\"26\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">✕</text></svg></div><figcaption>Number = finger to use · ○ = open string · ✕ = don’t play this string · Low string on the left</figcaption></figure><figcaption>The chart shows the neck facing you: vertical lines are strings, horizontal lines are frets. Place each finger shown, then strum.</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Place your fingers without touching neighbouring strings. Strum the strings indicated by the chord diagram slowly and check each string one at a time."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Work on Em, Am and D: form the chord, play the strings one by one, correct any muted strings, then strum the full chord."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Work on Em, Am and D: form each chord, play the strings one by one, correct any muted strings, then strum the full chord."
+        },
+        {
+          "id": "ex_b",
+          "title": "Build the chord",
+          "instruction": "In the Tools tab, listen to Em, Am and C. Place each chord finger by finger, then pick the strings one by one: every note must ring clearly."
+        },
+        {
+          "id": "ex_c",
+          "title": "One-minute changes",
+          "instruction": "Switch between Em and Am for one minute and count clean changes. Write down your score and try to beat it each session, then do the same with Am and C."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What does an “open string” mean in a chord?",
+          "answer": "A string played without fretting it."
+        },
+        {
+          "question": "Why should you check the strings one by one?",
+          "answer": "To find muted strings or strings that buzz."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Premiers accords ouverts",
+      "objective": "Former et faire sonner les accords ouverts majeurs et mineurs les plus courants.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Un accord rassemble plusieurs notes jouées ensemble. Les premiers accords ouverts utilisent des cordes à vide et des doigtés proches du sillet : Em, E, Am, A, D, Dm, C et G."
+        },
+        {
+          "title": "🖼 Lire un diagramme d’accord",
+          "content": "<figure class=\"ill\"><div style=\"display:flex;flex-wrap:wrap;gap:8px\"><svg viewBox=\"0 0 140 160\" width=\"140\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" stroke=\"currentColor\"><text x=\"70\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">Mi m</text><line x1=\"15\" y1=\"30\" x2=\"15\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"37\" y1=\"30\" x2=\"37\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"30\" x2=\"59\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"81\" y1=\"30\" x2=\"81\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"103\" y1=\"30\" x2=\"103\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"125\" y1=\"30\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"30\" x2=\"125\" y2=\"30\" stroke-width=\"5\"/><line x1=\"15\" y1=\"60\" x2=\"125\" y2=\"60\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"90\" x2=\"125\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"120\" x2=\"125\" y2=\"120\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"150\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"103\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"81\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"59\" cy=\"75\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"59\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">3</text><circle cx=\"37\" cy=\"75\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"37\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">2</text><circle cx=\"15\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/></svg><svg viewBox=\"0 0 140 160\" width=\"140\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" stroke=\"currentColor\"><text x=\"70\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">La m</text><line x1=\"15\" y1=\"30\" x2=\"15\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"37\" y1=\"30\" x2=\"37\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"30\" x2=\"59\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"81\" y1=\"30\" x2=\"81\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"103\" y1=\"30\" x2=\"103\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"125\" y1=\"30\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"30\" x2=\"125\" y2=\"30\" stroke-width=\"5\"/><line x1=\"15\" y1=\"60\" x2=\"125\" y2=\"60\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"90\" x2=\"125\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"120\" x2=\"125\" y2=\"120\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"150\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"103\" cy=\"45\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"103\" y=\"49\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">1</text><circle cx=\"81\" cy=\"75\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"81\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">3</text><circle cx=\"59\" cy=\"75\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"59\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">2</text><circle cx=\"37\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"15\" y=\"26\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">✕</text></svg><svg viewBox=\"0 0 140 160\" width=\"140\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" stroke=\"currentColor\"><text x=\"70\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">Do</text><line x1=\"15\" y1=\"30\" x2=\"15\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"37\" y1=\"30\" x2=\"37\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"30\" x2=\"59\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"81\" y1=\"30\" x2=\"81\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"103\" y1=\"30\" x2=\"103\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"125\" y1=\"30\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"30\" x2=\"125\" y2=\"30\" stroke-width=\"5\"/><line x1=\"15\" y1=\"60\" x2=\"125\" y2=\"60\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"90\" x2=\"125\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"120\" x2=\"125\" y2=\"120\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"150\" x2=\"125\" y2=\"150\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"103\" cy=\"45\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"103\" y=\"49\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">1</text><circle cx=\"81\" cy=\"21\" r=\"5\" fill=\"none\" stroke-width=\"1.5\"/><circle cx=\"59\" cy=\"75\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"59\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">2</text><circle cx=\"37\" cy=\"105\" r=\"9\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"37\" y=\"109\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">3</text><text x=\"15\" y=\"26\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">✕</text></svg></div><figcaption>Chiffre = doigt à utiliser · ○ = corde jouée à vide · ✕ = ne pas jouer cette corde · Corde grave à gauche</figcaption></figure><figcaption>Le diagramme représente le manche vu de face : les traits verticaux sont les cordes, les traits horizontaux les frettes. Pose chaque doigt indiqué, puis gratte.</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Place les doigts sans toucher les cordes voisines. Gratte lentement les cordes indiquées par le diagramme d’accord et vérifie chaque corde une par une."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Travaille Em, Am et D : forme l’accord, joue les cordes une à une, corrige les cordes étouffées puis gratte l’accord complet."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Travaille Em, Am et D : forme l’accord, joue les cordes une à une, corrige les cordes étouffées puis gratte l’accord complet."
+        },
+        {
+          "id": "ex_b",
+          "title": "Construire l’accord",
+          "instruction": "Dans l’onglet Outils, écoute Mi m, La m et Do. Place chaque accord doigt par doigt, puis joue les cordes une à une : chaque note doit sonner clairement."
+        },
+        {
+          "id": "ex_c",
+          "title": "Changements en une minute",
+          "instruction": "Alterne Mi m et La m pendant une minute en comptant les changements réussis. Note ton score et essaie de le battre à chaque séance, puis fais pareil avec La m et Do."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Que signifie « corde à vide » dans un accord ?",
+          "answer": "Une corde jouée sans être frettée."
+        },
+        {
+          "question": "Pourquoi vérifier les cordes une par une ?",
+          "answer": "Pour repérer les cordes étouffées ou qui frisent."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  },
+  "translation_status": {
+    "fr": "source",
+    "en": "translated_level_1_v1"
+  }
+}

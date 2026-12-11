@@ -1,0 +1,208 @@
+{
+  "id": "N2-L01",
+  "level": {
+    "id": "N2",
+    "name_fr": "Fondamentaux",
+    "name_en": "Fundamentals"
+  },
+  "order": 1,
+  "title": {
+    "fr": "Les notes sur tout le manche",
+    "en": "Notes Across the Entire Fretboard"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Retrouver les notes naturelles et altérées sur les six cordes jusqu’à la 12e case.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Les notes se répètent à l’octave sur la 12e case. Les repères de cases et les formes d’octaves aident à cartographier le manche, mais il faut aussi apprendre les noms de notes."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Mémorise d’abord les notes des cordes à vide, puis les cases 5, 7 et 12. Utilise les octaves pour retrouver une note sur une corde voisine et vérifie avec le nom de la note."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Choisis une note (par exemple Sol) et retrouve-la sur les six cordes jusqu’à la 12e case."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Choisis une note (par exemple Sol) et retrouve-la sur les six cordes jusqu’à la 12e case."
+    },
+    {
+      "id": "ex_b",
+      "title": "Quiz du manche avancé",
+      "instruction": "Dans l’onglet Outils, fais le quiz « Trouve la note sur le manche » jusqu’à une série de 20, en visant les cordes Ré, Sol et Si, souvent moins connues."
+    },
+    {
+      "id": "ex_c",
+      "title": "Une note, six cordes",
+      "instruction": "Choisis une note par jour et joue-la sur les six cordes en moins de 15 secondes, au métronome à 60 BPM : une position par temps."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Que se passe-t-il à la 12e case ?",
+      "answer": "Les notes retrouvent le nom des cordes à vide, une octave plus haut."
+    },
+    {
+      "question": "Quelle méthode aide à cartographier le manche ?",
+      "answer": "Repères de cases, notes des cordes à vide et formes d’octaves."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Notes Across the Entire Fretboard",
+      "objective": "Find natural and altered notes on all six strings up to the 12th fret.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "Notes repeat at the octave on the 12th fret. Fret markers and octave shapes help map the fretboard, but you also need to learn the note names."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "First memorise the open-string notes, then the notes at frets 5, 7 and 12. Use octave shapes to find a note on a neighbouring string, and check it by naming the note."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Choose a note (for example, G) and find it on all six strings up to the 12th fret."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Choose a note (for example, G) and find it on all six strings up to the 12th fret."
+        },
+        {
+          "id": "ex_b",
+          "title": "Advanced neck quiz",
+          "instruction": "In the Tools tab, play “Find the note on the neck” until you reach a streak of 20, focusing on the D, G and B strings, which are often less familiar."
+        },
+        {
+          "id": "ex_c",
+          "title": "One note, six strings",
+          "instruction": "Pick a note each day and play it on all six strings in under 15 seconds, with the metronome at 60 BPM: one position per beat."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What happens at the 12th fret?",
+          "answer": "The notes have the same names as the open strings, one octave higher."
+        },
+        {
+          "question": "Which method helps map the fretboard?",
+          "answer": "Fret markers, open-string notes and octave shapes."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Les notes sur tout le manche",
+      "objective": "Retrouver les notes naturelles et altérées sur les six cordes jusqu’à la 12e case.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Les notes se répètent à l’octave sur la 12e case. Les repères de cases et les formes d’octaves aident à cartographier le manche, mais il faut aussi apprendre les noms de notes."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Mémorise d’abord les notes des cordes à vide, puis les cases 5, 7 et 12. Utilise les octaves pour retrouver une note sur une corde voisine et vérifie avec le nom de la note."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Choisis une note (par exemple Sol) et retrouve-la sur les six cordes jusqu’à la 12e case."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Choisis une note (par exemple Sol) et retrouve-la sur les six cordes jusqu’à la 12e case."
+        },
+        {
+          "id": "ex_b",
+          "title": "Quiz du manche avancé",
+          "instruction": "Dans l’onglet Outils, fais le quiz « Trouve la note sur le manche » jusqu’à une série de 20, en visant les cordes Ré, Sol et Si, souvent moins connues."
+        },
+        {
+          "id": "ex_c",
+          "title": "Une note, six cordes",
+          "instruction": "Choisis une note par jour et joue-la sur les six cordes en moins de 15 secondes, au métronome à 60 BPM : une position par temps."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Que se passe-t-il à la 12e case ?",
+          "answer": "Les notes retrouvent le nom des cordes à vide, une octave plus haut."
+        },
+        {
+          "question": "Quelle méthode aide à cartographier le manche ?",
+          "answer": "Repères de cases, notes des cordes à vide et formes d’octaves."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

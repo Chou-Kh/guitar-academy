@@ -1,0 +1,212 @@
+{
+  "id": "N1-L02",
+  "level": {
+    "id": "N1",
+    "name_fr": "Débutant",
+    "name_en": "Beginner"
+  },
+  "order": 2,
+  "title": {
+    "fr": "Tenir correctement sa guitare",
+    "en": "Holding the Guitar Correctly"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Adopter une posture stable, détendue et reproductible, assis comme debout.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "La guitare doit rester stable sans être serrée. Les épaules restent relâchées, le poignet conserve une position naturelle et la sangle répartit le poids lorsque tu joues debout."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Assis, pose le creux du corps sur la cuisse et incline légèrement le manche. Debout, règle la sangle pour retrouver une position proche de celle utilisée assis. Évite de casser le poignet gauche et de lever l’épaule droite."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue lentement une corde à vide en vérifiant que tes épaules, tes avant-bras et tes poignets restent détendus."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue lentement une corde à vide en vérifiant que tes épaules, tes avant-bras et tes poignets restent détendus."
+    },
+    {
+      "id": "ex_b",
+      "title": "Le test du miroir",
+      "instruction": "Assieds-toi face à un miroir, guitare en place, et vérifie trois points : épaules relâchées, manche légèrement relevé, poignet gauche peu cassé. Corrige, puis tiens la position 2 minutes sans tension."
+    },
+    {
+      "id": "ex_c",
+      "title": "Debout et assis",
+      "instruction": "Passe trois fois de la position assise à la position debout avec la sangle, en gardant la guitare à la même hauteur. Le manche ne doit pas plonger quand tu lâches la main gauche."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quel est le signe d’une posture à corriger ?",
+      "answer": "Une douleur, une tension persistante ou un poignet fortement cassé."
+    },
+    {
+      "question": "Pourquoi régler la sangle ?",
+      "answer": "Pour conserver une position confortable et régulière."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Holding the Guitar Correctly",
+      "objective": "Adopt a stable, relaxed and repeatable posture, both sitting and standing.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "The guitar should remain stable without being gripped tightly. Keep your shoulders relaxed, your wrist in a natural position, and use the strap to distribute the instrument’s weight when standing."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "When sitting, rest the curve of the guitar body on your thigh and angle the neck slightly upward. When standing, adjust the strap so the guitar sits in a position close to the one you use while seated. Avoid sharply bending your fretting wrist or raising your picking shoulder."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play an open string slowly while checking that your shoulders, forearms and wrists remain relaxed."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play an open string slowly, checking that your shoulders, forearms and wrists stay relaxed."
+        },
+        {
+          "id": "ex_b",
+          "title": "Mirror check",
+          "instruction": "Sit in front of a mirror with the guitar and check three points: relaxed shoulders, neck slightly raised, left wrist not overbent. Fix what’s off, then hold the position for 2 minutes without tension."
+        },
+        {
+          "id": "ex_c",
+          "title": "Seated and standing",
+          "instruction": "Switch three times between sitting and standing with the strap, keeping the guitar at the same height. The neck shouldn’t dive when you let go with your left hand."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What is a sign that your posture needs adjusting?",
+          "answer": "Pain, persistent tension or a sharply bent wrist."
+        },
+        {
+          "question": "Why should you adjust the strap?",
+          "answer": "To maintain a comfortable and consistent playing position."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Tenir correctement sa guitare",
+      "objective": "Adopter une posture stable, détendue et reproductible, assis comme debout.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "La guitare doit rester stable sans être serrée. Les épaules restent relâchées, le poignet conserve une position naturelle et la sangle répartit le poids lorsque tu joues debout."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Assis, pose le creux du corps sur la cuisse et incline légèrement le manche. Debout, règle la sangle pour retrouver une position proche de celle utilisée assis. Évite de casser le poignet gauche et de lever l’épaule droite."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue lentement une corde à vide en vérifiant que tes épaules, tes avant-bras et tes poignets restent détendus."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue lentement une corde à vide en vérifiant que tes épaules, tes avant-bras et tes poignets restent détendus."
+        },
+        {
+          "id": "ex_b",
+          "title": "Le test du miroir",
+          "instruction": "Assieds-toi face à un miroir, guitare en place, et vérifie trois points : épaules relâchées, manche légèrement relevé, poignet gauche peu cassé. Corrige, puis tiens la position 2 minutes sans tension."
+        },
+        {
+          "id": "ex_c",
+          "title": "Debout et assis",
+          "instruction": "Passe trois fois de la position assise à la position debout avec la sangle, en gardant la guitare à la même hauteur. Le manche ne doit pas plonger quand tu lâches la main gauche."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quel est le signe d’une posture à corriger ?",
+          "answer": "Une douleur, une tension persistante ou un poignet fortement cassé."
+        },
+        {
+          "question": "Pourquoi régler la sangle ?",
+          "answer": "Pour conserver une position confortable et régulière."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  },
+  "translation_status": {
+    "fr": "source",
+    "en": "translated_level_1_v1"
+  }
+}

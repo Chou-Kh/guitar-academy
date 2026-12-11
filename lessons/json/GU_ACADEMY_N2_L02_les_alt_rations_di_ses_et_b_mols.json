@@ -1,0 +1,208 @@
+{
+  "id": "N2-L02",
+  "level": {
+    "id": "N2",
+    "name_fr": "Fondamentaux",
+    "name_en": "Fundamentals"
+  },
+  "order": 2,
+  "title": {
+    "fr": "Les altérations : dièses et bémols",
+    "en": "Accidentals: Sharps and Flats"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Lire et utiliser dièses, bémols et équivalences enharmoniques sur le manche.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Un dièse élève une note d’un demi-ton ; un bémol l’abaisse d’un demi-ton. Sur une guitare tempérée, Fa♯ et Sol♭ désignent la même hauteur dans le contexte approprié."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Entre deux notes naturelles, il n’y a pas toujours une note intermédiaire : Mi–Fa et Si–Do sont déjà séparés d’un demi-ton. Repère les notes altérées sur une même corde."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue chromatiquement de Mi à La sur la corde grave en nommant les notes avec dièses, puis repère quelques équivalences en bémols."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue chromatiquement de Mi à La sur la corde grave en nommant les notes avec dièses, puis repère quelques équivalences en bémols."
+    },
+    {
+      "id": "ex_b",
+      "title": "Double nom",
+      "instruction": "Sur la corde de La, joue chaque case de 0 à 12 et donne les deux noms des notes altérées (La♯ / Si♭, Do♯ / Ré♭…)."
+    },
+    {
+      "id": "ex_c",
+      "title": "Chasse aux bémols",
+      "instruction": "Sans regarder la fiche, trouve sur la corde de Mi grave : Si♭, Mi♭, La♭ et Ré♭. Vérifie ensuite avec le quiz du manche."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Que fait un dièse ?",
+      "answer": "Il élève la note d’un demi-ton."
+    },
+    {
+      "question": "Quelles notes naturelles sont séparées d’un demi-ton ?",
+      "answer": "Mi–Fa et Si–Do."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Accidentals: Sharps and Flats",
+      "objective": "Read and use sharps, flats and enharmonic equivalents on the fretboard.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "A sharp raises a note by one semitone; a flat lowers it by one semitone. On an equal-tempered guitar, F-sharp and G-flat refer to the same pitch in the appropriate context."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "There is not always an intermediate note between two natural notes: E–F and B–C are already one semitone apart. Find altered notes along a single string."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play chromatically from E to A on the low string, naming the notes with sharps, then identify a few flat equivalents."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play chromatically from E to A on the low string, naming the notes with sharps, then identify a few flat equivalents."
+        },
+        {
+          "id": "ex_b",
+          "title": "Two names",
+          "instruction": "On the A string, play every fret from 0 to 12 and give both names of each accidental (A♯ / B♭, C♯ / D♭…)."
+        },
+        {
+          "id": "ex_c",
+          "title": "Flat hunt",
+          "instruction": "Without the sheet, find B♭, E♭, A♭ and D♭ on the low E string. Then check yourself with the neck quiz."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What does a sharp do?",
+          "answer": "It raises a note by one semitone."
+        },
+        {
+          "question": "Which natural notes are one semitone apart?",
+          "answer": "E–F and B–C."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Les altérations : dièses et bémols",
+      "objective": "Lire et utiliser dièses, bémols et équivalences enharmoniques sur le manche.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Un dièse élève une note d’un demi-ton ; un bémol l’abaisse d’un demi-ton. Sur une guitare tempérée, Fa♯ et Sol♭ désignent la même hauteur dans le contexte approprié."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Entre deux notes naturelles, il n’y a pas toujours une note intermédiaire : Mi–Fa et Si–Do sont déjà séparés d’un demi-ton. Repère les notes altérées sur une même corde."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue chromatiquement de Mi à La sur la corde grave en nommant les notes avec dièses, puis repère quelques équivalences en bémols."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue chromatiquement de Mi à La sur la corde grave en nommant les notes avec dièses, puis repère quelques équivalences en bémols."
+        },
+        {
+          "id": "ex_b",
+          "title": "Double nom",
+          "instruction": "Sur la corde de La, joue chaque case de 0 à 12 et donne les deux noms des notes altérées (La♯ / Si♭, Do♯ / Ré♭…)."
+        },
+        {
+          "id": "ex_c",
+          "title": "Chasse aux bémols",
+          "instruction": "Sans regarder la fiche, trouve sur la corde de Mi grave : Si♭, Mi♭, La♭ et Ré♭. Vérifie ensuite avec le quiz du manche."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Que fait un dièse ?",
+          "answer": "Il élève la note d’un demi-ton."
+        },
+        {
+          "question": "Quelles notes naturelles sont séparées d’un demi-ton ?",
+          "answer": "Mi–Fa et Si–Do."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

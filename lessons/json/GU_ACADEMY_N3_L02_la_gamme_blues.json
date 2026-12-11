@@ -1,0 +1,208 @@
+{
+  "id": "N3-L02",
+  "level": {
+    "id": "N3",
+    "name_fr": "Intermédiaire",
+    "name_en": "Intermediate"
+  },
+  "order": 2,
+  "title": {
+    "fr": "La gamme blues",
+    "en": "The Blues Scale"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Ajouter la blue note à la pentatonique mineure et l’utiliser avec intention.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "La gamme blues ajoute une quinte diminuée (b5) à la pentatonique mineure. Cette note crée une tension expressive qui fonctionne particulièrement bien lorsqu’elle est traitée comme une note de passage."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "En La, ajoute Ré♯/Mi♭ entre Ré et Mi. Écoute la tension et résous-la vers une note stable, sans rester systématiquement sur la blue note."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Improvise quatre mesures en La blues en utilisant la blue note une ou deux fois et en résolvant clairement tes phrases."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Improvise quatre mesures en La blues en utilisant la blue note une ou deux fois et en résolvant clairement tes phrases."
+    },
+    {
+      "id": "ex_b",
+      "title": "Trouver la blue note",
+      "instruction": "Ajoute la blue note (Ré♯, case 6 sur la corde de La) à la boîte pentatonique. Glisse dessus puis résous tout de suite sur une note voisine : elle doit sonner comme un passage, pas comme une fausse note."
+    },
+    {
+      "id": "ex_c",
+      "title": "Blues en 12 mesures",
+      "instruction": "Sur une grille blues en La (La7 4 mesures, Ré7 2, La7 2, Mi7 1, Ré7 1, La7 2), improvise avec la gamme blues en jouant peu de notes et en laissant des silences."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quelle note ajoute-t-on à la pentatonique mineure pour obtenir la gamme blues ?",
+      "answer": "La quinte diminuée, b5."
+    },
+    {
+      "question": "Pourquoi la blue note doit-elle être utilisée avec intention ?",
+      "answer": "Elle crée une tension qui gagne à être résolue."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "The Blues Scale",
+      "objective": "Add the blue note to the minor pentatonic scale and use it purposefully.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "The blues scale adds a diminished fifth (b5) to the minor pentatonic scale. This note creates an expressive tension and works particularly well when treated as a passing note."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "In A, add D-sharp/E-flat between D and E. Listen to the tension and resolve it to a stable note rather than staying on the blue note every time."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Improvise four bars in A blues, using the blue note once or twice and clearly resolving your phrases."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Improvise four bars in A blues, using the blue note once or twice and clearly resolving your phrases."
+        },
+        {
+          "id": "ex_b",
+          "title": "Find the blue note",
+          "instruction": "Add the blue note (D♯, 6th fret on the A string) to the pentatonic box. Pass through it and resolve right away to a neighbouring note: it should sound like a passing note, not a mistake."
+        },
+        {
+          "id": "ex_c",
+          "title": "12-bar blues",
+          "instruction": "Over a 12-bar blues in A (A7 4 bars, D7 2, A7 2, E7 1, D7 1, A7 2), improvise with the blues scale using few notes and leaving space."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Which note is added to the minor pentatonic scale to create the blues scale?",
+          "answer": "The diminished fifth, b5."
+        },
+        {
+          "question": "Why should the blue note be used purposefully?",
+          "answer": "It creates tension that benefits from being resolved."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "La gamme blues",
+      "objective": "Ajouter la blue note à la pentatonique mineure et l’utiliser avec intention.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "La gamme blues ajoute une quinte diminuée (b5) à la pentatonique mineure. Cette note crée une tension expressive qui fonctionne particulièrement bien lorsqu’elle est traitée comme une note de passage."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "En La, ajoute Ré♯/Mi♭ entre Ré et Mi. Écoute la tension et résous-la vers une note stable, sans rester systématiquement sur la blue note."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Improvise quatre mesures en La blues en utilisant la blue note une ou deux fois et en résolvant clairement tes phrases."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Improvise quatre mesures en La blues en utilisant la blue note une ou deux fois et en résolvant clairement tes phrases."
+        },
+        {
+          "id": "ex_b",
+          "title": "Trouver la blue note",
+          "instruction": "Ajoute la blue note (Ré♯, case 6 sur la corde de La) à la boîte pentatonique. Glisse dessus puis résous tout de suite sur une note voisine : elle doit sonner comme un passage, pas comme une fausse note."
+        },
+        {
+          "id": "ex_c",
+          "title": "Blues en 12 mesures",
+          "instruction": "Sur une grille blues en La (La7 4 mesures, Ré7 2, La7 2, Mi7 1, Ré7 1, La7 2), improvise avec la gamme blues en jouant peu de notes et en laissant des silences."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quelle note ajoute-t-on à la pentatonique mineure pour obtenir la gamme blues ?",
+          "answer": "La quinte diminuée, b5."
+        },
+        {
+          "question": "Pourquoi la blue note doit-elle être utilisée avec intention ?",
+          "answer": "Elle crée une tension qui gagne à être résolue."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

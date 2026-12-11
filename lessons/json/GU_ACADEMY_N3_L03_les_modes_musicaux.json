@@ -1,0 +1,208 @@
+{
+  "id": "N3-L03",
+  "level": {
+    "id": "N3",
+    "name_fr": "Intermédiaire",
+    "name_en": "Intermediate"
+  },
+  "order": 3,
+  "title": {
+    "fr": "Les modes musicaux",
+    "en": "Musical Modes"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Comprendre les sept modes et reconnaître leur couleur à partir d’une fondamentale.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Les modes sont des organisations de notes autour d’une tonique. Les sept modes issus de la gamme majeure sont ionien, dorien, phrygien, lydien, mixolydien, éolien et locrien."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Compare les degrés caractéristiques : dorien possède une sixte majeure, mixolydien une septième mineure, lydien une quarte augmentée. Fais entendre chaque couleur sur un accord ou un drone stable."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue un motif en La dorien puis en La éolien, en faisant ressortir la sixte différente."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue un motif en La dorien puis en La éolien, en faisant ressortir la sixte différente."
+    },
+    {
+      "id": "ex_b",
+      "title": "Une seule note change",
+      "instruction": "Joue La éolien puis La dorien à la suite, lentement. Repère la seule note différente (Fa ou Fa♯) et chante-la pour entendre la nouvelle couleur."
+    },
+    {
+      "id": "ex_c",
+      "title": "Le mode sur un accord",
+      "instruction": "Sur un accord de Ré majeur tenu (ou une boucle), improvise en La dorien et appuie volontairement sur le Fa♯. Recommence en Ré mixolydien."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quel degré caractérise le mode mixolydien ?",
+      "answer": "La septième mineure."
+    },
+    {
+      "question": "Quel degré caractérise le lydien ?",
+      "answer": "La quarte augmentée."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Musical Modes",
+      "objective": "Understand the seven modes and recognise their colour from a root note.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "Modes are ways of organising notes around a tonic. The seven modes derived from the major scale are Ionian, Dorian, Phrygian, Lydian, Mixolydian, Aeolian and Locrian."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Compare their characteristic degrees: Dorian has a major sixth, Mixolydian a minor seventh, and Lydian an augmented fourth. Make each colour audible over a stable chord or drone."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play a motif in A Dorian, then in A Aeolian, bringing out the different sixth degree."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play a motif in A Dorian, then in A Aeolian, bringing out the different sixth degree."
+        },
+        {
+          "id": "ex_b",
+          "title": "One note changes",
+          "instruction": "Play A Aeolian then A Dorian back to back, slowly. Find the only different note (F or F♯) and sing it to hear the new colour."
+        },
+        {
+          "id": "ex_c",
+          "title": "Mode over a chord",
+          "instruction": "Over a held D major chord (or a loop), improvise in A Dorian and lean on the F♯. Then try D Mixolydian."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Which scale degree characterises the Mixolydian mode?",
+          "answer": "The minor seventh."
+        },
+        {
+          "question": "Which scale degree characterises Lydian?",
+          "answer": "The augmented fourth."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Les modes musicaux",
+      "objective": "Comprendre les sept modes et reconnaître leur couleur à partir d’une fondamentale.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Les modes sont des organisations de notes autour d’une tonique. Les sept modes issus de la gamme majeure sont ionien, dorien, phrygien, lydien, mixolydien, éolien et locrien."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Compare les degrés caractéristiques : dorien possède une sixte majeure, mixolydien une septième mineure, lydien une quarte augmentée. Fais entendre chaque couleur sur un accord ou un drone stable."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue un motif en La dorien puis en La éolien, en faisant ressortir la sixte différente."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue un motif en La dorien puis en La éolien, en faisant ressortir la sixte différente."
+        },
+        {
+          "id": "ex_b",
+          "title": "Une seule note change",
+          "instruction": "Joue La éolien puis La dorien à la suite, lentement. Repère la seule note différente (Fa ou Fa♯) et chante-la pour entendre la nouvelle couleur."
+        },
+        {
+          "id": "ex_c",
+          "title": "Le mode sur un accord",
+          "instruction": "Sur un accord de Ré majeur tenu (ou une boucle), improvise en La dorien et appuie volontairement sur le Fa♯. Recommence en Ré mixolydien."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quel degré caractérise le mode mixolydien ?",
+          "answer": "La septième mineure."
+        },
+        {
+          "question": "Quel degré caractérise le lydien ?",
+          "answer": "La quarte augmentée."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "id": "N4-L02",
+  "level": {
+    "id": "N4",
+    "name_fr": "Avancé",
+    "name_en": "Advanced"
+  },
+  "order": 2,
+  "title": {
+    "fr": "Substitutions harmoniques",
+    "en": "Harmonic Substitutions"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 30,
+    "max": 50
+  },
+  "objective": "Découvrir les substitutions diatoniques et les dominantes secondaires dans une progression.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Une substitution remplace un accord par un autre qui conserve une fonction ou partage des notes importantes. Les dominantes secondaires créent une tension dirigée vers un accord autre que la tonique."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Compare C avec Am (accords partageant deux notes) et G7 avec une dominante secondaire adaptée à l’accord cible. Vérifie toujours la mélodie et le contexte avant de substituer."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Transforme une progression C–Am–Dm–G en essayant une substitution simple, puis compare la couleur et la résolution."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Transforme une progression C–Am–Dm–G en essayant une substitution simple, puis compare la couleur et la résolution."
+    },
+    {
+      "id": "ex_b",
+      "title": "Écoute et contrôle",
+      "instruction": "Enregistre-toi si possible, puis écoute la régularité, la netteté des notes et les éventuels bruits parasites. Recommence à un tempo plus lent si nécessaire."
+    },
+    {
+      "id": "ex_c",
+      "title": "Mémorisation",
+      "instruction": "Explique à voix haute le principe de la leçon et rejoue l’exercice sans regarder la fiche."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Pourquoi une substitution peut-elle fonctionner ?",
+      "answer": "Parce qu’elle conserve une fonction ou des notes communes pertinentes."
+    },
+    {
+      "question": "Vers quel accord tend une dominante secondaire ?",
+      "answer": "Vers l’accord qu’elle tonicise."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Harmonic Substitutions",
+      "objective": "Explore diatonic substitutions and secondary dominants in a progression.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "A substitution replaces a chord with another that preserves a function or shares important notes. Secondary dominants create directed tension towards a chord other than the tonic."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Compare C with Am (chords that share two notes) and G7 with a secondary dominant suited to the target chord. Always check the melody and context before substituting."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Change a C–Am–Dm–G progression by trying a simple substitution, then compare the colour and resolution."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Change a C–Am–Dm–G progression by trying a simple substitution, then compare the colour and resolution."
+        },
+        {
+          "id": "ex_b",
+          "title": "Listen and check",
+          "instruction": "Record yourself if possible, then listen for evenness, clear notes and any unwanted noise. Start again at a slower tempo if necessary."
+        },
+        {
+          "id": "ex_c",
+          "title": "Recall",
+          "instruction": "Explain the main principle of the lesson aloud, then repeat the exercise without looking at the lesson sheet."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Why can a substitution work?",
+          "answer": "Because it preserves a relevant function or shared notes."
+        },
+        {
+          "question": "Which chord does a secondary dominant lead towards?",
+          "answer": "The chord it tonicises."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Substitutions harmoniques",
+      "objective": "Découvrir les substitutions diatoniques et les dominantes secondaires dans une progression.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Une substitution remplace un accord par un autre qui conserve une fonction ou partage des notes importantes. Les dominantes secondaires créent une tension dirigée vers un accord autre que la tonique."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Compare C avec Am (accords partageant deux notes) et G7 avec une dominante secondaire adaptée à l’accord cible. Vérifie toujours la mélodie et le contexte avant de substituer."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Transforme une progression C–Am–Dm–G en essayant une substitution simple, puis compare la couleur et la résolution."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Transforme une progression C–Am–Dm–G en essayant une substitution simple, puis compare la couleur et la résolution."
+        },
+        {
+          "id": "ex_b",
+          "title": "Écoute et contrôle",
+          "instruction": "Enregistre-toi si possible, puis écoute la régularité, la netteté des notes et les éventuels bruits parasites. Recommence à un tempo plus lent si nécessaire."
+        },
+        {
+          "id": "ex_c",
+          "title": "Mémorisation",
+          "instruction": "Explique à voix haute le principe de la leçon et rejoue l’exercice sans regarder la fiche."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Pourquoi une substitution peut-elle fonctionner ?",
+          "answer": "Parce qu’elle conserve une fonction ou des notes communes pertinentes."
+        },
+        {
+          "question": "Vers quel accord tend une dominante secondaire ?",
+          "answer": "Vers l’accord qu’elle tonicise."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

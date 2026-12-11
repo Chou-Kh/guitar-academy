@@ -1,0 +1,208 @@
+{
+  "id": "N3-L05",
+  "level": {
+    "id": "N3",
+    "name_fr": "Intermédiaire",
+    "name_en": "Intermediate"
+  },
+  "order": 5,
+  "title": {
+    "fr": "Le jeu en accords et les voicings",
+    "en": "Chord Playing and Voicings"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Maîtriser les positions d’accords sur plusieurs groupes de cordes et choisir un voicing adapté.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Un voicing est une disposition précise des notes d’un accord. Sur guitare, on peut jouer des accords complets, des triades, des renversements ou des accords à quatre sons selon le registre et le contexte."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Travaille les triades majeures et mineures sur les cordes aiguës, puis compare-les aux accords ouverts et barrés. Évite de jouer toutes les cordes si le voicing n’en demande que trois."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue C, F et G sous forme de triades sur les cordes G-B-E, puis déplace-les vers les cordes D-G-B."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue C, F et G sous forme de triades sur les cordes G-B-E, puis déplace-les vers les cordes D-G-B."
+    },
+    {
+      "id": "ex_b",
+      "title": "Même accord, trois positions",
+      "instruction": "Trouve trois positions de l’accord de Do sur les cordes aiguës, en bas, au milieu et en haut du manche, puis passe de l’une à l’autre en rythme."
+    },
+    {
+      "id": "ex_c",
+      "title": "Voicings proches",
+      "instruction": "Enchaîne Do – Fa – Sol – Do en choisissant à chaque fois la position la plus proche de la précédente : la main doit bouger le moins possible."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Qu’est-ce qu’un voicing ?",
+      "answer": "Une disposition précise des notes d’un accord."
+    },
+    {
+      "question": "Pourquoi jouer des triades plutôt que des accords complets ?",
+      "answer": "Pour obtenir un son plus léger et mieux contrôler le registre."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Chord Playing and Voicings",
+      "objective": "Master chord shapes across several string groups and choose a suitable voicing.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "A voicing is a specific arrangement of the notes in a chord. On guitar, you can play full chords, triads, inversions or four-note chords depending on the register and musical context."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Practise major and minor triads on the higher strings, then compare them with open and barre chords. Avoid strumming every string when the voicing uses only three."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play C, F and G as triads on the G-B-E strings, then move them to the D-G-B strings."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play C, F and G as triads on the G-B-E strings, then move them to the D-G-B strings."
+        },
+        {
+          "id": "ex_b",
+          "title": "One chord, three shapes",
+          "instruction": "Find three C chord shapes on the high strings, low, middle and high on the neck, then switch between them in time."
+        },
+        {
+          "id": "ex_c",
+          "title": "Close voicings",
+          "instruction": "Play C – F – G – C choosing each shape as close as possible to the previous one: your hand should barely move."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What is a voicing?",
+          "answer": "A specific arrangement of the notes in a chord."
+        },
+        {
+          "question": "Why play triads instead of full chords?",
+          "answer": "To create a lighter sound and control the register more precisely."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Le jeu en accords et les voicings",
+      "objective": "Maîtriser les positions d’accords sur plusieurs groupes de cordes et choisir un voicing adapté.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Un voicing est une disposition précise des notes d’un accord. Sur guitare, on peut jouer des accords complets, des triades, des renversements ou des accords à quatre sons selon le registre et le contexte."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Travaille les triades majeures et mineures sur les cordes aiguës, puis compare-les aux accords ouverts et barrés. Évite de jouer toutes les cordes si le voicing n’en demande que trois."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue C, F et G sous forme de triades sur les cordes G-B-E, puis déplace-les vers les cordes D-G-B."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue C, F et G sous forme de triades sur les cordes G-B-E, puis déplace-les vers les cordes D-G-B."
+        },
+        {
+          "id": "ex_b",
+          "title": "Même accord, trois positions",
+          "instruction": "Trouve trois positions de l’accord de Do sur les cordes aiguës, en bas, au milieu et en haut du manche, puis passe de l’une à l’autre en rythme."
+        },
+        {
+          "id": "ex_c",
+          "title": "Voicings proches",
+          "instruction": "Enchaîne Do – Fa – Sol – Do en choisissant à chaque fois la position la plus proche de la précédente : la main doit bouger le moins possible."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Qu’est-ce qu’un voicing ?",
+          "answer": "Une disposition précise des notes d’un accord."
+        },
+        {
+          "question": "Pourquoi jouer des triades plutôt que des accords complets ?",
+          "answer": "Pour obtenir un son plus léger et mieux contrôler le registre."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "id": "N4-L03",
+  "level": {
+    "id": "N4",
+    "name_fr": "Avancé",
+    "name_en": "Advanced"
+  },
+  "order": 3,
+  "title": {
+    "fr": "Accords enrichis et extensions",
+    "en": "Extended Chords and Extensions"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 30,
+    "max": 50
+  },
+  "objective": "Construire et placer les accords de septième, neuvième et autres extensions sur la guitare.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Les accords enrichis ajoutent des tierces au-delà de la quinte : septième, neuvième, onzième ou treizième. Sur guitare, certains voicings omettent des notes non essentielles pour rester jouables."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Travaille maj7, m7 et 7, puis ajoute une 9e sur des positions compactes. Identifie la tierce et la septième, qui définissent souvent la qualité et la fonction de l’accord."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue Cmaj7, Am7, Dm7 et G7 avec des voicings compacts, puis ajoute une neuvième à un accord dominant."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue Cmaj7, Am7, Dm7 et G7 avec des voicings compacts, puis ajoute une neuvième à un accord dominant."
+    },
+    {
+      "id": "ex_b",
+      "title": "Écoute et contrôle",
+      "instruction": "Enregistre-toi si possible, puis écoute la régularité, la netteté des notes et les éventuels bruits parasites. Recommence à un tempo plus lent si nécessaire."
+    },
+    {
+      "id": "ex_c",
+      "title": "Mémorisation",
+      "instruction": "Explique à voix haute le principe de la leçon et rejoue l’exercice sans regarder la fiche."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quelle note distingue souvent un accord 7 d’un maj7 ?",
+      "answer": "La septième mineure au lieu de la septième majeure."
+    },
+    {
+      "question": "Pourquoi omet-on parfois la quinte ?",
+      "answer": "Parce qu’elle est moins déterminante pour la qualité de l’accord."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Extended Chords and Extensions",
+      "objective": "Build and play seventh, ninth and other extended chords on the guitar.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "Extended chords add thirds beyond the fifth: a seventh, ninth, eleventh or thirteenth. On guitar, some voicings omit non-essential notes to remain playable."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Practise maj7, m7 and 7, then add a ninth in compact positions. Identify the third and seventh, which often define the chord quality and function."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play Cmaj7, Am7, Dm7 and G7 with compact voicings, then add a ninth to a dominant chord."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play Cmaj7, Am7, Dm7 and G7 with compact voicings, then add a ninth to a dominant chord."
+        },
+        {
+          "id": "ex_b",
+          "title": "Listen and check",
+          "instruction": "Record yourself if possible, then listen for evenness, clear notes and any unwanted noise. Start again at a slower tempo if necessary."
+        },
+        {
+          "id": "ex_c",
+          "title": "Recall",
+          "instruction": "Explain the main principle of the lesson aloud, then repeat the exercise without looking at the lesson sheet."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Which note often distinguishes a 7 chord from a maj7 chord?",
+          "answer": "A minor seventh instead of a major seventh."
+        },
+        {
+          "question": "Why is the fifth sometimes omitted?",
+          "answer": "Because it is less important in defining the chord quality."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Accords enrichis et extensions",
+      "objective": "Construire et placer les accords de septième, neuvième et autres extensions sur la guitare.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Les accords enrichis ajoutent des tierces au-delà de la quinte : septième, neuvième, onzième ou treizième. Sur guitare, certains voicings omettent des notes non essentielles pour rester jouables."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Travaille maj7, m7 et 7, puis ajoute une 9e sur des positions compactes. Identifie la tierce et la septième, qui définissent souvent la qualité et la fonction de l’accord."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue Cmaj7, Am7, Dm7 et G7 avec des voicings compacts, puis ajoute une neuvième à un accord dominant."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue Cmaj7, Am7, Dm7 et G7 avec des voicings compacts, puis ajoute une neuvième à un accord dominant."
+        },
+        {
+          "id": "ex_b",
+          "title": "Écoute et contrôle",
+          "instruction": "Enregistre-toi si possible, puis écoute la régularité, la netteté des notes et les éventuels bruits parasites. Recommence à un tempo plus lent si nécessaire."
+        },
+        {
+          "id": "ex_c",
+          "title": "Mémorisation",
+          "instruction": "Explique à voix haute le principe de la leçon et rejoue l’exercice sans regarder la fiche."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quelle note distingue souvent un accord 7 d’un maj7 ?",
+          "answer": "La septième mineure au lieu de la septième majeure."
+        },
+        {
+          "question": "Pourquoi omet-on parfois la quinte ?",
+          "answer": "Parce qu’elle est moins déterminante pour la qualité de l’accord."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "id": "N3-L01",
+  "level": {
+    "id": "N3",
+    "name_fr": "Intermédiaire",
+    "name_en": "Intermediate"
+  },
+  "order": 1,
+  "title": {
+    "fr": "La gamme pentatonique mineure",
+    "en": "Minor Pentatonic Scale"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Mémoriser les cinq positions de la pentatonique mineure et les relier sur le manche.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "La pentatonique mineure comporte cinq notes : 1, b3, 4, 5 et b7. Elle est très utilisée dans le blues, le rock et le hard rock."
+    },
+    {
+      "title": "🖼 La boîte pentatonique (case 5)",
+      "content": "<figure class=\"ill\"><svg viewBox=\"0 0 426 174\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><rect x=\"80\" y=\"10\" width=\"336\" height=\"130\" rx=\"4\" fill=\"#3b2418\" stroke=\"none\"/><line x1=\"80\" y1=\"10\" x2=\"80\" y2=\"140\" stroke=\"#ede6d6\" stroke-width=\"6\"/><line x1=\"122\" y1=\"10\" x2=\"122\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"164\" y1=\"10\" x2=\"164\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"206\" y1=\"10\" x2=\"206\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"248\" y1=\"10\" x2=\"248\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"290\" y1=\"10\" x2=\"290\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"332\" y1=\"10\" x2=\"332\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"374\" y1=\"10\" x2=\"374\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"416\" y1=\"10\" x2=\"416\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"72\" y1=\"15\" x2=\"416\" y2=\"15\" stroke=\"#d9d2c4\" stroke-width=\"1.0\"/><text x=\"66\" y=\"19\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Mi aigu</text><line x1=\"72\" y1=\"39\" x2=\"416\" y2=\"39\" stroke=\"#d9d2c4\" stroke-width=\"1.5\"/><text x=\"66\" y=\"43\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Si</text><line x1=\"72\" y1=\"63\" x2=\"416\" y2=\"63\" stroke=\"#d9d2c4\" stroke-width=\"2.0\"/><text x=\"66\" y=\"67\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Sol</text><line x1=\"72\" y1=\"87\" x2=\"416\" y2=\"87\" stroke=\"#d9d2c4\" stroke-width=\"2.5\"/><text x=\"66\" y=\"91\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Ré</text><line x1=\"72\" y1=\"111\" x2=\"416\" y2=\"111\" stroke=\"#d9d2c4\" stroke-width=\"3.0\"/><text x=\"66\" y=\"115\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">La</text><line x1=\"72\" y1=\"135\" x2=\"416\" y2=\"135\" stroke=\"#d9d2c4\" stroke-width=\"3.5\"/><text x=\"66\" y=\"139\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Mi grave</text><text x=\"78\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\"></text><text x=\"101.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 1</text><text x=\"143.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 2</text><text x=\"185.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 3</text><text x=\"227.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 4</text><text x=\"269.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 5</text><text x=\"311.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 6</text><text x=\"353.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 7</text><text x=\"395.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 8</text><circle cx=\"269.0\" cy=\"15\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"269.0\" y=\"19\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">La</text><circle cx=\"395.0\" cy=\"15\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"395.0\" y=\"19\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"269.0\" cy=\"39\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"269.0\" y=\"43\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"395.0\" cy=\"39\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"395.0\" y=\"43\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"269.0\" cy=\"63\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"269.0\" y=\"67\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"353.0\" cy=\"63\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"353.0\" y=\"67\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"269.0\" cy=\"87\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"269.0\" y=\"91\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"353.0\" cy=\"87\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"353.0\" y=\"91\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">La</text><circle cx=\"269.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"269.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"353.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"353.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"269.0\" cy=\"135\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"269.0\" y=\"139\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">La</text><circle cx=\"395.0\" cy=\"135\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"395.0\" y=\"139\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text></svg></figure><figcaption>Les points violets sont la note La, le « point de repos » de la gamme. Commence et termine tes phrases dessus.</figcaption>"
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Commence par la position de La mineur pentatonique autour de la 5e case. Travaille les cinq notes dans les deux sens, puis relie la position à la suivante sans accélérer."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue La mineur pentatonique en croches, puis improvise une phrase de deux mesures en terminant sur La ou Mi."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue La mineur pentatonique en croches, puis improvise une phrase de deux mesures en terminant sur La ou Mi."
+    },
+    {
+      "id": "ex_b",
+      "title": "La boîte de la case 5",
+      "instruction": "Mémorise la forme de la pentatonique de La mineur entre les cases 5 et 8 (voir le schéma). Joue-la en montant puis en descendant à 60 BPM, une note par temps, sans regarder."
+    },
+    {
+      "id": "ex_c",
+      "title": "Questions-réponses",
+      "instruction": "Joue une phrase de 3 ou 4 notes (la question), puis réponds avec une phrase qui se termine sur La (la réponse). Fais-en 5 de suite."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Combien de notes comporte une pentatonique ?",
+      "answer": "Cinq."
+    },
+    {
+      "question": "Quels degrés composent la pentatonique mineure ?",
+      "answer": "1, b3, 4, 5 et b7."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Minor Pentatonic Scale",
+      "objective": "Memorise the five positions of the minor pentatonic scale and connect them across the fretboard.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "The minor pentatonic scale contains five notes: 1, b3, 4, 5 and b7. It is widely used in blues, rock and hard rock."
+        },
+        {
+          "title": "🖼 The pentatonic box (5th fret)",
+          "content": "<figure class=\"ill\"><svg viewBox=\"0 0 426 174\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><rect x=\"80\" y=\"10\" width=\"336\" height=\"130\" rx=\"4\" fill=\"#3b2418\" stroke=\"none\"/><line x1=\"80\" y1=\"10\" x2=\"80\" y2=\"140\" stroke=\"#ede6d6\" stroke-width=\"6\"/><line x1=\"122\" y1=\"10\" x2=\"122\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"164\" y1=\"10\" x2=\"164\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"206\" y1=\"10\" x2=\"206\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"248\" y1=\"10\" x2=\"248\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"290\" y1=\"10\" x2=\"290\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"332\" y1=\"10\" x2=\"332\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"374\" y1=\"10\" x2=\"374\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"416\" y1=\"10\" x2=\"416\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"72\" y1=\"15\" x2=\"416\" y2=\"15\" stroke=\"#d9d2c4\" stroke-width=\"1.0\"/><text x=\"66\" y=\"19\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">high E</text><line x1=\"72\" y1=\"39\" x2=\"416\" y2=\"39\" stroke=\"#d9d2c4\" stroke-width=\"1.5\"/><text x=\"66\" y=\"43\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">B</text><line x1=\"72\" y1=\"63\" x2=\"416\" y2=\"63\" stroke=\"#d9d2c4\" stroke-width=\"2.0\"/><text x=\"66\" y=\"67\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">G</text><line x1=\"72\" y1=\"87\" x2=\"416\" y2=\"87\" stroke=\"#d9d2c4\" stroke-width=\"2.5\"/><text x=\"66\" y=\"91\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">D</text><line x1=\"72\" y1=\"111\" x2=\"416\" y2=\"111\" stroke=\"#d9d2c4\" stroke-width=\"3.0\"/><text x=\"66\" y=\"115\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">A</text><line x1=\"72\" y1=\"135\" x2=\"416\" y2=\"135\" stroke=\"#d9d2c4\" stroke-width=\"3.5\"/><text x=\"66\" y=\"139\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">low E</text><text x=\"78\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\"></text><text x=\"101.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 1</text><text x=\"143.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 2</text><text x=\"185.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 3</text><text x=\"227.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 4</text><text x=\"269.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 5</text><text x=\"311.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 6</text><text x=\"353.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 7</text><text x=\"395.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 8</text><circle cx=\"269.0\" cy=\"15\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"269.0\" y=\"19\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">A</text><circle cx=\"395.0\" cy=\"15\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"395.0\" y=\"19\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"269.0\" cy=\"39\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"269.0\" y=\"43\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"395.0\" cy=\"39\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"395.0\" y=\"43\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"269.0\" cy=\"63\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"269.0\" y=\"67\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"353.0\" cy=\"63\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"353.0\" y=\"67\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"269.0\" cy=\"87\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"269.0\" y=\"91\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"353.0\" cy=\"87\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"353.0\" y=\"91\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">A</text><circle cx=\"269.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"269.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"353.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"353.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"269.0\" cy=\"135\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"269.0\" y=\"139\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">A</text><circle cx=\"395.0\" cy=\"135\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"395.0\" y=\"139\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text></svg></figure><figcaption>Purple dots are the note A, the “home” note of the scale. Start and end your phrases on them.</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Start with the A minor pentatonic position around the 5th fret. Practise the five notes in both directions, then connect this position to the next without speeding up."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play A minor pentatonic in eighth notes, then improvise a two-bar phrase ending on A or E."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play A minor pentatonic in eighth notes, then improvise a two-bar phrase ending on A or E."
+        },
+        {
+          "id": "ex_b",
+          "title": "The 5th-fret box",
+          "instruction": "Memorize the A minor pentatonic shape between frets 5 and 8 (see the chart). Play it up and down at 60 BPM, one note per beat, without looking."
+        },
+        {
+          "id": "ex_c",
+          "title": "Call and response",
+          "instruction": "Play a 3–4 note phrase (the question), then answer with a phrase ending on A (the answer). Do 5 in a row."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "How many notes does a pentatonic scale contain?",
+          "answer": "Five."
+        },
+        {
+          "question": "Which scale degrees make up the minor pentatonic scale?",
+          "answer": "1, b3, 4, 5 and b7."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "La gamme pentatonique mineure",
+      "objective": "Mémoriser les cinq positions de la pentatonique mineure et les relier sur le manche.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "La pentatonique mineure comporte cinq notes : 1, b3, 4, 5 et b7. Elle est très utilisée dans le blues, le rock et le hard rock."
+        },
+        {
+          "title": "🖼 La boîte pentatonique (case 5)",
+          "content": "<figure class=\"ill\"><svg viewBox=\"0 0 426 174\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><rect x=\"80\" y=\"10\" width=\"336\" height=\"130\" rx=\"4\" fill=\"#3b2418\" stroke=\"none\"/><line x1=\"80\" y1=\"10\" x2=\"80\" y2=\"140\" stroke=\"#ede6d6\" stroke-width=\"6\"/><line x1=\"122\" y1=\"10\" x2=\"122\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"164\" y1=\"10\" x2=\"164\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"206\" y1=\"10\" x2=\"206\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"248\" y1=\"10\" x2=\"248\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"290\" y1=\"10\" x2=\"290\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"332\" y1=\"10\" x2=\"332\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"374\" y1=\"10\" x2=\"374\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"416\" y1=\"10\" x2=\"416\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"72\" y1=\"15\" x2=\"416\" y2=\"15\" stroke=\"#d9d2c4\" stroke-width=\"1.0\"/><text x=\"66\" y=\"19\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Mi aigu</text><line x1=\"72\" y1=\"39\" x2=\"416\" y2=\"39\" stroke=\"#d9d2c4\" stroke-width=\"1.5\"/><text x=\"66\" y=\"43\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Si</text><line x1=\"72\" y1=\"63\" x2=\"416\" y2=\"63\" stroke=\"#d9d2c4\" stroke-width=\"2.0\"/><text x=\"66\" y=\"67\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Sol</text><line x1=\"72\" y1=\"87\" x2=\"416\" y2=\"87\" stroke=\"#d9d2c4\" stroke-width=\"2.5\"/><text x=\"66\" y=\"91\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Ré</text><line x1=\"72\" y1=\"111\" x2=\"416\" y2=\"111\" stroke=\"#d9d2c4\" stroke-width=\"3.0\"/><text x=\"66\" y=\"115\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">La</text><line x1=\"72\" y1=\"135\" x2=\"416\" y2=\"135\" stroke=\"#d9d2c4\" stroke-width=\"3.5\"/><text x=\"66\" y=\"139\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Mi grave</text><text x=\"78\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\"></text><text x=\"101.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 1</text><text x=\"143.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 2</text><text x=\"185.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 3</text><text x=\"227.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 4</text><text x=\"269.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 5</text><text x=\"311.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 6</text><text x=\"353.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 7</text><text x=\"395.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 8</text><circle cx=\"269.0\" cy=\"15\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"269.0\" y=\"19\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">La</text><circle cx=\"395.0\" cy=\"15\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"395.0\" y=\"19\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"269.0\" cy=\"39\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"269.0\" y=\"43\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"395.0\" cy=\"39\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"395.0\" y=\"43\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"269.0\" cy=\"63\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"269.0\" y=\"67\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"353.0\" cy=\"63\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"353.0\" y=\"67\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"269.0\" cy=\"87\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"269.0\" y=\"91\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"353.0\" cy=\"87\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"353.0\" y=\"91\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">La</text><circle cx=\"269.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"269.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"353.0\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"353.0\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"269.0\" cy=\"135\" r=\"10\" fill=\"#a78bfa\" stroke=\"none\"/><text x=\"269.0\" y=\"139\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">La</text><circle cx=\"395.0\" cy=\"135\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"395.0\" y=\"139\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text></svg></figure><figcaption>Les points violets sont la note La, le « point de repos » de la gamme. Commence et termine tes phrases dessus.</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Commence par la position de La mineur pentatonique autour de la 5e case. Travaille les cinq notes dans les deux sens, puis relie la position à la suivante sans accélérer."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue La mineur pentatonique en croches, puis improvise une phrase de deux mesures en terminant sur La ou Mi."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue La mineur pentatonique en croches, puis improvise une phrase de deux mesures en terminant sur La ou Mi."
+        },
+        {
+          "id": "ex_b",
+          "title": "La boîte de la case 5",
+          "instruction": "Mémorise la forme de la pentatonique de La mineur entre les cases 5 et 8 (voir le schéma). Joue-la en montant puis en descendant à 60 BPM, une note par temps, sans regarder."
+        },
+        {
+          "id": "ex_c",
+          "title": "Questions-réponses",
+          "instruction": "Joue une phrase de 3 ou 4 notes (la question), puis réponds avec une phrase qui se termine sur La (la réponse). Fais-en 5 de suite."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Combien de notes comporte une pentatonique ?",
+          "answer": "Cinq."
+        },
+        {
+          "question": "Quels degrés composent la pentatonique mineure ?",
+          "answer": "1, b3, 4, 5 et b7."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

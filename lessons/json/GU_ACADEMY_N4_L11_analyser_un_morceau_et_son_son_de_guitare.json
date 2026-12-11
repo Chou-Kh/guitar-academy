@@ -1,0 +1,208 @@
+{
+  "id": "N4-L11",
+  "level": {
+    "id": "N4",
+    "name_fr": "Avancé",
+    "name_en": "Advanced"
+  },
+  "order": 11,
+  "title": {
+    "fr": "Analyser un morceau et son son de guitare",
+    "en": "Analysing a Song and Its Guitar Tone"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 30,
+    "max": 50
+  },
+  "objective": "Décomposer un morceau en structure, riffs, accords, techniques et choix de production.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "L’analyse combine écoute et observation : tonalité, tempo, forme, progression, rôle des guitares, articulation, effets et placement dans le mix. Le son dépend de la guitare, des micros, de l’ampli, des effets et du jeu."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Écoute séparément les sections. Identifie les parties rythmiques et mélodiques, les doublages, les panoramiques et les changements de timbre. Distingue ce qui vient du jeu de ce qui vient du traitement sonore."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Choisis un morceau, note sa structure, relève un riff et décris trois éléments du son de guitare."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Choisis un morceau, note sa structure, relève un riff et décris trois éléments du son de guitare."
+    },
+    {
+      "id": "ex_b",
+      "title": "Écoute et contrôle",
+      "instruction": "Enregistre-toi si possible, puis écoute la régularité, la netteté des notes et les éventuels bruits parasites. Recommence à un tempo plus lent si nécessaire."
+    },
+    {
+      "id": "ex_c",
+      "title": "Mémorisation",
+      "instruction": "Explique à voix haute le principe de la leçon et rejoue l’exercice sans regarder la fiche."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quels éléments forment la chaîne du son ?",
+      "answer": "Guitare, micros, amplification, haut-parleur et effets éventuels."
+    },
+    {
+      "question": "Pourquoi analyser les sections séparément ?",
+      "answer": "Pour comprendre le rôle et l'évolution de chaque partie."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Analysing a Song and Its Guitar Tone",
+      "objective": "Break down a song into its structure, riffs, chords, techniques and production choices.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "Analysis combines listening and observation: key, tempo, form, progression, guitar roles, articulation, effects and placement in the mix. The sound depends on the guitar, pickups, amplifier, effects and playing technique."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Listen to each section separately. Identify rhythm and melody parts, doubled parts, panning and changes in tone. Distinguish what comes from the performance from what comes from sound processing."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Choose a song, write down its structure, identify one riff and describe three elements of its guitar sound."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Choose a song, write down its structure, identify one riff and describe three elements of its guitar sound."
+        },
+        {
+          "id": "ex_b",
+          "title": "Listen and check",
+          "instruction": "Record yourself if possible, then listen for evenness, clear notes and any unwanted noise. Start again at a slower tempo if necessary."
+        },
+        {
+          "id": "ex_c",
+          "title": "Recall",
+          "instruction": "Explain the main principle of the lesson aloud, then repeat the exercise without looking at the lesson sheet."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Which elements make up the signal chain?",
+          "answer": "Guitar, pickups, amplification, speaker and any effects."
+        },
+        {
+          "question": "Why analyse the sections separately?",
+          "answer": "To understand the role and development of each part."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Analyser un morceau et son son de guitare",
+      "objective": "Décomposer un morceau en structure, riffs, accords, techniques et choix de production.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "L’analyse combine écoute et observation : tonalité, tempo, forme, progression, rôle des guitares, articulation, effets et placement dans le mix. Le son dépend de la guitare, des micros, de l’ampli, des effets et du jeu."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Écoute séparément les sections. Identifie les parties rythmiques et mélodiques, les doublages, les panoramiques et les changements de timbre. Distingue ce qui vient du jeu de ce qui vient du traitement sonore."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Choisis un morceau, note sa structure, relève un riff et décris trois éléments du son de guitare."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Choisis un morceau, note sa structure, relève un riff et décris trois éléments du son de guitare."
+        },
+        {
+          "id": "ex_b",
+          "title": "Écoute et contrôle",
+          "instruction": "Enregistre-toi si possible, puis écoute la régularité, la netteté des notes et les éventuels bruits parasites. Recommence à un tempo plus lent si nécessaire."
+        },
+        {
+          "id": "ex_c",
+          "title": "Mémorisation",
+          "instruction": "Explique à voix haute le principe de la leçon et rejoue l’exercice sans regarder la fiche."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quels éléments forment la chaîne du son ?",
+          "answer": "Guitare, micros, amplification, haut-parleur et effets éventuels."
+        },
+        {
+          "question": "Pourquoi analyser les sections séparément ?",
+          "answer": "Pour comprendre le rôle et l'évolution de chaque partie."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

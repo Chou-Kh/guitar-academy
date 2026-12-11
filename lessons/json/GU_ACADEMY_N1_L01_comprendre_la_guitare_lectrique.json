@@ -1,0 +1,224 @@
+{
+  "id": "N1-L01",
+  "level": {
+    "id": "N1",
+    "name_fr": "Débutant",
+    "name_en": "Beginner"
+  },
+  "order": 1,
+  "title": {
+    "fr": "Comprendre la guitare électrique",
+    "en": "Understanding the Electric Guitar"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Identifier les éléments de la guitare électrique, comprendre la chaîne du son et distinguer les rôles de l’instrument dans un groupe.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "La guitare électrique transforme la vibration des cordes en signal grâce aux micros. Le son entendu dépend aussi de l’amplificateur, du haut-parleur, du réglage de volume et des effets éventuels."
+    },
+    {
+      "title": "🖼 Les parties de la guitare",
+      "content": "<figure class=\"ill\"><svg viewBox=\"0 0 460 235\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><g fill=\"none\" stroke-width=\"2\"><rect x=\"10\" y=\"60\" width=\"80\" height=\"40\" rx=\"10\"/><rect x=\"90\" y=\"70\" width=\"190\" height=\"20\"/><path d=\"M280 50 q40 -30 90 -10 q40 -20 60 20 q10 30 -5 40 q15 20 -10 40 q-30 30 -70 0 q-40 25 -65 -20 z\"/></g><line x1=\"110\" y1=\"70\" x2=\"110\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"132\" y1=\"70\" x2=\"132\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"154\" y1=\"70\" x2=\"154\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"176\" y1=\"70\" x2=\"176\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"198\" y1=\"70\" x2=\"198\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"70\" x2=\"220\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"242\" y1=\"70\" x2=\"242\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"264\" y1=\"70\" x2=\"264\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"92\" y1=\"68\" x2=\"92\" y2=\"92\" stroke-width=\"4\"/><rect x=\"315\" y=\"65\" width=\"12\" height=\"30\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"340\" y=\"65\" width=\"12\" height=\"30\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"362\" y=\"70\" width=\"8\" height=\"20\" fill=\"#a78bfa\" stroke=\"none\"/><circle cx=\"395\" cy=\"110\" r=\"6\" fill=\"#a78bfa\" stroke=\"none\"/><circle cx=\"410\" cy=\"95\" r=\"6\" fill=\"#a78bfa\" stroke=\"none\"/><circle cx=\"25\" cy=\"63\" r=\"3\" stroke=\"none\"/><circle cx=\"45\" cy=\"63\" r=\"3\" stroke=\"none\"/><circle cx=\"65\" cy=\"63\" r=\"3\" stroke=\"none\"/><circle cx=\"40\" cy=\"58\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"40\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">1</text><text x=\"20\" y=\"170\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">1. Tête</text><circle cx=\"25\" cy=\"41\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"25\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">2</text><text x=\"250\" y=\"170\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">2. Mécaniques</text><circle cx=\"92\" cy=\"58\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"92\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">3</text><text x=\"20\" y=\"188\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">3. Sillet</text><circle cx=\"190\" cy=\"58\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"190\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">4</text><text x=\"250\" y=\"188\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">4. Frettes et cases</text><circle cx=\"333\" cy=\"58\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"333\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">5</text><text x=\"20\" y=\"206\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">5. Micros</text><circle cx=\"366\" cy=\"58\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"366\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">6</text><text x=\"250\" y=\"206\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">6. Chevalet</text><circle cx=\"402\" cy=\"121\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"402\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">7</text><text x=\"20\" y=\"224\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">7. Boutons volume et tonalité</text></svg></figure><figcaption>Les frettes sont les fines barres de métal sur le manche ; une « case » est l’espace entre deux frettes. Le sillet est la petite pièce blanche en haut du manche.</figcaption>"
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Repère la tête, les mécaniques, le manche, les frettes, le corps, les micros, le sélecteur, les potentiomètres, le chevalet et la prise jack. Branche l’instrument à faible volume et observe le trajet du signal jusqu’à l’ampli."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Fais le tour de ton instrument et nomme chaque partie. Joue une corde à vide, puis écoute la différence lorsque tu modifies légèrement le volume ou la sélection des micros."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Fais le tour de ton instrument et nomme chaque partie. Joue une corde à vide, puis écoute la différence lorsque tu modifies légèrement le volume ou la sélection des micros."
+    },
+    {
+      "id": "ex_b",
+      "title": "La chaîne du son",
+      "instruction": "Branche la guitare à l’ampli et suis le son de la corde jusqu’au haut-parleur : micros, potentiomètres, câble, ampli. Joue une corde à vide sur chaque position du sélecteur et décris en un mot chaque son (clair, rond, brillant…)."
+    },
+    {
+      "id": "ex_c",
+      "title": "Quiz express",
+      "instruction": "Sans regarder la fiche, montre du doigt la tête, les mécaniques, le sillet, les frettes, les micros et le chevalet. Recommence jusqu’à ne faire aucune erreur deux fois de suite."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quel élément capte la vibration des cordes ?",
+      "answer": "Les micros."
+    },
+    {
+      "question": "Quel appareil rend le signal électrique audible ?",
+      "answer": "L’amplificateur."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Understanding the Electric Guitar",
+      "objective": "Identify the parts of the electric guitar, understand the signal chain, and distinguish the instrument’s roles in a band.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "An electric guitar converts string vibration into an electrical signal through its pickups. The sound you hear also depends on the amplifier, speaker, volume settings and any effects being used."
+        },
+        {
+          "title": "🖼 Parts of the guitar",
+          "content": "<figure class=\"ill\"><svg viewBox=\"0 0 460 235\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><g fill=\"none\" stroke-width=\"2\"><rect x=\"10\" y=\"60\" width=\"80\" height=\"40\" rx=\"10\"/><rect x=\"90\" y=\"70\" width=\"190\" height=\"20\"/><path d=\"M280 50 q40 -30 90 -10 q40 -20 60 20 q10 30 -5 40 q15 20 -10 40 q-30 30 -70 0 q-40 25 -65 -20 z\"/></g><line x1=\"110\" y1=\"70\" x2=\"110\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"132\" y1=\"70\" x2=\"132\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"154\" y1=\"70\" x2=\"154\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"176\" y1=\"70\" x2=\"176\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"198\" y1=\"70\" x2=\"198\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"70\" x2=\"220\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"242\" y1=\"70\" x2=\"242\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"264\" y1=\"70\" x2=\"264\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"92\" y1=\"68\" x2=\"92\" y2=\"92\" stroke-width=\"4\"/><rect x=\"315\" y=\"65\" width=\"12\" height=\"30\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"340\" y=\"65\" width=\"12\" height=\"30\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"362\" y=\"70\" width=\"8\" height=\"20\" fill=\"#a78bfa\" stroke=\"none\"/><circle cx=\"395\" cy=\"110\" r=\"6\" fill=\"#a78bfa\" stroke=\"none\"/><circle cx=\"410\" cy=\"95\" r=\"6\" fill=\"#a78bfa\" stroke=\"none\"/><circle cx=\"25\" cy=\"63\" r=\"3\" stroke=\"none\"/><circle cx=\"45\" cy=\"63\" r=\"3\" stroke=\"none\"/><circle cx=\"65\" cy=\"63\" r=\"3\" stroke=\"none\"/><circle cx=\"40\" cy=\"58\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"40\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">1</text><text x=\"20\" y=\"170\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">1. Headstock</text><circle cx=\"25\" cy=\"41\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"25\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">2</text><text x=\"250\" y=\"170\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">2. Tuners</text><circle cx=\"92\" cy=\"58\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"92\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">3</text><text x=\"20\" y=\"188\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">3. Nut</text><circle cx=\"190\" cy=\"58\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"190\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">4</text><text x=\"250\" y=\"188\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">4. Frets</text><circle cx=\"333\" cy=\"58\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"333\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">5</text><text x=\"20\" y=\"206\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">5. Pickups</text><circle cx=\"366\" cy=\"58\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"366\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">6</text><text x=\"250\" y=\"206\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">6. Bridge</text><circle cx=\"402\" cy=\"121\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"402\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">7</text><text x=\"20\" y=\"224\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">7. Volume and tone knobs</text></svg></figure><figcaption>Frets are the thin metal bars on the neck; the space between two frets is where you press. The nut is the small white piece at the top of the neck.</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Identify the headstock, tuning machines, neck, frets, body, pickups, pickup selector, control knobs, bridge and output jack. Connect the instrument at a low volume and follow the signal path to the amplifier."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Take a tour of your instrument and name each part. Play an open string, then listen to the difference when you make a small change to the volume or pickup selection."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Take a tour of your instrument and name each part. Play an open string, then listen to the difference when you slightly change the volume or pickup selection."
+        },
+        {
+          "id": "ex_b",
+          "title": "Signal chain",
+          "instruction": "Plug into the amp and follow the sound from string to speaker: pickups, knobs, cable, amp. Play an open string on each pickup position and describe each sound in one word (clean, warm, bright…)."
+        },
+        {
+          "id": "ex_c",
+          "title": "Quick quiz",
+          "instruction": "Without the sheet, point to the headstock, tuners, nut, frets, pickups and bridge. Repeat until you get it right twice in a row."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Which component detects the vibration of the strings?",
+          "answer": "The pickups."
+        },
+        {
+          "question": "Which device makes the electrical signal audible?",
+          "answer": "The amplifier."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Comprendre la guitare électrique",
+      "objective": "Identifier les éléments de la guitare électrique, comprendre la chaîne du son et distinguer les rôles de l’instrument dans un groupe.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "La guitare électrique transforme la vibration des cordes en signal grâce aux micros. Le son entendu dépend aussi de l’amplificateur, du haut-parleur, du réglage de volume et des effets éventuels."
+        },
+        {
+          "title": "🖼 Les parties de la guitare",
+          "content": "<figure class=\"ill\"><svg viewBox=\"0 0 460 235\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><g fill=\"none\" stroke-width=\"2\"><rect x=\"10\" y=\"60\" width=\"80\" height=\"40\" rx=\"10\"/><rect x=\"90\" y=\"70\" width=\"190\" height=\"20\"/><path d=\"M280 50 q40 -30 90 -10 q40 -20 60 20 q10 30 -5 40 q15 20 -10 40 q-30 30 -70 0 q-40 25 -65 -20 z\"/></g><line x1=\"110\" y1=\"70\" x2=\"110\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"132\" y1=\"70\" x2=\"132\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"154\" y1=\"70\" x2=\"154\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"176\" y1=\"70\" x2=\"176\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"198\" y1=\"70\" x2=\"198\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"70\" x2=\"220\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"242\" y1=\"70\" x2=\"242\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"264\" y1=\"70\" x2=\"264\" y2=\"90\" stroke-width=\"1.5\"/><line x1=\"92\" y1=\"68\" x2=\"92\" y2=\"92\" stroke-width=\"4\"/><rect x=\"315\" y=\"65\" width=\"12\" height=\"30\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"340\" y=\"65\" width=\"12\" height=\"30\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"362\" y=\"70\" width=\"8\" height=\"20\" fill=\"#a78bfa\" stroke=\"none\"/><circle cx=\"395\" cy=\"110\" r=\"6\" fill=\"#a78bfa\" stroke=\"none\"/><circle cx=\"410\" cy=\"95\" r=\"6\" fill=\"#a78bfa\" stroke=\"none\"/><circle cx=\"25\" cy=\"63\" r=\"3\" stroke=\"none\"/><circle cx=\"45\" cy=\"63\" r=\"3\" stroke=\"none\"/><circle cx=\"65\" cy=\"63\" r=\"3\" stroke=\"none\"/><circle cx=\"40\" cy=\"58\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"40\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">1</text><text x=\"20\" y=\"170\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">1. Tête</text><circle cx=\"25\" cy=\"41\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"25\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">2</text><text x=\"250\" y=\"170\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">2. Mécaniques</text><circle cx=\"92\" cy=\"58\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"92\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">3</text><text x=\"20\" y=\"188\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">3. Sillet</text><circle cx=\"190\" cy=\"58\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"190\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">4</text><text x=\"250\" y=\"188\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">4. Frettes et cases</text><circle cx=\"333\" cy=\"58\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"333\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">5</text><text x=\"20\" y=\"206\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">5. Micros</text><circle cx=\"366\" cy=\"58\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"366\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">6</text><text x=\"250\" y=\"206\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">6. Chevalet</text><circle cx=\"402\" cy=\"121\" r=\"9\" fill=\"#e0a526\" stroke=\"none\"/><text x=\"402\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\">7</text><text x=\"20\" y=\"224\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">7. Boutons volume et tonalité</text></svg></figure><figcaption>Les frettes sont les fines barres de métal sur le manche ; une « case » est l’espace entre deux frettes. Le sillet est la petite pièce blanche en haut du manche.</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Repère la tête, les mécaniques, le manche, les frettes, le corps, les micros, le sélecteur, les potentiomètres, le chevalet et la prise jack. Branche l’instrument à faible volume et observe le trajet du signal jusqu’à l’ampli."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Fais le tour de ton instrument et nomme chaque partie. Joue une corde à vide, puis écoute la différence lorsque tu modifies légèrement le volume ou la sélection des micros."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Fais le tour de ton instrument et nomme chaque partie. Joue une corde à vide, puis écoute la différence lorsque tu modifies légèrement le volume ou la sélection des micros."
+        },
+        {
+          "id": "ex_b",
+          "title": "La chaîne du son",
+          "instruction": "Branche la guitare à l’ampli et suis le son de la corde jusqu’au haut-parleur : micros, potentiomètres, câble, ampli. Joue une corde à vide sur chaque position du sélecteur et décris en un mot chaque son (clair, rond, brillant…)."
+        },
+        {
+          "id": "ex_c",
+          "title": "Quiz express",
+          "instruction": "Sans regarder la fiche, montre du doigt la tête, les mécaniques, le sillet, les frettes, les micros et le chevalet. Recommence jusqu’à ne faire aucune erreur deux fois de suite."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quel élément capte la vibration des cordes ?",
+          "answer": "Les micros."
+        },
+        {
+          "question": "Quel appareil rend le signal électrique audible ?",
+          "answer": "L’amplificateur."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  },
+  "translation_status": {
+    "fr": "source",
+    "en": "translated_level_1_v1"
+  }
+}

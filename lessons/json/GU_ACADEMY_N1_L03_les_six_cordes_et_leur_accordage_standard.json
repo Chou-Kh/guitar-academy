@@ -1,0 +1,224 @@
+{
+  "id": "N1-L03",
+  "level": {
+    "id": "N1",
+    "name_fr": "Débutant",
+    "name_en": "Beginner"
+  },
+  "order": 3,
+  "title": {
+    "fr": "Les six cordes et leur accordage standard",
+    "en": "The Six Strings and Standard Tuning"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Mémoriser l’ordre des six cordes et leur hauteur en accordage standard.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "De la corde la plus grave à la plus aiguë, l’accordage standard est Mi–La–Ré–Sol–Si–Mi (E–A–D–G–B–E). En tablature, la corde aiguë Mi aigu est en haut et le Mi grave en bas."
+    },
+    {
+      "title": "🖼 Les six cordes",
+      "content": "<figure class=\"ill\"><svg viewBox=\"0 0 300 174\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><rect x=\"110\" y=\"10\" width=\"180\" height=\"130\" rx=\"4\" fill=\"#3b2418\" stroke=\"none\"/><line x1=\"110\" y1=\"10\" x2=\"110\" y2=\"140\" stroke=\"#ede6d6\" stroke-width=\"6\"/><line x1=\"170\" y1=\"10\" x2=\"170\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"230\" y1=\"10\" x2=\"230\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"290\" y1=\"10\" x2=\"290\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"102\" y1=\"15\" x2=\"290\" y2=\"15\" stroke=\"#d9d2c4\" stroke-width=\"1.0\"/><text x=\"96\" y=\"19\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Mi aigu (1)</text><line x1=\"102\" y1=\"39\" x2=\"290\" y2=\"39\" stroke=\"#d9d2c4\" stroke-width=\"1.5\"/><text x=\"96\" y=\"43\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Si (2)</text><line x1=\"102\" y1=\"63\" x2=\"290\" y2=\"63\" stroke=\"#d9d2c4\" stroke-width=\"2.0\"/><text x=\"96\" y=\"67\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Sol (3)</text><line x1=\"102\" y1=\"87\" x2=\"290\" y2=\"87\" stroke=\"#d9d2c4\" stroke-width=\"2.5\"/><text x=\"96\" y=\"91\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Ré (4)</text><line x1=\"102\" y1=\"111\" x2=\"290\" y2=\"111\" stroke=\"#d9d2c4\" stroke-width=\"3.0\"/><text x=\"96\" y=\"115\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">La (5)</text><line x1=\"102\" y1=\"135\" x2=\"290\" y2=\"135\" stroke=\"#d9d2c4\" stroke-width=\"3.5\"/><text x=\"96\" y=\"139\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Mi grave (6)</text><text x=\"108\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\"></text><text x=\"140.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 1</text><text x=\"200.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 2</text><text x=\"260.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 3</text><circle cx=\"108\" cy=\"15\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"19\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"108\" cy=\"39\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"43\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"108\" cy=\"63\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"67\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"108\" cy=\"87\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"91\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"108\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"108\" cy=\"135\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"139\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text></svg></figure><figcaption>Le chiffre entre parenthèses est le numéro de la corde. « Case 0 » ou « à vide » = on joue la corde sans poser de doigt. La corde la plus épaisse (Mi grave) est la plus proche de ton visage.</figcaption>"
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Identifie les cordes en partant de la plus épaisse. Lis les lettres E A D G B E. Les deux cordes Mi ont le même nom mais sont séparées de deux octaves."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Pointe chaque corde et annonce son nom, d’abord du grave vers l’aigu, puis dans l’ordre inverse."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Pointe chaque corde et annonce son nom, d’abord du grave vers l’aigu, puis dans l’ordre inverse."
+    },
+    {
+      "id": "ex_b",
+      "title": "Nommer les cordes",
+      "instruction": "Joue les six cordes à vide de la plus grave à la plus aiguë en disant leur nom à voix haute (Mi, La, Ré, Sol, Si, Mi), puis dans l’ordre inverse. Recommence en les jouant au hasard."
+    },
+    {
+      "id": "ex_c",
+      "title": "Phrase mémo",
+      "instruction": "Invente une phrase dont les mots commencent par M, L, R, S, S, M pour retenir l’accordage, puis vérifie chaque corde avec l’accordeur de l’onglet Outils."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Combien de cordes possède une guitare standard ?",
+      "answer": "Six."
+    },
+    {
+      "question": "Quelle est la suite de l’accordage du grave vers l’aigu ?",
+      "answer": "E–A–D–G–B–E."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "The Six Strings and Standard Tuning",
+      "objective": "Memorise the order of the six strings and their pitches in standard tuning.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "From the lowest-pitched string to the highest, standard tuning is E–A–D–G–B–E. In guitar tablature, the high E string is shown on the top line and the low E string on the bottom line."
+        },
+        {
+          "title": "🖼 The six strings",
+          "content": "<figure class=\"ill\"><svg viewBox=\"0 0 300 174\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><rect x=\"110\" y=\"10\" width=\"180\" height=\"130\" rx=\"4\" fill=\"#3b2418\" stroke=\"none\"/><line x1=\"110\" y1=\"10\" x2=\"110\" y2=\"140\" stroke=\"#ede6d6\" stroke-width=\"6\"/><line x1=\"170\" y1=\"10\" x2=\"170\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"230\" y1=\"10\" x2=\"230\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"290\" y1=\"10\" x2=\"290\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"102\" y1=\"15\" x2=\"290\" y2=\"15\" stroke=\"#d9d2c4\" stroke-width=\"1.0\"/><text x=\"96\" y=\"19\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">high E (1)</text><line x1=\"102\" y1=\"39\" x2=\"290\" y2=\"39\" stroke=\"#d9d2c4\" stroke-width=\"1.5\"/><text x=\"96\" y=\"43\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">B (2)</text><line x1=\"102\" y1=\"63\" x2=\"290\" y2=\"63\" stroke=\"#d9d2c4\" stroke-width=\"2.0\"/><text x=\"96\" y=\"67\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">G (3)</text><line x1=\"102\" y1=\"87\" x2=\"290\" y2=\"87\" stroke=\"#d9d2c4\" stroke-width=\"2.5\"/><text x=\"96\" y=\"91\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">D (4)</text><line x1=\"102\" y1=\"111\" x2=\"290\" y2=\"111\" stroke=\"#d9d2c4\" stroke-width=\"3.0\"/><text x=\"96\" y=\"115\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">A (5)</text><line x1=\"102\" y1=\"135\" x2=\"290\" y2=\"135\" stroke=\"#d9d2c4\" stroke-width=\"3.5\"/><text x=\"96\" y=\"139\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">low E (6)</text><text x=\"108\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\"></text><text x=\"140.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 1</text><text x=\"200.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 2</text><text x=\"260.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 3</text><circle cx=\"108\" cy=\"15\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"19\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"108\" cy=\"39\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"43\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"108\" cy=\"63\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"67\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"108\" cy=\"87\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"91\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"108\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"108\" cy=\"135\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"139\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text></svg></figure><figcaption>The number in brackets is the string number. “Fret 0” or “open” = you play the string without pressing it. The thickest string (low E) is the one closest to your face.</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Identify the strings starting with the thickest one. Read the letters E A D G B E. The two E strings share the same note name but are two octaves apart."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Point to each string and say its name, first from low to high and then in reverse order."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Point to each string and say its name, first from the lowest to the highest, then in reverse order."
+        },
+        {
+          "id": "ex_b",
+          "title": "Name the strings",
+          "instruction": "Play the six open strings from low to high saying their names out loud (E, A, D, G, B, E), then in reverse. Then play them in random order and name each one."
+        },
+        {
+          "id": "ex_c",
+          "title": "Memory phrase",
+          "instruction": "Make up a sentence whose words start with E, A, D, G, B, E to remember the tuning, then check each string with the tuner in the Tools tab."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "How many strings does a standard guitar have?",
+          "answer": "Six."
+        },
+        {
+          "question": "What is the standard tuning sequence from low to high?",
+          "answer": "E–A–D–G–B–E."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Les six cordes et leur accordage standard",
+      "objective": "Mémoriser l’ordre des six cordes et leur hauteur en accordage standard.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "De la corde la plus grave à la plus aiguë, l’accordage standard est Mi–La–Ré–Sol–Si–Mi (E–A–D–G–B–E). En tablature, la corde aiguë Mi aigu est en haut et le Mi grave en bas."
+        },
+        {
+          "title": "🖼 Les six cordes",
+          "content": "<figure class=\"ill\"><svg viewBox=\"0 0 300 174\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><rect x=\"110\" y=\"10\" width=\"180\" height=\"130\" rx=\"4\" fill=\"#3b2418\" stroke=\"none\"/><line x1=\"110\" y1=\"10\" x2=\"110\" y2=\"140\" stroke=\"#ede6d6\" stroke-width=\"6\"/><line x1=\"170\" y1=\"10\" x2=\"170\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"230\" y1=\"10\" x2=\"230\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"290\" y1=\"10\" x2=\"290\" y2=\"140\" stroke=\"#c9ccd1\" stroke-width=\"3\"/><line x1=\"102\" y1=\"15\" x2=\"290\" y2=\"15\" stroke=\"#d9d2c4\" stroke-width=\"1.0\"/><text x=\"96\" y=\"19\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Mi aigu (1)</text><line x1=\"102\" y1=\"39\" x2=\"290\" y2=\"39\" stroke=\"#d9d2c4\" stroke-width=\"1.5\"/><text x=\"96\" y=\"43\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Si (2)</text><line x1=\"102\" y1=\"63\" x2=\"290\" y2=\"63\" stroke=\"#d9d2c4\" stroke-width=\"2.0\"/><text x=\"96\" y=\"67\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Sol (3)</text><line x1=\"102\" y1=\"87\" x2=\"290\" y2=\"87\" stroke=\"#d9d2c4\" stroke-width=\"2.5\"/><text x=\"96\" y=\"91\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Ré (4)</text><line x1=\"102\" y1=\"111\" x2=\"290\" y2=\"111\" stroke=\"#d9d2c4\" stroke-width=\"3.0\"/><text x=\"96\" y=\"115\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">La (5)</text><line x1=\"102\" y1=\"135\" x2=\"290\" y2=\"135\" stroke=\"#d9d2c4\" stroke-width=\"3.5\"/><text x=\"96\" y=\"139\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Mi grave (6)</text><text x=\"108\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\"></text><text x=\"140.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 1</text><text x=\"200.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 2</text><text x=\"260.0\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">case 3</text><circle cx=\"108\" cy=\"15\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"19\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"108\" cy=\"39\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"43\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"108\" cy=\"63\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"67\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"108\" cy=\"87\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"91\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"108\" cy=\"111\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text><circle cx=\"108\" cy=\"135\" r=\"10\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"108\" y=\"139\" font-size=\"10\" text-anchor=\"middle\" fill=\"#041018\" stroke=\"none\" font-weight=\"700\"></text></svg></figure><figcaption>Le chiffre entre parenthèses est le numéro de la corde. « Case 0 » ou « à vide » = on joue la corde sans poser de doigt. La corde la plus épaisse (Mi grave) est la plus proche de ton visage.</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Identifie les cordes en partant de la plus épaisse. Lis les lettres E A D G B E. Les deux cordes Mi ont le même nom mais sont séparées de deux octaves."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Pointe chaque corde et annonce son nom, d’abord du grave vers l’aigu, puis dans l’ordre inverse."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Pointe chaque corde et annonce son nom, d’abord du grave vers l’aigu, puis dans l’ordre inverse."
+        },
+        {
+          "id": "ex_b",
+          "title": "Nommer les cordes",
+          "instruction": "Joue les six cordes à vide de la plus grave à la plus aiguë en disant leur nom à voix haute (Mi, La, Ré, Sol, Si, Mi), puis dans l’ordre inverse. Recommence en les jouant au hasard."
+        },
+        {
+          "id": "ex_c",
+          "title": "Phrase mémo",
+          "instruction": "Invente une phrase dont les mots commencent par M, L, R, S, S, M pour retenir l’accordage, puis vérifie chaque corde avec l’accordeur de l’onglet Outils."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Combien de cordes possède une guitare standard ?",
+          "answer": "Six."
+        },
+        {
+          "question": "Quelle est la suite de l’accordage du grave vers l’aigu ?",
+          "answer": "E–A–D–G–B–E."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  },
+  "translation_status": {
+    "fr": "source",
+    "en": "translated_level_1_v1"
+  }
+}

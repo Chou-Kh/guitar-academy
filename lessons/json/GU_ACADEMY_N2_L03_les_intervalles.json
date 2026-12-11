@@ -1,0 +1,208 @@
+{
+  "id": "N2-L03",
+  "level": {
+    "id": "N2",
+    "name_fr": "Fondamentaux",
+    "name_en": "Fundamentals"
+  },
+  "order": 3,
+  "title": {
+    "fr": "Les intervalles",
+    "en": "Intervals"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Identifier les distances entre deux notes et les reconnaître dans des formes simples sur le manche.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Un intervalle mesure la distance entre deux notes. La quinte juste, la tierce majeure, la tierce mineure et l’octave sont des repères essentiels pour les accords, les riffs et les mélodies."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Compte les demi-tons entre deux notes. Sur la guitare, certaines formes d’intervalles se déplacent sur les cordes, mais les cordes Sol–Si demandent une adaptation d’un demi-ton par rapport aux autres paires adjacentes."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue une fondamentale puis sa tierce majeure, sa tierce mineure et sa quinte juste. Écoute les couleurs différentes."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue une fondamentale puis sa tierce majeure, sa tierce mineure et sa quinte juste. Écoute les couleurs différentes."
+    },
+    {
+      "id": "ex_b",
+      "title": "Reconnaître à l’oreille",
+      "instruction": "Demande à quelqu’un de jouer une fondamentale puis une tierce majeure, une tierce mineure ou une quinte, sans te dire laquelle. Devine, puis vérifie sur 10 essais."
+    },
+    {
+      "id": "ex_c",
+      "title": "Formes sur le manche",
+      "instruction": "Joue la quinte juste à partir de chaque note de la corde de Mi grave, de la case 1 à 7. Mémorise la forme : même case une corde plus aiguë, deux cases plus loin."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Combien de demi-tons contient une quinte juste ?",
+      "answer": "Sept."
+    },
+    {
+      "question": "Que décrit un intervalle ?",
+      "answer": "La distance entre deux hauteurs."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Intervals",
+      "objective": "Identify the distances between two notes and recognise them in simple fretboard shapes.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "An interval measures the distance between two notes. The perfect fifth, major third, minor third and octave are essential reference points for chords, riffs and melodies."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Count the semitones between two notes. On the guitar, some interval shapes move across strings, but the G–B string pair requires a one-semitone adjustment compared with other adjacent string pairs."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play a root note followed by its major third, minor third and perfect fifth. Listen to the different colours."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play a root note followed by its major third, minor third and perfect fifth. Listen to the different colours."
+        },
+        {
+          "id": "ex_b",
+          "title": "Ear training",
+          "instruction": "Ask someone to play a root then a major third, minor third or fifth without telling you which. Guess, then check, over 10 tries."
+        },
+        {
+          "id": "ex_c",
+          "title": "Neck shapes",
+          "instruction": "Play the perfect fifth from every note on the low E string, frets 1 to 7. Memorize the shape: one string higher, two frets further."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "How many semitones are in a perfect fifth?",
+          "answer": "Seven."
+        },
+        {
+          "question": "What does an interval describe?",
+          "answer": "The distance between two pitches."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Les intervalles",
+      "objective": "Identifier les distances entre deux notes et les reconnaître dans des formes simples sur le manche.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Un intervalle mesure la distance entre deux notes. La quinte juste, la tierce majeure, la tierce mineure et l’octave sont des repères essentiels pour les accords, les riffs et les mélodies."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Compte les demi-tons entre deux notes. Sur la guitare, certaines formes d’intervalles se déplacent sur les cordes, mais les cordes Sol–Si demandent une adaptation d’un demi-ton par rapport aux autres paires adjacentes."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue une fondamentale puis sa tierce majeure, sa tierce mineure et sa quinte juste. Écoute les couleurs différentes."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue une fondamentale puis sa tierce majeure, sa tierce mineure et sa quinte juste. Écoute les couleurs différentes."
+        },
+        {
+          "id": "ex_b",
+          "title": "Reconnaître à l’oreille",
+          "instruction": "Demande à quelqu’un de jouer une fondamentale puis une tierce majeure, une tierce mineure ou une quinte, sans te dire laquelle. Devine, puis vérifie sur 10 essais."
+        },
+        {
+          "id": "ex_c",
+          "title": "Formes sur le manche",
+          "instruction": "Joue la quinte juste à partir de chaque note de la corde de Mi grave, de la case 1 à 7. Mémorise la forme : même case une corde plus aiguë, deux cases plus loin."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Combien de demi-tons contient une quinte juste ?",
+          "answer": "Sept."
+        },
+        {
+          "question": "Que décrit un intervalle ?",
+          "answer": "La distance entre deux hauteurs."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

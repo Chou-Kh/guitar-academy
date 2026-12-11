@@ -1,0 +1,208 @@
+{
+  "id": "N2-L04",
+  "level": {
+    "id": "N2",
+    "name_fr": "Fondamentaux",
+    "name_en": "Fundamentals"
+  },
+  "order": 4,
+  "title": {
+    "fr": "Les gammes majeures",
+    "en": "Major Scales"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Construire une gamme majeure et travailler ses doigtés sur plusieurs positions.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "La gamme majeure suit la formule ton–ton–demi-ton–ton–ton–ton–demi-ton. Elle fournit sept degrés et sert de base à de nombreuses mélodies et harmonies."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Travaille Do majeur (Do Ré Mi Fa Sol La Si) dans une position confortable. Utilise un doigt par case lorsque c’est possible et décale la main sans tension."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue Do majeur en montant et descendant sur une octave, puis nomme les degrés 1 à 7."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue Do majeur en montant et descendant sur une octave, puis nomme les degrés 1 à 7."
+    },
+    {
+      "id": "ex_b",
+      "title": "Gamme au métronome",
+      "instruction": "Joue la gamme de Do majeur montante et descendante à 60 BPM, une note par temps, puis deux notes par temps. Aucune note ne doit traîner."
+    },
+    {
+      "id": "ex_c",
+      "title": "Transposer la forme",
+      "instruction": "Déplace la même forme de gamme pour jouer Sol majeur puis Ré majeur, en nommant la note de départ et la note d’arrivée."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quelle est la formule de la gamme majeure ?",
+      "answer": "T–T–½–T–T–T–½."
+    },
+    {
+      "question": "Combien de notes différentes contient une gamme majeure ?",
+      "answer": "Sept."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Major Scales",
+      "objective": "Build a major scale and practise its fingerings in several positions.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "The major scale follows the pattern whole tone–whole tone–semitone–whole tone–whole tone–whole tone–semitone. It has seven degrees and is the basis of many melodies and harmonies."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Practise C major (C D E F G A B) in a comfortable position. Use one finger per fret where possible and shift your hand without tension."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play C major ascending and descending over one octave, then name the degrees from 1 to 7."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play C major ascending and descending over one octave, then name the degrees from 1 to 7."
+        },
+        {
+          "id": "ex_b",
+          "title": "Scale with click",
+          "instruction": "Play the C major scale up and down at 60 BPM, one note per beat, then two notes per beat. No note should lag."
+        },
+        {
+          "id": "ex_c",
+          "title": "Move the shape",
+          "instruction": "Move the same scale shape to play G major and then D major, naming the starting and ending notes."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What is the major-scale pattern?",
+          "answer": "W–W–H–W–W–W–H."
+        },
+        {
+          "question": "How many different notes are in a major scale?",
+          "answer": "Seven."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Les gammes majeures",
+      "objective": "Construire une gamme majeure et travailler ses doigtés sur plusieurs positions.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "La gamme majeure suit la formule ton–ton–demi-ton–ton–ton–ton–demi-ton. Elle fournit sept degrés et sert de base à de nombreuses mélodies et harmonies."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Travaille Do majeur (Do Ré Mi Fa Sol La Si) dans une position confortable. Utilise un doigt par case lorsque c’est possible et décale la main sans tension."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue Do majeur en montant et descendant sur une octave, puis nomme les degrés 1 à 7."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue Do majeur en montant et descendant sur une octave, puis nomme les degrés 1 à 7."
+        },
+        {
+          "id": "ex_b",
+          "title": "Gamme au métronome",
+          "instruction": "Joue la gamme de Do majeur montante et descendante à 60 BPM, une note par temps, puis deux notes par temps. Aucune note ne doit traîner."
+        },
+        {
+          "id": "ex_c",
+          "title": "Transposer la forme",
+          "instruction": "Déplace la même forme de gamme pour jouer Sol majeur puis Ré majeur, en nommant la note de départ et la note d’arrivée."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quelle est la formule de la gamme majeure ?",
+          "answer": "T–T–½–T–T–T–½."
+        },
+        {
+          "question": "Combien de notes différentes contient une gamme majeure ?",
+          "answer": "Sept."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "id": "N2-L08",
+  "level": {
+    "id": "N2",
+    "name_fr": "Fondamentaux",
+    "name_en": "Fundamentals"
+  },
+  "order": 8,
+  "title": {
+    "fr": "Rythmes binaires et ternaires",
+    "en": "Duple and Triple Rhythms"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Distinguer les subdivisions binaires et ternaires et les appliquer à un accompagnement.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "En subdivision binaire, chaque temps se divise en deux parties égales. En subdivision ternaire, il se divise en trois. Le shuffle donne une sensation ternaire souvent utilisée en blues et en rock."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Compte « 1 et 2 et » pour le binaire, puis « 1-tri-plet 2-tri-plet » pour le ternaire. Garde la même pulsation pendant les deux exercices."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue une corde à vide en croches binaires puis en triolets à 60 BPM."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue une corde à vide en croches binaires puis en triolets à 60 BPM."
+    },
+    {
+      "id": "ex_b",
+      "title": "Basculer binaire / ternaire",
+      "instruction": "À 70 BPM, alterne 2 mesures en croches binaires et 2 mesures en triolets, sans t’arrêter. Compte « 1-et » puis « 1-tri-o-let » à voix haute."
+    },
+    {
+      "id": "ex_c",
+      "title": "Le shuffle",
+      "instruction": "Sur un accord de Mi, joue un rythme shuffle (ternaire) pendant une minute en accentuant le temps fort. Enregistre-toi pour vérifier le balancement."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quelle subdivision partage un temps en trois parties égales ?",
+      "answer": "La subdivision ternaire."
+    },
+    {
+      "question": "Quel style utilise fréquemment le shuffle ?",
+      "answer": "Le blues."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Duple and Triple Rhythms",
+      "objective": "Distinguish duple and triple subdivisions and apply them to an accompaniment.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "In a duple subdivision, each beat is divided into two equal parts. In a triple subdivision, it is divided into three. The shuffle has a triple feel often used in blues and rock."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Count “1 and 2 and” for duple subdivisions, then “1-trip-let 2-trip-let” for triple subdivisions. Keep the same pulse during both exercises."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play an open string in duple eighth notes, then in triplets at 60 BPM."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play an open string in duple eighth notes, then in triplets at 60 BPM."
+        },
+        {
+          "id": "ex_b",
+          "title": "Switch feels",
+          "instruction": "At 70 BPM, alternate 2 bars of straight eighths and 2 bars of triplets without stopping. Count “1-and” then “1-trip-let” out loud."
+        },
+        {
+          "id": "ex_c",
+          "title": "The shuffle",
+          "instruction": "On an E chord, play a shuffle (triplet) rhythm for one minute, accenting the downbeat. Record yourself to check the swing."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Which subdivision divides a beat into three equal parts?",
+          "answer": "The triple subdivision."
+        },
+        {
+          "question": "Which style frequently uses the shuffle?",
+          "answer": "Blues."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Rythmes binaires et ternaires",
+      "objective": "Distinguer les subdivisions binaires et ternaires et les appliquer à un accompagnement.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "En subdivision binaire, chaque temps se divise en deux parties égales. En subdivision ternaire, il se divise en trois. Le shuffle donne une sensation ternaire souvent utilisée en blues et en rock."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Compte « 1 et 2 et » pour le binaire, puis « 1-tri-plet 2-tri-plet » pour le ternaire. Garde la même pulsation pendant les deux exercices."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue une corde à vide en croches binaires puis en triolets à 60 BPM."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue une corde à vide en croches binaires puis en triolets à 60 BPM."
+        },
+        {
+          "id": "ex_b",
+          "title": "Basculer binaire / ternaire",
+          "instruction": "À 70 BPM, alterne 2 mesures en croches binaires et 2 mesures en triolets, sans t’arrêter. Compte « 1-et » puis « 1-tri-o-let » à voix haute."
+        },
+        {
+          "id": "ex_c",
+          "title": "Le shuffle",
+          "instruction": "Sur un accord de Mi, joue un rythme shuffle (ternaire) pendant une minute en accentuant le temps fort. Enregistre-toi pour vérifier le balancement."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quelle subdivision partage un temps en trois parties égales ?",
+          "answer": "La subdivision ternaire."
+        },
+        {
+          "question": "Quel style utilise fréquemment le shuffle ?",
+          "answer": "Le blues."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

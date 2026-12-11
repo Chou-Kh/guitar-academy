@@ -1,0 +1,208 @@
+{
+  "id": "N2-L10",
+  "level": {
+    "id": "N2",
+    "name_fr": "Fondamentaux",
+    "name_en": "Fundamentals"
+  },
+  "order": 10,
+  "title": {
+    "fr": "Premiers riffs et accompagnements",
+    "en": "First Riffs and Accompaniments"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Construire un riff simple à partir d’une cellule rythmique, de notes et de power chords.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Un riff est une phrase courte et reconnaissable qui revient dans le morceau. Il peut combiner notes isolées, palm mute, power chords et silences rythmiques."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Commence par une cellule de deux mesures. Utilise une fondamentale et sa quinte, puis ajoute un silence ou une note de passage. Le palm mute se fait en posant légèrement le bord de la main droite près du chevalet."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Compose un riff de deux mesures en Mi ou La, puis répète-le quatre fois au métronome."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Compose un riff de deux mesures en Mi ou La, puis répète-le quatre fois au métronome."
+    },
+    {
+      "id": "ex_b",
+      "title": "Riff au métronome",
+      "instruction": "Joue ton riff 8 fois de suite au métronome à 80 BPM sans erreur. Si tu te trompes, repars de zéro à 70 BPM."
+    },
+    {
+      "id": "ex_c",
+      "title": "Riff et accords",
+      "instruction": "Alterne 2 mesures de riff et 2 mesures d’accords (Mi m – Do – Sol – Ré) pour construire un mini-morceau, puis enregistre-le."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quels éléments peuvent former un riff ?",
+      "answer": "Un motif rythmique, des notes, des silences et des accords."
+    },
+    {
+      "question": "À quoi sert le palm mute ?",
+      "answer": "À étouffer partiellement les cordes pour obtenir une attaque plus courte et contrôlée."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "First Riffs and Accompaniments",
+      "objective": "Build a simple riff from a rhythmic cell, notes and power chords.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "A riff is a short, recognisable phrase that returns throughout a piece. It can combine single notes, palm muting, power chords and rhythmic rests."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Start with a two-bar cell. Use a root and its fifth, then add a rest or a passing note. Palm muting is done by lightly resting the edge of the picking hand near the bridge."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Compose a two-bar riff in E or A, then repeat it four times with a metronome."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Compose a two-bar riff in E or A, then repeat it four times with a metronome."
+        },
+        {
+          "id": "ex_b",
+          "title": "Riff with click",
+          "instruction": "Play your riff 8 times in a row at 80 BPM without mistakes. If you slip, start over at 70 BPM."
+        },
+        {
+          "id": "ex_c",
+          "title": "Riff and chords",
+          "instruction": "Alternate 2 bars of riff and 2 bars of chords (Em – C – G – D) to build a mini-song, then record it."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What elements can make up a riff?",
+          "answer": "A rhythmic pattern, notes, rests and chords."
+        },
+        {
+          "question": "What is palm muting used for?",
+          "answer": "To partially mute the strings for a shorter, controlled attack."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Premiers riffs et accompagnements",
+      "objective": "Construire un riff simple à partir d’une cellule rythmique, de notes et de power chords.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Un riff est une phrase courte et reconnaissable qui revient dans le morceau. Il peut combiner notes isolées, palm mute, power chords et silences rythmiques."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Commence par une cellule de deux mesures. Utilise une fondamentale et sa quinte, puis ajoute un silence ou une note de passage. Le palm mute se fait en posant légèrement le bord de la main droite près du chevalet."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Compose un riff de deux mesures en Mi ou La, puis répète-le quatre fois au métronome."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Compose un riff de deux mesures en Mi ou La, puis répète-le quatre fois au métronome."
+        },
+        {
+          "id": "ex_b",
+          "title": "Riff au métronome",
+          "instruction": "Joue ton riff 8 fois de suite au métronome à 80 BPM sans erreur. Si tu te trompes, repars de zéro à 70 BPM."
+        },
+        {
+          "id": "ex_c",
+          "title": "Riff et accords",
+          "instruction": "Alterne 2 mesures de riff et 2 mesures d’accords (Mi m – Do – Sol – Ré) pour construire un mini-morceau, puis enregistre-le."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quels éléments peuvent former un riff ?",
+          "answer": "Un motif rythmique, des notes, des silences et des accords."
+        },
+        {
+          "question": "À quoi sert le palm mute ?",
+          "answer": "À étouffer partiellement les cordes pour obtenir une attaque plus courte et contrôlée."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

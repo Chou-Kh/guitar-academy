@@ -1,0 +1,208 @@
+{
+  "id": "N3-L12",
+  "level": {
+    "id": "N3",
+    "name_fr": "Intermédiaire",
+    "name_en": "Intermediate"
+  },
+  "order": 12,
+  "title": {
+    "fr": "Jouer avec un groupe et écouter les autres",
+    "en": "Playing with a Band and Listening to Others"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Se placer dans le mix, respecter la structure et adapter son jeu aux autres musiciens.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "En groupe, la guitare doit remplir une fonction claire : riff, accords, texture ou mélodie. Le volume, le registre et la densité doivent laisser de l’espace à la voix et aux autres instruments."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Écoute la batterie pour caler les attaques, la basse pour comprendre les fondamentales et la voix pour éviter de surcharger les fréquences et les moments importants."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue une partie rythmique simple sur un morceau, puis refais une prise en réduisant le nombre d’attaques pour laisser plus d’espace."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue une partie rythmique simple sur un morceau, puis refais une prise en réduisant le nombre d’attaques pour laisser plus d’espace."
+    },
+    {
+      "id": "ex_b",
+      "title": "Laisser de la place",
+      "instruction": "Joue sur un morceau avec chant ou une piste : arrête-toi quand le chant commence une phrase, reprends entre les phrases."
+    },
+    {
+      "id": "ex_c",
+      "title": "Écouter la basse et la batterie",
+      "instruction": "Rejoue le morceau en calant tes accords sur la grosse caisse et en suivant les notes de la basse. Note ce qui change dans ton jeu."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Pourquoi ne pas jouer constamment ?",
+      "answer": "Pour laisser de l’espace et servir l’arrangement."
+    },
+    {
+      "question": "Quels éléments écouter en priorité ?",
+      "answer": "La pulsation, la basse, la batterie, la voix et la structure."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Playing with a Band and Listening to Others",
+      "objective": "Fit into the mix, respect the structure and adapt your playing to the other musicians.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "In a band, the guitar should have a clear role: riff, chords, texture or melody. Volume, register and density should leave room for the vocals and the other instruments."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Listen to the drums to place your attacks, to the bass to understand the roots, and to the vocals so you do not overload important frequencies or moments."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play a simple rhythm part along with a song, then record another take using fewer attacks to leave more space."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play a simple rhythm part along with a song, then record another take using fewer attacks to leave more space."
+        },
+        {
+          "id": "ex_b",
+          "title": "Leave space",
+          "instruction": "Play along with a song or track: stop when the vocal starts a phrase, come back in between phrases."
+        },
+        {
+          "id": "ex_c",
+          "title": "Lock with bass and drums",
+          "instruction": "Play the song again, locking your strums to the kick drum and following the bass notes. Note what changes in your playing."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Why should you avoid playing constantly?",
+          "answer": "To leave space and serve the arrangement."
+        },
+        {
+          "question": "Which elements should you listen to first?",
+          "answer": "The pulse, bass, drums, vocals and structure."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Jouer avec un groupe et écouter les autres",
+      "objective": "Se placer dans le mix, respecter la structure et adapter son jeu aux autres musiciens.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "En groupe, la guitare doit remplir une fonction claire : riff, accords, texture ou mélodie. Le volume, le registre et la densité doivent laisser de l’espace à la voix et aux autres instruments."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Écoute la batterie pour caler les attaques, la basse pour comprendre les fondamentales et la voix pour éviter de surcharger les fréquences et les moments importants."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue une partie rythmique simple sur un morceau, puis refais une prise en réduisant le nombre d’attaques pour laisser plus d’espace."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue une partie rythmique simple sur un morceau, puis refais une prise en réduisant le nombre d’attaques pour laisser plus d’espace."
+        },
+        {
+          "id": "ex_b",
+          "title": "Laisser de la place",
+          "instruction": "Joue sur un morceau avec chant ou une piste : arrête-toi quand le chant commence une phrase, reprends entre les phrases."
+        },
+        {
+          "id": "ex_c",
+          "title": "Écouter la basse et la batterie",
+          "instruction": "Rejoue le morceau en calant tes accords sur la grosse caisse et en suivant les notes de la basse. Note ce qui change dans ton jeu."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Pourquoi ne pas jouer constamment ?",
+          "answer": "Pour laisser de l’espace et servir l’arrangement."
+        },
+        {
+          "question": "Quels éléments écouter en priorité ?",
+          "answer": "La pulsation, la basse, la batterie, la voix et la structure."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

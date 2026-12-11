@@ -1,0 +1,208 @@
+{
+  "id": "N4-L07",
+  "level": {
+    "id": "N4",
+    "name_fr": "Avancé",
+    "name_en": "Advanced"
+  },
+  "order": 7,
+  "title": {
+    "fr": "Techniques avancées : bends, tapping et legato",
+    "en": "Advanced Techniques: Bends, Tapping and Legato"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 30,
+    "max": 50
+  },
+  "objective": "Contrôler les bends justes, le tapping et les phrases legato avec précision et économie de mouvement.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Un bend élève la hauteur d’une note en tirant ou poussant la corde. Le tapping utilise un doigt de la main droite pour frapper une note sur le manche. Le legato enchaîne hammer-ons et pull-offs avec peu d’attaques au médiator."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Compare le bend à la note cible jouée normalement. Pour le tapping, utilise un geste bref et retire le doigt proprement. Pour le legato, équilibre le volume des notes et travaille lentement."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue un bend d’un ton en vérifiant la note cible, puis une cellule tapping à trois notes et une phrase legato de quatre notes."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue un bend d’un ton en vérifiant la note cible, puis une cellule tapping à trois notes et une phrase legato de quatre notes."
+    },
+    {
+      "id": "ex_b",
+      "title": "Écoute et contrôle",
+      "instruction": "Enregistre-toi si possible, puis écoute la régularité, la netteté des notes et les éventuels bruits parasites. Recommence à un tempo plus lent si nécessaire."
+    },
+    {
+      "id": "ex_c",
+      "title": "Mémorisation",
+      "instruction": "Explique à voix haute le principe de la leçon et rejoue l’exercice sans regarder la fiche."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Comment vérifier la justesse d’un bend ?",
+      "answer": "En comparant la note atteinte à la note cible jouée normalement."
+    },
+    {
+      "question": "Quel est le principe du tapping ?",
+      "answer": "Frapper une note sur le manche avec un doigt de la main droite."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Advanced Techniques: Bends, Tapping and Legato",
+      "objective": "Control accurate bends, tapping and legato phrases with precision and economical movement.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "A bend raises the pitch of a note by pulling or pushing the string. Tapping uses a finger of the picking hand to strike a note on the fretboard. Legato links hammer-ons and pull-offs with few pick attacks."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Compare a bend with the target note played normally. For tapping, use a short movement and release the finger cleanly. For legato, balance the volume of the notes and practise slowly."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play a whole-step bend while checking the target note, then a three-note tapping cell and a four-note legato phrase."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play a whole-step bend while checking the target note, then a three-note tapping cell and a four-note legato phrase."
+        },
+        {
+          "id": "ex_b",
+          "title": "Listen and check",
+          "instruction": "Record yourself if possible, then listen for evenness, clear notes and any unwanted noise. Start again at a slower tempo if necessary."
+        },
+        {
+          "id": "ex_c",
+          "title": "Recall",
+          "instruction": "Explain the main principle of the lesson aloud, then repeat the exercise without looking at the lesson sheet."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "How can you check the accuracy of a bend?",
+          "answer": "Compare the reached pitch with the target note played normally."
+        },
+        {
+          "question": "What is the principle of tapping?",
+          "answer": "Striking a note on the fretboard with a finger of the picking hand."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Techniques avancées : bends, tapping et legato",
+      "objective": "Contrôler les bends justes, le tapping et les phrases legato avec précision et économie de mouvement.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Un bend élève la hauteur d’une note en tirant ou poussant la corde. Le tapping utilise un doigt de la main droite pour frapper une note sur le manche. Le legato enchaîne hammer-ons et pull-offs avec peu d’attaques au médiator."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Compare le bend à la note cible jouée normalement. Pour le tapping, utilise un geste bref et retire le doigt proprement. Pour le legato, équilibre le volume des notes et travaille lentement."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue un bend d’un ton en vérifiant la note cible, puis une cellule tapping à trois notes et une phrase legato de quatre notes."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue un bend d’un ton en vérifiant la note cible, puis une cellule tapping à trois notes et une phrase legato de quatre notes."
+        },
+        {
+          "id": "ex_b",
+          "title": "Écoute et contrôle",
+          "instruction": "Enregistre-toi si possible, puis écoute la régularité, la netteté des notes et les éventuels bruits parasites. Recommence à un tempo plus lent si nécessaire."
+        },
+        {
+          "id": "ex_c",
+          "title": "Mémorisation",
+          "instruction": "Explique à voix haute le principe de la leçon et rejoue l’exercice sans regarder la fiche."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Comment vérifier la justesse d’un bend ?",
+          "answer": "En comparant la note atteinte à la note cible jouée normalement."
+        },
+        {
+          "question": "Quel est le principe du tapping ?",
+          "answer": "Frapper une note sur le manche avec un doigt de la main droite."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

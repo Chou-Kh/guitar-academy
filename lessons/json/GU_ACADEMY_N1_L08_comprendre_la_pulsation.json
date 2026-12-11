@@ -1,0 +1,224 @@
+{
+  "id": "N1-L08",
+  "level": {
+    "id": "N1",
+    "name_fr": "Débutant",
+    "name_en": "Beginner"
+  },
+  "order": 8,
+  "title": {
+    "fr": "Comprendre la pulsation",
+    "en": "Understanding the Beat"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Sentir une pulsation régulière et la compter en mesures simples.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "La pulsation est le battement régulier sur lequel la musique s’organise. Le tempo indique sa vitesse en battements par minute (BPM). Une mesure à 4/4 contient quatre temps."
+    },
+    {
+      "title": "🖼 Temps, noires et croches",
+      "content": "<figure class=\"ill\"><svg viewBox=\"0 0 430 160\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><text x=\"10\" y=\"20\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Noires : 1 coup par temps</text><rect x=\"20\" y=\"30\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"32\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">1</text><circle cx=\"65\" cy=\"45\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"120\" y=\"30\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"132\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">2</text><circle cx=\"165\" cy=\"45\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"220\" y=\"30\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"232\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">3</text><circle cx=\"265\" cy=\"45\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"320\" y=\"30\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"332\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">4</text><circle cx=\"365\" cy=\"45\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"10\" y=\"80\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Croches : 2 coups par temps</text><rect x=\"20\" y=\"90\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"32\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">1</text><circle cx=\"50\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><circle cx=\"85\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"120\" y=\"90\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"132\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">2</text><circle cx=\"150\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><circle cx=\"185\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"220\" y=\"90\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"232\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">3</text><circle cx=\"250\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><circle cx=\"285\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"320\" y=\"90\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"332\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">4</text><circle cx=\"350\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><circle cx=\"385\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"220\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Chaque case = un clic du métronome</text></svg></figure><figcaption>Le « temps » est le battement régulier, celui que tu tapes du pied. Une noire = un coup par temps. Une croche = deux coups par temps, deux fois plus serrés.</figcaption>"
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Compte 1–2–3–4 à voix haute. Tape dans les mains sur chaque temps, puis joue une corde à vide en gardant la même régularité."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Règle un métronome à 60 BPM et joue une note sur chaque clic pendant quatre mesures."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Règle un métronome à 60 BPM et joue une note sur chaque clic pendant quatre mesures."
+    },
+    {
+      "id": "ex_b",
+      "title": "Taper la pulsation",
+      "instruction": "Mets le métronome à 80 BPM, tape du pied sur chaque temps et compte « 1, 2, 3, 4 » à voix haute pendant une minute. Recommence à 60 puis 100 BPM."
+    },
+    {
+      "id": "ex_c",
+      "title": "Le métronome qui disparaît",
+      "instruction": "Joue une corde à vide sur chaque temps à 70 BPM, puis coupe le métronome pendant 4 mesures en continuant seul. Relance-le et vérifie si tu es resté calé."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Que mesure le BPM ?",
+      "answer": "Le nombre de battements par minute."
+    },
+    {
+      "question": "Combien de temps contient une mesure en 4/4 ?",
+      "answer": "Quatre."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Understanding the Beat",
+      "objective": "Feel a steady beat and count it in simple measures.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "The beat is the steady pulse around which music is organised. Tempo tells you how fast the beat is, in beats per minute (BPM). A bar of 4/4 contains four beats."
+        },
+        {
+          "title": "🖼 Beats, quarters and eighths",
+          "content": "<figure class=\"ill\"><svg viewBox=\"0 0 430 160\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><text x=\"10\" y=\"20\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Quarter notes: 1 per beat</text><rect x=\"20\" y=\"30\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"32\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">1</text><circle cx=\"65\" cy=\"45\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"120\" y=\"30\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"132\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">2</text><circle cx=\"165\" cy=\"45\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"220\" y=\"30\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"232\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">3</text><circle cx=\"265\" cy=\"45\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"320\" y=\"30\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"332\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">4</text><circle cx=\"365\" cy=\"45\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"10\" y=\"80\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Eighth notes: 2 per beat</text><rect x=\"20\" y=\"90\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"32\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">1</text><circle cx=\"50\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><circle cx=\"85\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"120\" y=\"90\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"132\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">2</text><circle cx=\"150\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><circle cx=\"185\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"220\" y=\"90\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"232\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">3</text><circle cx=\"250\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><circle cx=\"285\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"320\" y=\"90\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"332\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">4</text><circle cx=\"350\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><circle cx=\"385\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"220\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Each box = one metronome click</text></svg></figure><figcaption>The “beat” is the steady pulse you tap with your foot. A quarter note = one hit per beat. An eighth note = two hits per beat, twice as close.</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Count 1–2–3–4 out loud. Clap on each beat, then play an open string while keeping the same steady pulse."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Set a metronome to 60 BPM and play one note on each click for four bars."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Set a metronome to 60 BPM and play one note on each click for four bars."
+        },
+        {
+          "id": "ex_b",
+          "title": "Feel the pulse",
+          "instruction": "Set the metronome to 80 BPM, tap your foot on each beat and count “1, 2, 3, 4” out loud for one minute. Repeat at 60 then 100 BPM."
+        },
+        {
+          "id": "ex_c",
+          "title": "Disappearing click",
+          "instruction": "Play an open string on every beat at 70 BPM, then stop the metronome for 4 bars and keep going alone. Restart it and check if you stayed in time."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What does BPM measure?",
+          "answer": "The number of beats per minute."
+        },
+        {
+          "question": "How many beats are there in a bar of 4/4?",
+          "answer": "Four."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Comprendre la pulsation",
+      "objective": "Sentir une pulsation régulière et la compter en mesures simples.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "La pulsation est le battement régulier sur lequel la musique s’organise. Le tempo indique sa vitesse en battements par minute (BPM). Une mesure à 4/4 contient quatre temps."
+        },
+        {
+          "title": "🖼 Temps, noires et croches",
+          "content": "<figure class=\"ill\"><svg viewBox=\"0 0 430 160\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"inherit\" fill=\"currentColor\" stroke=\"currentColor\"><text x=\"10\" y=\"20\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Noires : 1 coup par temps</text><rect x=\"20\" y=\"30\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"32\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">1</text><circle cx=\"65\" cy=\"45\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"120\" y=\"30\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"132\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">2</text><circle cx=\"165\" cy=\"45\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"220\" y=\"30\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"232\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">3</text><circle cx=\"265\" cy=\"45\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"320\" y=\"30\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"332\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">4</text><circle cx=\"365\" cy=\"45\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"10\" y=\"80\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Croches : 2 coups par temps</text><rect x=\"20\" y=\"90\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"32\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">1</text><circle cx=\"50\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><circle cx=\"85\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"120\" y=\"90\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"132\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">2</text><circle cx=\"150\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><circle cx=\"185\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"220\" y=\"90\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"232\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">3</text><circle cx=\"250\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><circle cx=\"285\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><rect x=\"320\" y=\"90\" width=\"90\" height=\"30\" rx=\"6\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"332\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">4</text><circle cx=\"350\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><circle cx=\"385\" cy=\"105\" r=\"8\" fill=\"#22d3ee\" stroke=\"none\"/><text x=\"220\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"400\">Chaque case = un clic du métronome</text></svg></figure><figcaption>Le « temps » est le battement régulier, celui que tu tapes du pied. Une noire = un coup par temps. Une croche = deux coups par temps, deux fois plus serrés.</figcaption>"
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Compte 1–2–3–4 à voix haute. Tape dans les mains sur chaque temps, puis joue une corde à vide en gardant la même régularité."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Règle un métronome à 60 BPM et joue une note sur chaque clic pendant quatre mesures."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Règle un métronome à 60 BPM et joue une note sur chaque clic pendant quatre mesures."
+        },
+        {
+          "id": "ex_b",
+          "title": "Taper la pulsation",
+          "instruction": "Mets le métronome à 80 BPM, tape du pied sur chaque temps et compte « 1, 2, 3, 4 » à voix haute pendant une minute. Recommence à 60 puis 100 BPM."
+        },
+        {
+          "id": "ex_c",
+          "title": "Le métronome qui disparaît",
+          "instruction": "Joue une corde à vide sur chaque temps à 70 BPM, puis coupe le métronome pendant 4 mesures en continuant seul. Relance-le et vérifie si tu es resté calé."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Que mesure le BPM ?",
+          "answer": "Le nombre de battements par minute."
+        },
+        {
+          "question": "Combien de temps contient une mesure en 4/4 ?",
+          "answer": "Quatre."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  },
+  "translation_status": {
+    "fr": "source",
+    "en": "translated_level_1_v1"
+  }
+}

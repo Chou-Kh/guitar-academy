@@ -1,0 +1,212 @@
+{
+  "id": "N1-L12",
+  "level": {
+    "id": "N1",
+    "name_fr": "Débutant",
+    "name_en": "Beginner"
+  },
+  "order": 12,
+  "title": {
+    "fr": "Premier morceau complet",
+    "en": "Your First Complete Song"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Assembler accords, rythme, changements et écoute dans une première interprétation complète.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Un morceau complet demande de suivre une structure, de compter les mesures et de garder le tempo jusqu’à la fin. La continuité compte autant que la virtuosité."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Choisis une progression accessible en quatre accords. Découpe-la en sections, repère le nombre de mesures et travaille les transitions avant de jouer l’ensemble."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue la progression Em–C–G–D sur quatre mesures répétées. Enregistre une prise et note un point réussi et un point à améliorer."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue la progression Em–C–G–D sur quatre mesures répétées. Enregistre une prise et note un point réussi et un point à améliorer."
+    },
+    {
+      "id": "ex_b",
+      "title": "Morceau par sections",
+      "instruction": "Découpe le morceau en couplet et refrain. Travaille chaque partie seule au métronome, à 70 % du tempo, avant de les enchaîner."
+    },
+    {
+      "id": "ex_c",
+      "title": "La prise finale",
+      "instruction": "Joue le morceau en entier du début à la fin et enregistre-toi sans t’arrêter, même en cas d’erreur. Réécoute et note les deux passages à retravailler."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Que faut-il préparer avant de jouer un morceau entier ?",
+      "answer": "La structure, les accords, le rythme et les changements."
+    },
+    {
+      "question": "Quel est l’objectif principal de cette étape ?",
+      "answer": "Jouer du début à la fin sans perdre la pulsation."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Your First Complete Song",
+      "objective": "Bring chords, rhythm, chord changes and listening together in a first complete performance.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "Playing a complete song means following a structure, counting the bars and keeping the tempo until the end. Continuity matters just as much as virtuosity."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Choose an accessible four-chord progression. Divide it into sections, identify the number of bars and practise the transitions before playing the whole piece."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play the Em–C–G–D progression over four repeating bars. Record one take and write down one thing that went well and one thing to improve."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play the Em–C–G–D progression over four repeating bars. Record one take and note one thing you did well and one thing to improve."
+        },
+        {
+          "id": "ex_b",
+          "title": "Section by section",
+          "instruction": "Split the song into verse and chorus. Practice each part alone with the metronome at 70% of the tempo before linking them."
+        },
+        {
+          "id": "ex_c",
+          "title": "The final take",
+          "instruction": "Play the whole song from start to finish and record it without stopping, even if you make mistakes. Listen back and note the two parts to work on."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What should you prepare before playing a complete song?",
+          "answer": "The structure, chords, rhythm and chord changes."
+        },
+        {
+          "question": "What is the main goal at this stage?",
+          "answer": "To play from beginning to end without losing the pulse."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Premier morceau complet",
+      "objective": "Assembler accords, rythme, changements et écoute dans une première interprétation complète.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Un morceau complet demande de suivre une structure, de compter les mesures et de garder le tempo jusqu’à la fin. La continuité compte autant que la virtuosité."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Choisis une progression accessible en quatre accords. Découpe-la en sections, repère le nombre de mesures et travaille les transitions avant de jouer l’ensemble."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue la progression Em–C–G–D sur quatre mesures répétées. Enregistre une prise et note un point réussi et un point à améliorer."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue la progression Em–C–G–D sur quatre mesures répétées. Enregistre une prise et note un point réussi et un point à améliorer."
+        },
+        {
+          "id": "ex_b",
+          "title": "Morceau par sections",
+          "instruction": "Découpe le morceau en couplet et refrain. Travaille chaque partie seule au métronome, à 70 % du tempo, avant de les enchaîner."
+        },
+        {
+          "id": "ex_c",
+          "title": "La prise finale",
+          "instruction": "Joue le morceau en entier du début à la fin et enregistre-toi sans t’arrêter, même en cas d’erreur. Réécoute et note les deux passages à retravailler."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Que faut-il préparer avant de jouer un morceau entier ?",
+          "answer": "La structure, les accords, le rythme et les changements."
+        },
+        {
+          "question": "Quel est l’objectif principal de cette étape ?",
+          "answer": "Jouer du début à la fin sans perdre la pulsation."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  },
+  "translation_status": {
+    "fr": "source",
+    "en": "translated_level_1_v1"
+  }
+}

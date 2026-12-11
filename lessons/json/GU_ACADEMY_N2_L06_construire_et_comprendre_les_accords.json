@@ -1,0 +1,208 @@
+{
+  "id": "N2-L06",
+  "level": {
+    "id": "N2",
+    "name_fr": "Fondamentaux",
+    "name_en": "Fundamentals"
+  },
+  "order": 6,
+  "title": {
+    "fr": "Construire et comprendre les accords",
+    "en": "Building and Understanding Chords"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 20,
+    "max": 35
+  },
+  "objective": "Comprendre les triades majeures et mineures et les retrouver sur le manche.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Une triade est construite avec fondamentale, tierce et quinte. Une triade majeure contient une tierce majeure et une quinte juste ; une mineure contient une tierce mineure et une quinte juste."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Travaille les formes de triades sur les groupes de trois cordes. Repère la fondamentale et apprends à inverser l’ordre des notes sans perdre l’identité de l’accord."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Joue Do majeur puis Do mineur sur un même groupe de cordes et identifie la note qui change."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Joue Do majeur puis Do mineur sur un même groupe de cordes et identifie la note qui change."
+    },
+    {
+      "id": "ex_b",
+      "title": "Décomposer un accord",
+      "instruction": "Dans l’onglet Outils, écoute La et La m. Joue chaque corde de l’accord une par une et identifie la fondamentale, la tierce et la quinte."
+    },
+    {
+      "id": "ex_c",
+      "title": "Fabrique ton accord",
+      "instruction": "À partir d’une fondamentale au choix sur la corde de La, construis une triade majeure puis mineure en trois notes, et vérifie à l’oreille."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Quelles notes composent une triade majeure ?",
+      "answer": "Fondamentale, tierce majeure et quinte juste."
+    },
+    {
+      "question": "Quelle note change entre une triade majeure et mineure de même fondamentale ?",
+      "answer": "La tierce."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Building and Understanding Chords",
+      "objective": "Understand major and minor triads and find them on the fretboard.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "A triad is built from a root, a third and a fifth. A major triad contains a major third and a perfect fifth; a minor triad contains a minor third and a perfect fifth."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Practise triad shapes on groups of three strings. Identify the root and learn to invert the order of the notes without losing the identity of the chord."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Play C major and then C minor on the same group of strings, and identify the note that changes."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Play C major and then C minor on the same group of strings, and identify the note that changes."
+        },
+        {
+          "id": "ex_b",
+          "title": "Break down a chord",
+          "instruction": "In the Tools tab, listen to A and Am. Pick each string of the chord one by one and identify the root, third and fifth."
+        },
+        {
+          "id": "ex_c",
+          "title": "Build your own chord",
+          "instruction": "From any root on the A string, build a major triad and then a minor triad with three notes, and check them by ear."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Which notes make up a major triad?",
+          "answer": "Root, major third and perfect fifth."
+        },
+        {
+          "question": "Which note changes between major and minor triads with the same root?",
+          "answer": "The third."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Construire et comprendre les accords",
+      "objective": "Comprendre les triades majeures et mineures et les retrouver sur le manche.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Une triade est construite avec fondamentale, tierce et quinte. Une triade majeure contient une tierce majeure et une quinte juste ; une mineure contient une tierce mineure et une quinte juste."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Travaille les formes de triades sur les groupes de trois cordes. Repère la fondamentale et apprends à inverser l’ordre des notes sans perdre l’identité de l’accord."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Joue Do majeur puis Do mineur sur un même groupe de cordes et identifie la note qui change."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Joue Do majeur puis Do mineur sur un même groupe de cordes et identifie la note qui change."
+        },
+        {
+          "id": "ex_b",
+          "title": "Décomposer un accord",
+          "instruction": "Dans l’onglet Outils, écoute La et La m. Joue chaque corde de l’accord une par une et identifie la fondamentale, la tierce et la quinte."
+        },
+        {
+          "id": "ex_c",
+          "title": "Fabrique ton accord",
+          "instruction": "À partir d’une fondamentale au choix sur la corde de La, construis une triade majeure puis mineure en trois notes, et vérifie à l’oreille."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Quelles notes composent une triade majeure ?",
+          "answer": "Fondamentale, tierce majeure et quinte juste."
+        },
+        {
+          "question": "Quelle note change entre une triade majeure et mineure de même fondamentale ?",
+          "answer": "La tierce."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}

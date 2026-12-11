@@ -1,0 +1,208 @@
+{
+  "id": "N4-L05",
+  "level": {
+    "id": "N4",
+    "name_fr": "Avancé",
+    "name_en": "Advanced"
+  },
+  "order": 5,
+  "title": {
+    "fr": "Maîtriser les modes sur des accords statiques",
+    "en": "Mastering Modes over Static Chords"
+  },
+  "status": "guitar_academy_adapted_curriculum_v1_needs_teacher_review",
+  "duration_minutes": {
+    "min": 30,
+    "max": 50
+  },
+  "objective": "Choisir un mode adapté à un accord ou un centre tonal et faire ressortir ses notes caractéristiques.",
+  "equipment": [
+    "Guitare électrique six cordes",
+    "Médiator",
+    "Accordeur",
+    "Amplificateur ou interface audio si disponible",
+    "Métronome"
+  ],
+  "sections": [
+    {
+      "id": "key_idea",
+      "title": "L’idée essentielle",
+      "content": "Un mode ne se résume pas à commencer une gamme majeure sur une autre note. Il faut entendre une tonique et mettre en valeur les intervalles qui définissent sa couleur."
+    },
+    {
+      "id": "method",
+      "title": "Méthode de travail",
+      "content": "Utilise un drone ou un accord tenu comme centre. Compare dorien, phrygien, lydien et mixolydien en isolant leur degré caractéristique et en évitant les phrases qui masquent la tonique."
+    },
+    {
+      "id": "practice",
+      "title": "Mise en pratique",
+      "content": "Improviser une minute sur Am7 en La dorien, puis en La éolien, en faisant entendre la sixte majeure ou mineure."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_a",
+      "title": "Travail lent",
+      "instruction": "Improviser une minute sur Am7 en La dorien, puis en La éolien, en faisant entendre la sixte majeure ou mineure."
+    },
+    {
+      "id": "ex_b",
+      "title": "Écoute et contrôle",
+      "instruction": "Enregistre-toi si possible, puis écoute la régularité, la netteté des notes et les éventuels bruits parasites. Recommence à un tempo plus lent si nécessaire."
+    },
+    {
+      "id": "ex_c",
+      "title": "Mémorisation",
+      "instruction": "Explique à voix haute le principe de la leçon et rejoue l’exercice sans regarder la fiche."
+    }
+  ],
+  "knowledge_check": [
+    {
+      "question": "Qu’est-ce qui permet d’entendre réellement un mode ?",
+      "answer": "Un centre tonal stable et ses intervalles caractéristiques."
+    },
+    {
+      "question": "Quelle note différencie La dorien de La éolien ?",
+      "answer": "La sixte, Fa♯ en dorien et Fa en éolien."
+    }
+  ],
+  "completion_criteria": [
+    "L’élève peut expliquer le principe essentiel de la leçon.",
+    "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+    "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+  ],
+  "app_assets": {
+    "tablature": null,
+    "audio_required": false,
+    "video_required": false,
+    "interactive_features": [
+      "fiche de cours structurée",
+      "exercices pratiques",
+      "questions de vérification"
+    ]
+  },
+  "editorial_note": "Contenu pédagogique adapté pour Guitar Academy V1 à partir de la trame de Bass Academy V8. À faire valider par un professeur de guitare avant diffusion commerciale.",
+  "translations": {
+    "en": {
+      "title": "Mastering Modes over Static Chords",
+      "objective": "Choose a mode suited to a chord or tonal centre and bring out its characteristic notes.",
+      "equipment": [
+        "Six-string electric guitar",
+        "Guitar pick",
+        "Tuner",
+        "Amplifier or audio interface, if available",
+        "Metronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "The key idea",
+          "content": "A mode is not simply a matter of starting a major scale on a different note. You need to hear a tonic and emphasise the intervals that define its colour."
+        },
+        {
+          "id": "method",
+          "title": "A practical method",
+          "content": "Use a drone or sustained chord as the centre. Compare Dorian, Phrygian, Lydian and Mixolydian by isolating their characteristic degree and avoiding phrases that obscure the tonic."
+        },
+        {
+          "id": "practice",
+          "title": "Put it into practice",
+          "content": "Improvise for one minute over Am7 in A Dorian, then in A Aeolian, making the major or minor sixth audible."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Slow practice",
+          "instruction": "Improvise for one minute over Am7 in A Dorian, then in A Aeolian, making the major or minor sixth audible."
+        },
+        {
+          "id": "ex_b",
+          "title": "Listen and check",
+          "instruction": "Record yourself if possible, then listen for evenness, clear notes and any unwanted noise. Start again at a slower tempo if necessary."
+        },
+        {
+          "id": "ex_c",
+          "title": "Recall",
+          "instruction": "Explain the main principle of the lesson aloud, then repeat the exercise without looking at the lesson sheet."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "What allows you to truly hear a mode?",
+          "answer": "A stable tonal centre and its characteristic intervals."
+        },
+        {
+          "question": "Which note distinguishes A Dorian from A Aeolian?",
+          "answer": "The sixth: F-sharp in Dorian and F in Aeolian."
+        }
+      ],
+      "completion_criteria": [
+        "The student can explain the main principle of the lesson.",
+        "The student completes the exercise at a comfortable tempo with a controlled sound.",
+        "The student can identify one specific point to improve in the next practice session."
+      ]
+    },
+    "fr": {
+      "title": "Maîtriser les modes sur des accords statiques",
+      "objective": "Choisir un mode adapté à un accord ou un centre tonal et faire ressortir ses notes caractéristiques.",
+      "equipment": [
+        "Guitare électrique six cordes",
+        "Médiator",
+        "Accordeur",
+        "Amplificateur ou interface audio si disponible",
+        "Métronome"
+      ],
+      "sections": [
+        {
+          "id": "key_idea",
+          "title": "L’idée essentielle",
+          "content": "Un mode ne se résume pas à commencer une gamme majeure sur une autre note. Il faut entendre une tonique et mettre en valeur les intervalles qui définissent sa couleur."
+        },
+        {
+          "id": "method",
+          "title": "Méthode de travail",
+          "content": "Utilise un drone ou un accord tenu comme centre. Compare dorien, phrygien, lydien et mixolydien en isolant leur degré caractéristique et en évitant les phrases qui masquent la tonique."
+        },
+        {
+          "id": "practice",
+          "title": "Mise en pratique",
+          "content": "Improviser une minute sur Am7 en La dorien, puis en La éolien, en faisant entendre la sixte majeure ou mineure."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex_a",
+          "title": "Travail lent",
+          "instruction": "Improviser une minute sur Am7 en La dorien, puis en La éolien, en faisant entendre la sixte majeure ou mineure."
+        },
+        {
+          "id": "ex_b",
+          "title": "Écoute et contrôle",
+          "instruction": "Enregistre-toi si possible, puis écoute la régularité, la netteté des notes et les éventuels bruits parasites. Recommence à un tempo plus lent si nécessaire."
+        },
+        {
+          "id": "ex_c",
+          "title": "Mémorisation",
+          "instruction": "Explique à voix haute le principe de la leçon et rejoue l’exercice sans regarder la fiche."
+        }
+      ],
+      "knowledge_check": [
+        {
+          "question": "Qu’est-ce qui permet d’entendre réellement un mode ?",
+          "answer": "Un centre tonal stable et ses intervalles caractéristiques."
+        },
+        {
+          "question": "Quelle note différencie La dorien de La éolien ?",
+          "answer": "La sixte, Fa♯ en dorien et Fa en éolien."
+        }
+      ],
+      "completion_criteria": [
+        "L’élève peut expliquer le principe essentiel de la leçon.",
+        "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
+        "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
+      ]
+    }
+  }
+}
