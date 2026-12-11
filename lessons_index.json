@@ -3036,7 +3036,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "Welcome to level two! Here, you go from \"I know my strings\" to \"I know my whole neck\". It sounds huge, but there are tricks.\nFirst trick: at the twelfth fret, the notes repeat. That's the octave: the same note, higher. So you only need to learn up to the twelfth fret, and the rest is copy and paste.\nSecond trick: don't try to remember everything at once. First learn the open string notes, then frets five, seven and twelve. Those are your landmarks, like road signs.\nThird trick: use octave shapes to find a note on a neighbouring string. But always check with the note name, not just the shape.\nYour challenge: pick a note, say G, and find it on all six strings, up to the twelfth fret. And train with the fretboard quiz in the Tools tab. A little every day, and soon you'll read your neck like a book!"
         },
         "fr": {
           "title": "Les notes sur tout le manche",
@@ -3096,9 +3097,11 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Bienvenue au niveau deux ! Ici, on passe de « je connais mes cordes » à « je connais tout mon manche ». Ça paraît énorme, mais il y a des astuces.\nPremière astuce : à la douzième case, les notes se répètent. C'est l'octave : la même note, en plus aiguë. Donc il suffit d'apprendre jusqu'à la douzième case, et le reste n'est qu'un copier-coller.\nDeuxième astuce : ne retiens pas tout d'un coup. Apprends d'abord les notes des cordes à vide, puis les cases cinq, sept et douze. Ce sont tes repères, comme des panneaux sur la route.\nTroisième astuce : utilise les formes d'octave pour retrouver une note sur une corde voisine. Mais vérifie toujours avec le nom de la note, pas seulement avec la forme.\nTon défi : choisis une note, par exemple Sol, et retrouve-la sur les six cordes, jusqu'à la douzième case. Et entraîne-toi avec le quiz du manche, dans l'onglet Outils. Un peu chaque jour, et bientôt, tu liras ton manche comme un livre !"
         }
-      }
+      },
+      "audio_script": "Bienvenue au niveau deux ! Ici, on passe de « je connais mes cordes » à « je connais tout mon manche ». Ça paraît énorme, mais il y a des astuces.\nPremière astuce : à la douzième case, les notes se répètent. C'est l'octave : la même note, en plus aiguë. Donc il suffit d'apprendre jusqu'à la douzième case, et le reste n'est qu'un copier-coller.\nDeuxième astuce : ne retiens pas tout d'un coup. Apprends d'abord les notes des cordes à vide, puis les cases cinq, sept et douze. Ce sont tes repères, comme des panneaux sur la route.\nTroisième astuce : utilise les formes d'octave pour retrouver une note sur une corde voisine. Mais vérifie toujours avec le nom de la note, pas seulement avec la forme.\nTon défi : choisis une note, par exemple Sol, et retrouve-la sur les six cordes, jusqu'à la douzième case. Et entraîne-toi avec le quiz du manche, dans l'onglet Outils. Un peu chaque jour, et bientôt, tu liras ton manche comme un livre !"
     },
     "title_en": "Notes Across the Entire Fretboard",
     "objective_en": "Find natural and altered notes on all six strings up to the 12th fret."
@@ -3260,7 +3263,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "Sharps and flats: it sounds scary, but it's very simple. A sharp raises the note by a semitone, that is, one fret. A flat lowers it by a semitone, also one fret, but the other way.\nExample: F sharp is the fret right after F. And G flat is the fret right before G. Result: it's the same fret, so the same note, with two different names. That's called an enharmonic equivalence.\nWatch out for one trap: between E and F, and between B and C, there's no note in between. Those notes are already a semitone apart. No E sharp or B sharp to look for, for now!\nYour exercise: on the low E string, climb fret by fret from E to A, and say each note with its sharps. Then do it again saying the flats. You'll see every note has a double name, like a nickname. Play with it, it quickly becomes natural!"
         },
         "fr": {
           "title": "Les altérations : dièses et bémols",
@@ -3320,9 +3324,11 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Dièses et bémols : ça fait peur, mais c'est tout simple. Un dièse monte la note d'un demi-ton, soit une case. Un bémol la fait descendre d'un demi-ton, une case aussi, mais dans l'autre sens.\nExemple : Fa dièse, c'est la case juste après Fa. Et Sol bémol, c'est la case juste avant Sol. Résultat : c'est la même case, donc la même note, avec deux noms différents. On appelle ça une équivalence.\nAttention à un piège : entre Mi et Fa, et entre Si et Do, il n'y a pas de note intermédiaire. Ces notes sont déjà à un demi-ton l'une de l'autre. Pas de Mi dièse à chercher, ni de Si dièse, pour l'instant !\nTon exercice : sur la corde de Mi grave, monte case par case de Mi à La, et dis chaque note avec ses dièses. Puis refais-le en disant les bémols. Tu verras que chaque note a un double nom, comme un surnom. Joue avec, ça devient vite naturel !"
         }
-      }
+      },
+      "audio_script": "Dièses et bémols : ça fait peur, mais c'est tout simple. Un dièse monte la note d'un demi-ton, soit une case. Un bémol la fait descendre d'un demi-ton, une case aussi, mais dans l'autre sens.\nExemple : Fa dièse, c'est la case juste après Fa. Et Sol bémol, c'est la case juste avant Sol. Résultat : c'est la même case, donc la même note, avec deux noms différents. On appelle ça une équivalence.\nAttention à un piège : entre Mi et Fa, et entre Si et Do, il n'y a pas de note intermédiaire. Ces notes sont déjà à un demi-ton l'une de l'autre. Pas de Mi dièse à chercher, ni de Si dièse, pour l'instant !\nTon exercice : sur la corde de Mi grave, monte case par case de Mi à La, et dis chaque note avec ses dièses. Puis refais-le en disant les bémols. Tu verras que chaque note a un double nom, comme un surnom. Joue avec, ça devient vite naturel !"
     },
     "title_en": "Accidentals: Sharps and Flats",
     "objective_en": "Read and use sharps, flats and enharmonic equivalents on the fretboard."
@@ -3484,7 +3490,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "An interval is simply the distance between two notes. And it's the key to understanding chords, riffs and melodies.\nTo measure it, we count semitones, that is, frets. Four frets: a major third, a happy sound. Three frets: a minor third, a darker sound. Seven frets: a perfect fifth, a stable and powerful sound. And twelve frets: the octave.\nOn the guitar, these distances form patterns that move across the neck. One little trap, always the same: between the G string and the B string, you have to shift by a semitone.\nYour exercise: play a starting note, then its major third, its minor third and its perfect fifth. Listen closely: each interval has its own colour, its own little personality. Close your eyes if it helps. Soon, you'll recognise them by ear!"
         },
         "fr": {
           "title": "Les intervalles",
@@ -3544,9 +3551,11 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Un intervalle, c'est simplement la distance entre deux notes. Et c'est la clé pour comprendre les accords, les riffs et les mélodies.\nPour le mesurer, on compte les demi-tons, c'est-à-dire les cases. Quatre cases : c'est une tierce majeure, un son joyeux. Trois cases : une tierce mineure, un son plus sombre. Sept cases : une quinte juste, un son stable et puissant. Et douze cases : l'octave.\nSur la guitare, ces distances forment des dessins qui se déplacent sur le manche. Un petit piège, toujours le même : entre la corde de Sol et la corde de Si, il faut décaler d'un demi-ton.\nTon exercice : joue une note de départ, puis sa tierce majeure, sa tierce mineure et sa quinte juste. Écoute bien : chaque intervalle a sa couleur, sa petite personnalité. Ferme les yeux si ça t'aide. Bientôt, tu les reconnaîtras à l'oreille !"
         }
-      }
+      },
+      "audio_script": "Un intervalle, c'est simplement la distance entre deux notes. Et c'est la clé pour comprendre les accords, les riffs et les mélodies.\nPour le mesurer, on compte les demi-tons, c'est-à-dire les cases. Quatre cases : c'est une tierce majeure, un son joyeux. Trois cases : une tierce mineure, un son plus sombre. Sept cases : une quinte juste, un son stable et puissant. Et douze cases : l'octave.\nSur la guitare, ces distances forment des dessins qui se déplacent sur le manche. Un petit piège, toujours le même : entre la corde de Sol et la corde de Si, il faut décaler d'un demi-ton.\nTon exercice : joue une note de départ, puis sa tierce majeure, sa tierce mineure et sa quinte juste. Écoute bien : chaque intervalle a sa couleur, sa petite personnalité. Ferme les yeux si ça t'aide. Bientôt, tu les reconnaîtras à l'oreille !"
     },
     "title_en": "Intervals",
     "objective_en": "Identify the distances between two notes and recognise them in simple fretboard shapes."
@@ -3708,7 +3717,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "The major scale: it's the basis of so many melodies you already know! Do, Re, Mi, Fa, Sol, La, Ti, Do. You recognise it, right?\nIts secret is a formula: tone, tone, semitone, tone, tone, tone, semitone. A tone is two frets. A semitone, one fret. With this formula, you can build a major scale from any note.\nWe start with C major, in a comfortable hand position. One finger per fret when possible, and you shift your hand without tensing up.\nYour exercise: play C major going up, then down, over one octave. Then say the degrees out loud: one, two, three, up to seven. Do it with the metronome, slowly.\nAnd when you're comfortable, try moving the same shape higher up the neck. You've just transposed: that's how we play in every key!"
         },
         "fr": {
           "title": "Les gammes majeures",
@@ -3768,9 +3778,11 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "La gamme majeure : c'est la base de tellement de mélodies que tu connais déjà ! Do, Ré, Mi, Fa, Sol, La, Si, Do. Tu la reconnais, non ?\nSon secret, c'est une formule : ton, ton, demi-ton, ton, ton, ton, demi-ton. Un ton, c'est deux cases. Un demi-ton, une case. Avec cette formule, tu peux construire une gamme majeure à partir de n'importe quelle note.\nOn commence avec Do majeur, dans une position confortable de la main. Un doigt par case quand c'est possible, et tu déplaces ta main sans te crisper.\nTon exercice : joue Do majeur en montant, puis en descendant, sur une octave. Ensuite, dis les degrés à voix haute : un, deux, trois, jusqu'à sept. Fais-le au métronome, lentement.\nEt quand tu es à l'aise, essaie de déplacer la même forme plus haut sur le manche. Tu viens de transposer : c'est comme ça qu'on joue dans toutes les tonalités !"
         }
-      }
+      },
+      "audio_script": "La gamme majeure : c'est la base de tellement de mélodies que tu connais déjà ! Do, Ré, Mi, Fa, Sol, La, Si, Do. Tu la reconnais, non ?\nSon secret, c'est une formule : ton, ton, demi-ton, ton, ton, ton, demi-ton. Un ton, c'est deux cases. Un demi-ton, une case. Avec cette formule, tu peux construire une gamme majeure à partir de n'importe quelle note.\nOn commence avec Do majeur, dans une position confortable de la main. Un doigt par case quand c'est possible, et tu déplaces ta main sans te crisper.\nTon exercice : joue Do majeur en montant, puis en descendant, sur une octave. Ensuite, dis les degrés à voix haute : un, deux, trois, jusqu'à sept. Fais-le au métronome, lentement.\nEt quand tu es à l'aise, essaie de déplacer la même forme plus haut sur le manche. Tu viens de transposer : c'est comme ça qu'on joue dans toutes les tonalités !"
     },
     "title_en": "Major Scales",
     "objective_en": "Build a major scale and practise its fingerings in several positions."
@@ -3932,7 +3944,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "After the major scale, here's the natural minor scale. Same family, but a darker, more melancholic mood.\nIts formula: tone, semitone, tone, tone, semitone, tone, tone. For A minor, that gives A, B, C, D, E, F, G, A.\nAnd here's a secret that changes everything: natural A minor contains exactly the same notes as C major. The only difference: the starting point, the centre of gravity. In one, C is \"home\". In the other, it's A.\nSo compare the two. Play C major, then A minor, and listen to how the colour changes, especially the minor third, which gives that slightly sad feel.\nYour exercise: play natural A minor over one octave. Then invent a short phrase of a few notes, and always finish on A. You'll feel your phrase \"land\". Welcome to improvisation!"
         },
         "fr": {
           "title": "Les gammes mineures naturelles",
@@ -3992,9 +4005,11 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Après la gamme majeure, voici la gamme mineure naturelle. Même famille, mais une ambiance plus sombre, plus mélancolique.\nSa formule : ton, demi-ton, ton, ton, demi-ton, ton, ton. Pour La mineur, ça donne La, Si, Do, Ré, Mi, Fa, Sol, La.\nEt voici un secret qui change tout : La mineur naturel contient exactement les mêmes notes que Do majeur. Seule différence : le point de départ, le centre de gravité. Dans une, c'est Do qui est « à la maison ». Dans l'autre, c'est La.\nAlors compare les deux. Joue Do majeur, puis La mineur, et écoute comment la couleur change, surtout la tierce mineure, qui donne ce côté un peu triste.\nTon exercice : joue La mineur naturel sur une octave. Puis invente une petite phrase de quelques notes, et termine toujours sur La. Tu vas sentir que ta phrase « se pose ». Bienvenue dans l'impro !"
         }
-      }
+      },
+      "audio_script": "Après la gamme majeure, voici la gamme mineure naturelle. Même famille, mais une ambiance plus sombre, plus mélancolique.\nSa formule : ton, demi-ton, ton, ton, demi-ton, ton, ton. Pour La mineur, ça donne La, Si, Do, Ré, Mi, Fa, Sol, La.\nEt voici un secret qui change tout : La mineur naturel contient exactement les mêmes notes que Do majeur. Seule différence : le point de départ, le centre de gravité. Dans une, c'est Do qui est « à la maison ». Dans l'autre, c'est La.\nAlors compare les deux. Joue Do majeur, puis La mineur, et écoute comment la couleur change, surtout la tierce mineure, qui donne ce côté un peu triste.\nTon exercice : joue La mineur naturel sur une octave. Puis invente une petite phrase de quelques notes, et termine toujours sur La. Tu vas sentir que ta phrase « se pose ». Bienvenue dans l'impro !"
     },
     "title_en": "Natural Minor Scales",
     "objective_en": "Build the natural minor scale and compare its sound with the major scale."
@@ -4156,7 +4171,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "How do you build a chord? With a very simple recipe: a triad. Three notes: the root, the third, and the fifth.\nThe root gives the chord its name. The third decides the mood: if it's major, the chord sounds happy, it's a major chord. If it's minor, it sounds darker, it's a minor chord. And the fifth, always perfect, brings stability.\nExample with C. C major: C, E, G. C minor: C, E flat, G. Just one note changes, the third, and the whole mood flips!\nWe work on these triads on groups of three strings. Always spot your root, and learn to change the order of the notes without losing the chord's identity.\nYour exercise: play C major, then C minor on the same group of strings, and find the note that moves. You've just understood the secret of chords, and no chord will scare you anymore!"
         },
         "fr": {
           "title": "Construire et comprendre les accords",
@@ -4216,9 +4232,11 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Comment fabrique-t-on un accord ? Avec une recette toute simple : une triade. Trois notes : la fondamentale, la tierce, et la quinte.\nLa fondamentale donne son nom à l'accord. La tierce décide de l'ambiance : si elle est majeure, l'accord sonne joyeux, c'est un accord majeur. Si elle est mineure, il sonne plus sombre, c'est un accord mineur. Et la quinte, toujours juste, apporte la stabilité.\nExemple avec Do. Do majeur : Do, Mi, Sol. Do mineur : Do, Mi bémol, Sol. Une seule note change, la tierce, et toute l'ambiance bascule !\nOn travaille ces triades sur des groupes de trois cordes. Repère toujours ta fondamentale, et apprends à changer l'ordre des notes sans perdre l'identité de l'accord.\nTon exercice : joue Do majeur, puis Do mineur sur le même groupe de cordes, et trouve la note qui bouge. Tu viens de comprendre le secret des accords, et plus aucun accord ne te fera peur !"
         }
-      }
+      },
+      "audio_script": "Comment fabrique-t-on un accord ? Avec une recette toute simple : une triade. Trois notes : la fondamentale, la tierce, et la quinte.\nLa fondamentale donne son nom à l'accord. La tierce décide de l'ambiance : si elle est majeure, l'accord sonne joyeux, c'est un accord majeur. Si elle est mineure, il sonne plus sombre, c'est un accord mineur. Et la quinte, toujours juste, apporte la stabilité.\nExemple avec Do. Do majeur : Do, Mi, Sol. Do mineur : Do, Mi bémol, Sol. Une seule note change, la tierce, et toute l'ambiance bascule !\nOn travaille ces triades sur des groupes de trois cordes. Repère toujours ta fondamentale, et apprends à changer l'ordre des notes sans perdre l'identité de l'accord.\nTon exercice : joue Do majeur, puis Do mineur sur le même groupe de cordes, et trouve la note qui bouge. Tu viens de comprendre le secret des accords, et plus aucun accord ne te fera peur !"
     },
     "title_en": "Building and Understanding Chords",
     "objective_en": "Understand major and minor triads and find them on the fretboard."
@@ -4380,7 +4398,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "An octave is twelve semitones: twelve frets. Same note, higher version. And on the guitar, there are shapes to find it really fast.\nThe principle: to go up an octave, you move two strings toward the thin strings and go two frets forward. For example, a G on the low E string, fret three, finds its octave on the D string, fret five.\nAnd the usual little trap: when you go through the B string, you have to add one more fret, because of the special tuning between G and B. That same G is then found on the B string, fret eight.\nBut careful: don't just memorise patterns. Check every time with the note name!\nYour exercise: play a G on the low E string, then find its octaves on the D and B strings. When you know these landmarks, you never get lost on the neck again!"
         },
         "fr": {
           "title": "Les octaves et les repères du manche",
@@ -4440,9 +4459,11 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Une octave, c'est douze demi-tons : douze cases. Même note, version plus aiguë. Et sur la guitare, il y a des formes pour la retrouver très vite.\nLe principe : pour monter d'une octave, tu passes deux cordes plus loin vers les cordes aiguës et tu avances de deux cases. Par exemple, un Sol sur la corde de Mi grave, case trois, retrouve son octave sur la corde de Ré, case cinq.\nEt le petit piège habituel : quand tu passes par la corde de Si, il faut ajouter une case de plus, à cause de l'accordage particulier entre Sol et Si. Ce même Sol se retrouve alors sur la corde de Si, case huit.\nMais attention : ne mémorise pas seulement des dessins. Vérifie chaque fois avec le nom de la note !\nTon exercice : joue un Sol sur la corde de Mi grave, puis trouve ses octaves sur les cordes de Ré et de Si. Quand tu connais ces repères, tu ne te perds plus jamais sur le manche !"
         }
-      }
+      },
+      "audio_script": "Une octave, c'est douze demi-tons : douze cases. Même note, version plus aiguë. Et sur la guitare, il y a des formes pour la retrouver très vite.\nLe principe : pour monter d'une octave, tu passes deux cordes plus loin vers les cordes aiguës et tu avances de deux cases. Par exemple, un Sol sur la corde de Mi grave, case trois, retrouve son octave sur la corde de Ré, case cinq.\nEt le petit piège habituel : quand tu passes par la corde de Si, il faut ajouter une case de plus, à cause de l'accordage particulier entre Sol et Si. Ce même Sol se retrouve alors sur la corde de Si, case huit.\nMais attention : ne mémorise pas seulement des dessins. Vérifie chaque fois avec le nom de la note !\nTon exercice : joue un Sol sur la corde de Mi grave, puis trouve ses octaves sur les cordes de Ré et de Si. Quand tu connais ces repères, tu ne te perds plus jamais sur le manche !"
     },
     "title_en": "Octaves and Fretboard Landmarks",
     "objective_en": "Quickly find a note at the octave and use octave shapes across all six strings."
@@ -4604,7 +4625,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "Let's talk groove! There are two main ways to slice a beat: in two, or in three.\nIn duple, each beat splits into two equal parts. You count: one and, two and, three and, four and. That's the straight feel, like in a lot of rock and pop.\nIn triple, each beat splits into three. You count: one-trip-let, two-trip-let, three-trip-let. It gives a swinging, rolling feel. And when you lean on the first and third part, that's the famous shuffle, widely used in blues and rock.\nThe most important thing: keep exactly the same pulse, whatever the subdivision. Only the way you fill the beat changes.\nYour exercise: at sixty BPM, play an open string in duple eighth notes, then in triplets. Then switch from one to the other without stopping. When you feel the difference in your body, you've got it. It swings, doesn't it?"
         },
         "fr": {
           "title": "Rythmes binaires et ternaires",
@@ -4664,9 +4686,11 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Parlons de groove ! Il y a deux grandes façons de découper un temps : en deux, ou en trois.\nEn binaire, chaque temps se divise en deux parties égales. Tu comptes : un et, deux et, trois et, quatre et. C'est le rythme droit, comme dans beaucoup de rock et de pop.\nEn ternaire, chaque temps se divise en trois. Tu comptes : un-tri-ple, deux-tri-ple, trois-tri-ple. Ça donne une sensation qui balance, qui roule. Et quand on appuie sur le premier et le troisième morceau, c'est le fameux shuffle, très utilisé en blues et en rock.\nLe plus important : garde exactement la même pulsation, quel que soit le découpage. Seule la façon de remplir le temps change.\nTon exercice : à soixante BPM, joue une corde à vide en croches binaires, puis en triolets. Puis passe de l'un à l'autre sans t'arrêter. Quand tu sens la différence dans ton corps, tu as compris. Ça balance, non ?"
         }
-      }
+      },
+      "audio_script": "Parlons de groove ! Il y a deux grandes façons de découper un temps : en deux, ou en trois.\nEn binaire, chaque temps se divise en deux parties égales. Tu comptes : un et, deux et, trois et, quatre et. C'est le rythme droit, comme dans beaucoup de rock et de pop.\nEn ternaire, chaque temps se divise en trois. Tu comptes : un-tri-ple, deux-tri-ple, trois-tri-ple. Ça donne une sensation qui balance, qui roule. Et quand on appuie sur le premier et le troisième morceau, c'est le fameux shuffle, très utilisé en blues et en rock.\nLe plus important : garde exactement la même pulsation, quel que soit le découpage. Seule la façon de remplir le temps change.\nTon exercice : à soixante BPM, joue une corde à vide en croches binaires, puis en triolets. Puis passe de l'un à l'autre sans t'arrêter. Quand tu sens la différence dans ton corps, tu as compris. Ça balance, non ?"
     },
     "title_en": "Duple and Triple Rhythms",
     "objective_en": "Distinguish duple and triple subdivisions and apply them to an accompaniment."
@@ -4828,7 +4852,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "After eighth notes, let's shift up a gear: sixteenth notes! But careful, we don't rush, we build.\nIn four-four, one beat contains two eighth notes, or four sixteenth notes. The secret is your inner counter: a little voice that keeps subdividing the beat.\nFor eighth notes, you count: one and, two and. For sixteenth notes: one e and a, two e and a. Say it out loud at first, it helps enormously.\nStart very slowly, with small, steady pick movements. If you flail, you lose control. Speed comes by itself when precision is there.\nYour exercise: with the metronome, play one note per click, then two, then four, without ever changing the tempo. It's a bit like changing gears in a car: smoothly, with no jerks. And above all, keep smiling!"
         },
         "fr": {
           "title": "Les croches et les doubles croches",
@@ -4888,9 +4913,11 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Après les croches, passons à la vitesse supérieure : les doubles croches ! Mais attention, on ne court pas, on construit.\nEn quatre-quatre, un temps contient deux croches, ou quatre doubles croches. Le secret, c'est ton compteur intérieur : une petite voix qui subdivise le temps en continu.\nPour les croches, tu comptes : un et, deux et. Pour les doubles croches : un e et a, deux e et a. Dis-le à voix haute au début, ça aide énormément.\nCommence très lentement, avec des mouvements de médiator petits et réguliers. Si tu t'agites, tu perds le contrôle. La vitesse arrive toute seule quand la précision est là.\nTon exercice : au métronome, joue une note par clic, puis deux, puis quatre, sans jamais changer le tempo. C'est un peu comme passer les vitesses d'une voiture : en douceur, sans à-coup. Et surtout, garde le sourire !"
         }
-      }
+      },
+      "audio_script": "Après les croches, passons à la vitesse supérieure : les doubles croches ! Mais attention, on ne court pas, on construit.\nEn quatre-quatre, un temps contient deux croches, ou quatre doubles croches. Le secret, c'est ton compteur intérieur : une petite voix qui subdivise le temps en continu.\nPour les croches, tu comptes : un et, deux et. Pour les doubles croches : un e et a, deux e et a. Dis-le à voix haute au début, ça aide énormément.\nCommence très lentement, avec des mouvements de médiator petits et réguliers. Si tu t'agites, tu perds le contrôle. La vitesse arrive toute seule quand la précision est là.\nTon exercice : au métronome, joue une note par clic, puis deux, puis quatre, sans jamais changer le tempo. C'est un peu comme passer les vitesses d'une voiture : en douceur, sans à-coup. Et surtout, garde le sourire !"
     },
     "title_en": "Eighth Notes and Sixteenth Notes",
     "objective_en": "Read and play eighth notes and sixteenth notes with an even attack."
@@ -5052,7 +5079,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "Here we go: your first riffs! A riff is a short, recognisable phrase that comes back in the song. It's what sticks in your head!\nTo build one, you start from a small two-bar rhythmic cell. You take a root and its fifth: that's what we call a power chord, two notes, a powerful and direct sound. Then you add a rest, or a passing note. Rests make the groove too!\nFor a drier, punchier sound, try palm muting: lightly rest the edge of your right hand on the strings near the bridge. You'll hear the sound get muffled and more percussive.\nYour challenge: compose a two-bar riff, in E or A, then repeat it four times with the metronome. No need to be original: the goal is to have fun, and feel it's you playing. Plug in the amp, and let go!"
         },
         "fr": {
           "title": "Premiers riffs et accompagnements",
@@ -5112,9 +5140,11 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Ça y est : tes premiers riffs ! Un riff, c'est une phrase courte et reconnaissable, qui revient dans le morceau. C'est ce qui reste dans la tête !\nPour en construire un, tu pars d'une petite cellule rythmique de deux mesures. Tu prends une fondamentale et sa quinte : c'est ce qu'on appelle un power chord, deux notes, un son puissant et direct. Puis tu ajoutes un silence, ou une note de passage. Les silences, ça fait aussi le groove !\nPour un son plus sec et plus punchy, essaie le palm mute : pose légèrement le bord de ta main droite près du chevalet, sur les cordes. Tu vas entendre le son s'étouffer et devenir plus percutant.\nTon défi : compose un riff de deux mesures, en Mi ou en La, puis répète-le quatre fois au métronome. Pas besoin d'être original : le but, c'est de s'amuser, et de sentir que c'est toi qui joues. Branche l'ampli, et lâche-toi !"
         }
-      }
+      },
+      "audio_script": "Ça y est : tes premiers riffs ! Un riff, c'est une phrase courte et reconnaissable, qui revient dans le morceau. C'est ce qui reste dans la tête !\nPour en construire un, tu pars d'une petite cellule rythmique de deux mesures. Tu prends une fondamentale et sa quinte : c'est ce qu'on appelle un power chord, deux notes, un son puissant et direct. Puis tu ajoutes un silence, ou une note de passage. Les silences, ça fait aussi le groove !\nPour un son plus sec et plus punchy, essaie le palm mute : pose légèrement le bord de ta main droite près du chevalet, sur les cordes. Tu vas entendre le son s'étouffer et devenir plus percutant.\nTon défi : compose un riff de deux mesures, en Mi ou en La, puis répète-le quatre fois au métronome. Pas besoin d'être original : le but, c'est de s'amuser, et de sentir que c'est toi qui joues. Branche l'ampli, et lâche-toi !"
     },
     "title_en": "First Riffs and Accompaniments",
     "objective_en": "Build a simple riff from a rhythmic cell, notes and power chords."
@@ -5276,7 +5306,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "You know how to change chords, now we'll do it smoothly. The secret: move as little as possible.\nFirst, spot the common notes between two chords. Those, you can keep your fingers on. Then only move the fingers that really have to change. Less movement, fewer mistakes, more flow!\nAnd to go further, there are inversions: instead of playing the chord with its root at the bottom, you put another note of the chord in the bass. That brings the positions closer, and your changes become very short. Triads on the high strings are perfect for that.\nYour exercise: chain C, G, A minor, F, looking for the positions closest to each other. Then replay the progression in triads on the high strings.\nAt first it feels complicated. But when it rolls, it sounds like a real rhythm guitarist. And that's highly sought after!"
         },
         "fr": {
           "title": "Les changements d’accords et les renversements",
@@ -5336,9 +5367,11 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Tu sais changer d'accord, maintenant on va le faire en douceur. Le secret : bouger le moins possible.\nD'abord, repère les notes communes entre deux accords. Celles-là, tu peux garder tes doigts dessus. Ensuite, ne déplace que les doigts qui doivent vraiment changer. Moins de mouvement, moins d'erreurs, plus de fluidité !\nEt pour aller plus loin, il y a les renversements : au lieu de jouer l'accord avec sa fondamentale en bas, tu mets une autre note de l'accord à la basse. Ça rapproche les positions, et tes changements deviennent très courts. Les triades sur les cordes aiguës sont parfaites pour ça.\nTon exercice : enchaîne Do, Sol, La mineur, Fa, en cherchant les positions les plus proches les unes des autres. Puis rejoue la progression en triades sur les cordes aiguës.\nAu début, ça paraît compliqué. Mais quand ça roule, ça sonne comme un vrai guitariste d'accompagnement. Et ça, c'est très recherché !"
         }
-      }
+      },
+      "audio_script": "Tu sais changer d'accord, maintenant on va le faire en douceur. Le secret : bouger le moins possible.\nD'abord, repère les notes communes entre deux accords. Celles-là, tu peux garder tes doigts dessus. Ensuite, ne déplace que les doigts qui doivent vraiment changer. Moins de mouvement, moins d'erreurs, plus de fluidité !\nEt pour aller plus loin, il y a les renversements : au lieu de jouer l'accord avec sa fondamentale en bas, tu mets une autre note de l'accord à la basse. Ça rapproche les positions, et tes changements deviennent très courts. Les triades sur les cordes aiguës sont parfaites pour ça.\nTon exercice : enchaîne Do, Sol, La mineur, Fa, en cherchant les positions les plus proches les unes des autres. Puis rejoue la progression en triades sur les cordes aiguës.\nAu début, ça paraît compliqué. Mais quand ça roule, ça sonne comme un vrai guitariste d'accompagnement. Et ça, c'est très recherché !"
     },
     "title_en": "Chord Changes and Inversions",
     "objective_en": "Make chord changes smoother and explore inversions to reduce movement."
@@ -5500,7 +5533,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "Well done, you're reaching the end of level two! This last lesson is your review. Not a scary exam: a moment to measure how far you've come.\nWe go in order. First, you tune your guitar. Then, you name your six strings. You find a few notes on the neck. You play a scale, for example C major. You form three chords. And to finish, you accompany a simple progression, with the metronome.\nYour final challenge: record a short sequence that brings it all together. Tuning checked, C scale, chords E minor, C, G, D, and a steady rhythm.\nThen listen back, honestly and kindly. What sounds good? What still needs work? If one point resists, that's normal: go back to the relevant lesson.\nYou've laid real foundations. Take a moment to be proud: you've become a real guitarist who knows what they're doing!"
         },
         "fr": {
           "title": "Évaluation des fondamentaux",
@@ -5560,9 +5594,11 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Bravo, tu arrives au bout du niveau deux ! Cette dernière leçon, c'est ton bilan. Pas un examen qui fait peur : un moment pour mesurer le chemin parcouru.\nOn procède dans l'ordre. D'abord, tu accordes ta guitare. Ensuite, tu nommes tes six cordes. Tu retrouves quelques notes sur le manche. Tu joues une gamme, par exemple Do majeur. Tu formes trois accords. Et pour finir, tu accompagnes une progression simple, au métronome.\nTon défi final : enregistre une courte séquence qui réunit tout ça. Accordage vérifié, gamme de Do, accords Mi mineur, Do, Sol, Ré, et un rythme régulier.\nPuis réécoute-toi, avec honnêteté et bienveillance. Qu'est-ce qui sonne bien ? Qu'est-ce qui reste à travailler ? Si un point te résiste, c'est normal : reviens sur la leçon concernée.\nTu as posé de vraies fondations. Prends un instant pour en être fier : tu es devenu un vrai guitariste qui sait ce qu'il fait !"
         }
-      }
+      },
+      "audio_script": "Bravo, tu arrives au bout du niveau deux ! Cette dernière leçon, c'est ton bilan. Pas un examen qui fait peur : un moment pour mesurer le chemin parcouru.\nOn procède dans l'ordre. D'abord, tu accordes ta guitare. Ensuite, tu nommes tes six cordes. Tu retrouves quelques notes sur le manche. Tu joues une gamme, par exemple Do majeur. Tu formes trois accords. Et pour finir, tu accompagnes une progression simple, au métronome.\nTon défi final : enregistre une courte séquence qui réunit tout ça. Accordage vérifié, gamme de Do, accords Mi mineur, Do, Sol, Ré, et un rythme régulier.\nPuis réécoute-toi, avec honnêteté et bienveillance. Qu'est-ce qui sonne bien ? Qu'est-ce qui reste à travailler ? Si un point te résiste, c'est normal : reviens sur la leçon concernée.\nTu as posé de vraies fondations. Prends un instant pour en être fier : tu es devenu un vrai guitariste qui sait ce qu'il fait !"
     },
     "title_en": "Fundamentals Assessment",
     "objective_en": "Check the tuning, notes, chords, scales and rhythmic consistency developed in the previous lessons."
