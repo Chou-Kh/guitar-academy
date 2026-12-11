@@ -379,13 +379,14 @@ draw();
 .ch-list{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .ch-list button{font:inherit;border:1px solid var(--line);background:transparent;color:var(--txt);border-radius:8px;padding:6px 10px;cursor:pointer}
 .ch-list button.on{background:var(--cyan);color:#041018;border-color:var(--cyan)}
-.ch-svg{width:170px;height:auto;display:block;margin:6px 0}
+.ch-svg{width:100%;max-width:340px;height:auto;display:block;margin:6px 0}
+.ill.big{max-width:760px;overflow-x:auto}.ill .w{min-width:560px}.ill .legend{margin:8px 0 0;padding-left:1.3em;columns:2 280px;font-size:.95rem}.ill .legend li{margin:2px 0;break-inside:avoid}.ill .chords{display:flex;flex-wrap:wrap;gap:10px}.ill .chords svg{width:min(100%,330px);height:auto}
 </style>
 <script>
 (function(){
 const L=()=>typeof language!=='undefined'?language:'fr';
-const T={fr:{quiz:'Trouve la note sur le manche',on:'sur la corde',str:['Mi aigu','Si','Sol','Ré','La','Mi grave'],good:'Bravo !',wrongS:'Pas la bonne corde.',wrong:'Ça, c’est un',skip:'Note suivante',score:'Série',best:'Record',ch:'Accords de base',play:'▶ Écouter',chH:'Touche un accord pour voir où poser les doigts et l’entendre.',leg:'Chiffre = doigt (1 index, 2 majeur, 3 annulaire, 4 auriculaire) · ○ = corde à vide · ✕ = ne pas jouer · Corde grave à gauche.',qH:'Case 0 = corde jouée sans doigt. Touche la case où se trouve la note demandée, sur la corde indiquée. La corde du haut est la plus fine.'},
-en:{quiz:'Find the note on the neck',on:'on the',str:['high E','B','G','D','A','low E'],good:'Well done!',wrongS:'Wrong string.',wrong:'That’s a',skip:'Next note',score:'Streak',best:'Best',ch:'Basic chords',play:'▶ Listen',chH:'Tap a chord to see where to put your fingers and hear it.',leg:'Number = finger (1 index, 2 middle, 3 ring, 4 pinky) · ○ = open string · ✕ = don’t play · Low string on the left.',qH:'Fret 0 = string played with no finger. Tap the fret where the note is, on the string shown. The top string is the thinnest.'}};
+const T={fr:{quiz:'Trouve la note sur le manche',on:'sur la corde',str:['Mi aigu','Si','Sol','Ré','La','Mi grave'],good:'Bravo !',wrongS:'Pas la bonne corde.',wrong:'Ça, c’est un',skip:'Note suivante',score:'Série',best:'Record',ch:'Accords de base',play:'▶ Écouter',chH:'Touche un accord pour voir où poser les doigts et l’entendre.',leg:'Chiffre = doigt (1 index, 2 majeur, 3 annulaire, 4 auriculaire) · ○ = corde à vide · ✕ = ne pas jouer · Corde grave en bas, comme sur une tablature.',qH:'Case 0 = corde jouée sans doigt. Touche la case où se trouve la note demandée, sur la corde indiquée. La corde du haut est la plus fine.'},
+en:{quiz:'Find the note on the neck',on:'on the',str:['high E','B','G','D','A','low E'],good:'Well done!',wrongS:'Wrong string.',wrong:'That’s a',skip:'Next note',score:'Streak',best:'Best',ch:'Basic chords',play:'▶ Listen',chH:'Tap a chord to see where to put your fingers and hear it.',leg:'Number = finger (1 index, 2 middle, 3 ring, 4 pinky) · ○ = open string · ✕ = don’t play · Low string at the bottom, like in a tab.',qH:'Fret 0 = string played with no finger. Tap the fret where the note is, on the string shown. The top string is the thinnest.'}};
 const t=k=>(T[L()]||T.fr)[k];
 const NF=['Do','Do♯','Ré','Ré♯','Mi','Fa','Fa♯','Sol','Sol♯','La','La♯','Si'],NE=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'];
 const nn=i=>(L()==='en'?NE:NF)[i];
@@ -396,10 +397,12 @@ function pluck(m,d=0){const c=ac(),o=c.createOscillator(),g=c.createGain(),s=c.c
 let q=null,streak=0,best=+(localStorage.getItem('ga_fq_best')||0),chord='C';
 function newQ(){q={s:Math.floor(Math.random()*6),n:Math.floor(Math.random()*12)}}newQ();
 const CH={C:['Do','C',[0,1,0,2,3,-1],[0,1,0,2,3,0]],D:['Ré','D',[2,3,2,0,-1,-1],[2,3,1,0,0,0]],Dm:['Ré m','Dm',[1,3,2,0,-1,-1],[1,3,2,0,0,0]],E:['Mi','E',[0,0,1,2,2,0],[0,0,1,3,2,0]],Em:['Mi m','Em',[0,0,0,2,2,0],[0,0,0,3,2,0]],F:['Fa','F',[1,1,2,3,3,1],[1,1,2,4,3,1]],G:['Sol','G',[3,0,0,0,2,3],[3,0,0,0,1,2]],A:['La','A',[0,2,2,2,0,-1],[0,3,2,1,0,0]],Am:['La m','Am',[0,1,2,2,0,-1],[0,1,3,2,0,0]]};
-function svg(fr,fg){let s='<svg class="ch-svg" viewBox="0 0 130 150" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-width="1.5">';
-for(let i=0;i<6;i++)s+=`<line x1="${15+i*20}" y1="25" x2="${15+i*20}" y2="145"/>`;
-for(let f=0;f<=4;f++)s+=`<line x1="15" y1="${25+f*30}" x2="115" y2="${25+f*30}" stroke-width="${f?1.5:5}"/>`;s+='</g>';
-fr.forEach((f,i)=>{const x=15+(5-i)*20;if(f<0)s+=`<text x="${x}" y="17" text-anchor="middle" font-size="13" fill="currentColor">✕</text>`;else if(f===0)s+=`<circle cx="${x}" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/>`;else s+=`<circle cx="${x}" cy="${25+f*30-15}" r="9" fill="#22d3ee"/><text x="${x}" y="${25+f*30-11}" text-anchor="middle" font-size="11" font-weight="700" fill="#041018">${fg[i]}</text>`});
+function svg(fr,fg){const nm=['Mi','Si','Sol','Ré','La','Mi'];let s='<svg class="ch-svg" viewBox="0 0 330 170" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor">';
+for(let k=0;k<5;k++)s+=`<line x1="${70+k*62}" y1="16" x2="${70+k*62}" y2="136" stroke-width="${k?2.5:7}"/>`;
+for(let i=0;i<6;i++)s+=`<line x1="70" y1="${26+i*20}" x2="318" y2="${26+i*20}" stroke-width="${1.2+i*.5}"/>`;s+='</g>';
+for(let i=0;i<6;i++)s+=`<text x="20" y="${31+i*20}" text-anchor="middle" font-size="14" fill="currentColor">${nm[i]}</text>`;
+fr.forEach((f,i)=>{const y=26+(5-i)*20;if(f<0)s+=`<text x="48" y="${y+6}" text-anchor="middle" font-size="17" fill="currentColor">✕</text>`;else if(f===0)s+=`<circle cx="48" cy="${y}" r="6" fill="none" stroke="currentColor" stroke-width="2"/>`;else{const x=70+(f-.5)*62;s+=`<circle cx="${x}" cy="${y}" r="9.5" fill="#22d3ee"/><text x="${x}" y="${y+5}" text-anchor="middle" font-size="13" font-weight="700" fill="#041018">${fg[i]}</text>`}});
+for(let k=1;k<=4;k++)s+=`<text x="${70+(k-.5)*62}" y="158" text-anchor="middle" font-size="13" fill="currentColor">${k}</text>`;
 return s+'</svg>'}
 function add(){const grid=document.querySelector('#toolsView .tl-grid');if(!grid)return;
 const p1=document.createElement('div');p1.className='panel';p1.style.gridColumn='1/-1';
