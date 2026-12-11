@@ -164,7 +164,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "Welcome! Before playing, let's get to know your guitar. Promise, it's quick, and afterwards nothing will feel mysterious.\nLook at the diagram. At the top of the neck is the headstock, with the tuning pegs: the little screws used to tune. Then the neck, with its frets, those metal bars where your fingers will go. Then the body, the pickups, the bridge, and the jack socket, where the cable plugs in.\nBut what matters most is what happens when you play. You make a string vibrate. The pickups catch that vibration and turn it into an electric signal. The cable sends it to the amp, and the speaker gives you the sound. That's the whole journey of the sound.\nNow it's your turn. Pick up your guitar and go around it: touch each part and say its name. Then plug in, low volume, play an open string, and slightly change the pickup selection. Listen to the difference. You've just started exploring your instrument!"
         },
         "fr": {
           "title": "Comprendre la guitare électrique",
@@ -228,13 +229,15 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Bienvenue ! Avant de jouer, on fait connaissance avec ta guitare. Promis, c'est rapide, et après, plus rien ne te semblera mystérieux.\nRegarde le schéma. En haut du manche, il y a la tête, avec les mécaniques : ce sont les petites vis qui servent à accorder. Ensuite le manche, avec ses frettes, ces barres en métal sur lesquelles tu poseras les doigts. Puis le corps, les micros, le chevalet, et la prise jack, là où on branche le câble.\nMais le plus important, c'est ce qui se passe quand tu joues. Tu fais vibrer une corde. Les micros captent cette vibration et la transforment en signal électrique. Le câble l'envoie à l'ampli, et c'est le haut-parleur qui te donne le son. Voilà tout le voyage du son.\nMaintenant, à toi. Prends ta guitare et fais le tour : touche chaque partie en disant son nom. Puis branche-la, volume bas, joue une corde à vide, et change un peu le réglage des micros. Écoute la différence. Tu viens de commencer à explorer ton instrument !"
         }
       },
       "translation_status": {
         "fr": "source",
         "en": "translated_level_1_v1"
-      }
+      },
+      "audio_script": "Bienvenue ! Avant de jouer, on fait connaissance avec ta guitare. Promis, c'est rapide, et après, plus rien ne te semblera mystérieux.\nRegarde le schéma. En haut du manche, il y a la tête, avec les mécaniques : ce sont les petites vis qui servent à accorder. Ensuite le manche, avec ses frettes, ces barres en métal sur lesquelles tu poseras les doigts. Puis le corps, les micros, le chevalet, et la prise jack, là où on branche le câble.\nMais le plus important, c'est ce qui se passe quand tu joues. Tu fais vibrer une corde. Les micros captent cette vibration et la transforment en signal électrique. Le câble l'envoie à l'ampli, et c'est le haut-parleur qui te donne le son. Voilà tout le voyage du son.\nMaintenant, à toi. Prends ta guitare et fais le tour : touche chaque partie en disant son nom. Puis branche-la, volume bas, joue une corde à vide, et change un peu le réglage des micros. Écoute la différence. Tu viens de commencer à explorer ton instrument !"
     },
     "title_en": "Understanding the Electric Guitar",
     "objective_en": "Identify the parts of the electric guitar, understand the signal chain, and distinguish the instrument’s roles in a band."
@@ -396,7 +399,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "Before playing a single note, let's talk about how to hold your guitar. A good posture means comfort today, and less tiredness tomorrow.\nThe secret: the guitar must be steady, but never squeezed. Your shoulders stay relaxed. Your wrist stays natural, don't bend it sharply.\nSitting, rest the curve of the body on your thigh, and tilt the neck slightly. Standing, adjust the strap to get about the same position as when you're seated. The strap carries the weight, not your arm.\nTwo traps to avoid: bending the left wrist sharply, and raising the right shoulder. If you feel tension, release, breathe, start again.\nSo, quick test: play an open string, very slowly, and check your shoulders, forearms and wrists. Everything relaxed? Perfect. Try it in front of a mirror too, sitting then standing. Your body will thank you!"
         },
         "fr": {
           "title": "Tenir correctement sa guitare",
@@ -456,13 +460,15 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Avant de jouer une seule note, parlons de la façon de tenir ta guitare. Une bonne posture, c'est du confort aujourd'hui, et moins de fatigue demain.\nLe secret : la guitare doit être stable, mais jamais serrée. Tes épaules restent relâchées. Ton poignet reste naturel, sans le casser.\nAssis, pose le creux du corps sur ta cuisse, et incline légèrement le manche. Debout, règle la sangle pour retrouver à peu près la même position que quand tu es assis. La sangle porte le poids, pas ton bras.\nDeux pièges à éviter : casser le poignet gauche, et lever l'épaule droite. Si tu sens une tension, relâche, respire, recommence.\nAlors, petit test : joue une corde à vide, très lentement, et vérifie tes épaules, tes avant-bras, tes poignets. Tout est détendu ? Parfait. Essaie aussi devant un miroir, assis puis debout. Ton corps te remerciera !"
         }
       },
       "translation_status": {
         "fr": "source",
         "en": "translated_level_1_v1"
-      }
+      },
+      "audio_script": "Avant de jouer une seule note, parlons de la façon de tenir ta guitare. Une bonne posture, c'est du confort aujourd'hui, et moins de fatigue demain.\nLe secret : la guitare doit être stable, mais jamais serrée. Tes épaules restent relâchées. Ton poignet reste naturel, sans le casser.\nAssis, pose le creux du corps sur ta cuisse, et incline légèrement le manche. Debout, règle la sangle pour retrouver à peu près la même position que quand tu es assis. La sangle porte le poids, pas ton bras.\nDeux pièges à éviter : casser le poignet gauche, et lever l'épaule droite. Si tu sens une tension, relâche, respire, recommence.\nAlors, petit test : joue une corde à vide, très lentement, et vérifie tes épaules, tes avant-bras, tes poignets. Tout est détendu ? Parfait. Essaie aussi devant un miroir, assis puis debout. Ton corps te remerciera !"
     },
     "title_en": "Holding the Guitar Correctly",
     "objective_en": "Adopt a stable, relaxed and repeatable posture, both sitting and standing."
@@ -632,7 +638,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "Your guitar has six strings, and each one has a name. Learn them now, and you'll use them for your whole guitar life.\nWe start from the thickest, the lowest, up to the thinnest, the highest. That gives: E, A, D, G, B, E. In French, you'd say Mi, La, Ré, Sol, Si, Mi.\nNotice that the first and the last are both called E. Same name, but one is much lower than the other.\nOne important detail: in diagrams and tabs, the lowest string is drawn at the bottom and the highest at the top. On your guitar, when you look down at it, it's the other way around. Don't get caught out.\nYour turn: point at each string and say its name out loud. First from low to high, then backwards. You can even invent a little phrase to remember them. When you know them by heart, you've won!"
         },
         "fr": {
           "title": "Les six cordes et leur accordage standard",
@@ -696,13 +703,15 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Ta guitare a six cordes, et chacune a un nom. Apprends-les maintenant, et tu t'en serviras toute ta vie de guitariste.\nOn part de la plus grosse, la plus grave, jusqu'à la plus fine, la plus aiguë. Ça donne : Mi, La, Ré, Sol, Si, Mi. En anglais, on dit E, A, D, G, B, E.\nRemarque que la première et la dernière s'appellent toutes les deux Mi. Même nom, mais l'une est beaucoup plus grave que l'autre.\nUn détail important : dans les schémas et les tablatures, la corde la plus grave est dessinée en bas, et la plus aiguë en haut. Sur ta guitare, quand tu la regardes d'en haut, c'est l'inverse. Ne te laisse pas piéger.\nÀ toi de jouer : pointe chaque corde du doigt et dis son nom à voix haute. D'abord du grave vers l'aigu, puis à l'envers. Tu peux même inventer une petite phrase pour t'en souvenir. Quand tu les connais par cœur, c'est gagné !"
         }
       },
       "translation_status": {
         "fr": "source",
         "en": "translated_level_1_v1"
-      }
+      },
+      "audio_script": "Ta guitare a six cordes, et chacune a un nom. Apprends-les maintenant, et tu t'en serviras toute ta vie de guitariste.\nOn part de la plus grosse, la plus grave, jusqu'à la plus fine, la plus aiguë. Ça donne : Mi, La, Ré, Sol, Si, Mi. En anglais, on dit E, A, D, G, B, E.\nRemarque que la première et la dernière s'appellent toutes les deux Mi. Même nom, mais l'une est beaucoup plus grave que l'autre.\nUn détail important : dans les schémas et les tablatures, la corde la plus grave est dessinée en bas, et la plus aiguë en haut. Sur ta guitare, quand tu la regardes d'en haut, c'est l'inverse. Ne te laisse pas piéger.\nÀ toi de jouer : pointe chaque corde du doigt et dis son nom à voix haute. D'abord du grave vers l'aigu, puis à l'envers. Tu peux même inventer une petite phrase pour t'en souvenir. Quand tu les connais par cœur, c'est gagné !"
     },
     "title_en": "The Six Strings and Standard Tuning",
     "objective_en": "Memorise the order of the six strings and their pitches in standard tuning."
@@ -872,7 +881,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "Alright, let's tune your guitar! It's the first habit of every guitarist, and honestly, it changes everything. A guitar in tune sounds great, and makes you want to play.\nYour goal today is simple: tune all six strings, and check that they hold.\nFirst, the idea. Your tuner tells you whether the note is too low or too high. Too low? Tighten the string. Too high? Loosen it. That's it.\nA pro tip: turn the tuning peg in tiny movements. Gently. Then play the string again and look at the tuner. Adjust, check, adjust again. Don't worry, nobody gets it right the first time.\nNow look at the diagram: it's the fifth-fret method. Press fret five on a string, and the note should sound exactly like the next string, played open. Only one trap: between the G string and the B string, press fret four. Remember it, it's the only exception.\nSo, your turn. Grab your tuner and go string by string, from the lowest to the highest. When all six sound right, you've won. Well done, you just made your first real guitarist move!"
         },
         "fr": {
           "title": "Accorder sa guitare",
@@ -936,13 +946,15 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Allez, on accorde ta guitare ! C'est le premier réflexe de tout guitariste, et franchement, ça change tout. Une guitare juste, c'est une guitare qui sonne bien, et qui donne envie de jouer.\nCe soir, ton but est simple : accorder les six cordes, et vérifier que ça tient.\nD'abord, le principe. Ton accordeur te dit si la note est trop basse, ou trop haute. Trop basse ? Tu tends la corde. Trop haute ? Tu la détends. C'est tout.\nPetit conseil de pro : tourne la mécanique par tout petits mouvements. Doucement. Puis rejoue la corde, et regarde à nouveau l'accordeur. On corrige, on vérifie, on corrige encore. Pas de panique, personne ne réussit du premier coup.\nEnsuite, regarde le schéma : c'est la méthode de la cinquième case. Tu appuies sur la case cinq d'une corde, et la note doit sonner exactement comme la corde d'à côté, jouée à vide. Un seul piège : entre la corde de Sol et la corde de Si, on appuie sur la case quatre. Retiens-le, c'est la seule exception.\nAlors, à toi de jouer. Prends ton accordeur, corde par corde, de la plus grave à la plus aiguë. Quand les six sonnent juste, tu as gagné. Bravo, tu viens de faire ton premier vrai geste de guitariste !"
         }
       },
       "translation_status": {
         "fr": "source",
         "en": "translated_level_1_v1"
-      }
+      },
+      "audio_script": "Allez, on accorde ta guitare ! C'est le premier réflexe de tout guitariste, et franchement, ça change tout. Une guitare juste, c'est une guitare qui sonne bien, et qui donne envie de jouer.\nCe soir, ton but est simple : accorder les six cordes, et vérifier que ça tient.\nD'abord, le principe. Ton accordeur te dit si la note est trop basse, ou trop haute. Trop basse ? Tu tends la corde. Trop haute ? Tu la détends. C'est tout.\nPetit conseil de pro : tourne la mécanique par tout petits mouvements. Doucement. Puis rejoue la corde, et regarde à nouveau l'accordeur. On corrige, on vérifie, on corrige encore. Pas de panique, personne ne réussit du premier coup.\nEnsuite, regarde le schéma : c'est la méthode de la cinquième case. Tu appuies sur la case cinq d'une corde, et la note doit sonner exactement comme la corde d'à côté, jouée à vide. Un seul piège : entre la corde de Sol et la corde de Si, on appuie sur la case quatre. Retiens-le, c'est la seule exception.\nAlors, à toi de jouer. Prends ton accordeur, corde par corde, de la plus grave à la plus aiguë. Quand les six sonnent juste, tu as gagné. Bravo, tu viens de faire ton premier vrai geste de guitariste !"
     },
     "title_en": "Tuning Your Guitar",
     "objective_en": "Tune all six strings with a tuner and check that the tuning is stable."
@@ -1112,7 +1124,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "Your left hand is the one that chooses the notes. So let's learn to place it properly.\nThe golden rule: put your finger just behind the fret. Not on it, and not in the middle of the space. Just behind. That's where the sound comes out clean, with very little effort.\nEach finger has a number: one for the index, two for the middle, three for the ring, four for the pinky. The thumb stays behind the neck, as a soft support.\nIf it buzzes, don't panic: your finger is too far from the fret, or not pressing enough. Move it closer and try again.\nAnd as soon as the note is played, release the pressure. No need to squeeze hard.\nHere's your exercise: on each string, slowly play frets one, two, three, four. Look for a clean sound and a relaxed hand. Slowly, that's how you improve!"
         },
         "fr": {
           "title": "Utiliser la main gauche",
@@ -1176,13 +1189,15 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Ta main gauche, c'est elle qui choisit les notes. Alors apprenons à la placer correctement.\nLa règle d'or : pose ton doigt juste derrière la frette. Pas dessus, et pas au milieu de la case. Juste derrière. C'est là que le son sort net, avec très peu d'effort.\nChaque doigt a un numéro : un pour l'index, deux pour le majeur, trois pour l'annulaire, quatre pour l'auriculaire. Le pouce, lui, reste derrière le manche, comme un appui souple.\nSi ça grésille, pas de panique : ton doigt est trop loin de la frette, ou il n'appuie pas assez. Rapproche-le, et réessaie.\nEt dès que la note est jouée, relâche la pression. Pas besoin de serrer fort.\nVoici ton exercice : sur chaque corde, joue lentement les cases un, deux, trois, quatre. Cherche un son propre et une main détendue. Doucement, c'est comme ça qu'on progresse !"
         }
       },
       "translation_status": {
         "fr": "source",
         "en": "translated_level_1_v1"
-      }
+      },
+      "audio_script": "Ta main gauche, c'est elle qui choisit les notes. Alors apprenons à la placer correctement.\nLa règle d'or : pose ton doigt juste derrière la frette. Pas dessus, et pas au milieu de la case. Juste derrière. C'est là que le son sort net, avec très peu d'effort.\nChaque doigt a un numéro : un pour l'index, deux pour le majeur, trois pour l'annulaire, quatre pour l'auriculaire. Le pouce, lui, reste derrière le manche, comme un appui souple.\nSi ça grésille, pas de panique : ton doigt est trop loin de la frette, ou il n'appuie pas assez. Rapproche-le, et réessaie.\nEt dès que la note est jouée, relâche la pression. Pas besoin de serrer fort.\nVoici ton exercice : sur chaque corde, joue lentement les cases un, deux, trois, quatre. Cherche un son propre et une main détendue. Doucement, c'est comme ça qu'on progresse !"
     },
     "title_en": "Using Your Fretting Hand",
     "objective_en": "Place your fingers close to the frets and produce clear notes without using excessive pressure."
@@ -1352,7 +1367,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "Let's move on to the right hand: the one that strikes the strings. It gives the rhythm, the strength, and a big part of the precision.\nHold the pick between your thumb and index finger, with only a small tip showing. Softly, as if holding a little bird: enough not to drop it, not enough to crush it.\nKeep your wrist loose. Start with downstrokes on a single string. Then alternate: down, up, down, up. That's the back-and-forth motion. No big movement: a small one is enough.\nTo strike, aim for the area between the pickups and the bridge, or over the neck. Try, listen, and keep what sounds best.\nYour exercise: on an open string, play eight downstrokes, then eight alternating strokes, at a slow tempo. Steady, relaxed, no rushing. You'll see, your hand will quickly find the groove!"
         },
         "fr": {
           "title": "Utiliser la main droite et le médiator",
@@ -1416,13 +1432,15 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Passons à la main droite : celle qui attaque les cordes. Elle donne le rythme, la force, et une grande partie de la précision.\nTiens le médiator entre le pouce et l'index, avec seulement une petite pointe qui dépasse. Souplement, comme si tu tenais un oiseau : assez pour ne pas le lâcher, pas assez pour l'écraser.\nGarde le poignet souple. Commence par des coups vers le bas sur une seule corde. Puis alterne : bas, haut, bas, haut. C'est ce qu'on appelle l'aller-retour. Pas de grand geste : un petit mouvement suffit.\nPour attaquer, vise la zone entre les micros et le chevalet, ou au-dessus du manche. Teste, écoute, et garde ce qui sonne le mieux.\nTon exercice : sur une corde à vide, joue huit coups vers le bas, puis huit coups alternés, à tempo lent. Régulier, détendu, sans te presser. Tu vas voir, ta main va vite prendre le rythme !"
         }
       },
       "translation_status": {
         "fr": "source",
         "en": "translated_level_1_v1"
-      }
+      },
+      "audio_script": "Passons à la main droite : celle qui attaque les cordes. Elle donne le rythme, la force, et une grande partie de la précision.\nTiens le médiator entre le pouce et l'index, avec seulement une petite pointe qui dépasse. Souplement, comme si tu tenais un oiseau : assez pour ne pas le lâcher, pas assez pour l'écraser.\nGarde le poignet souple. Commence par des coups vers le bas sur une seule corde. Puis alterne : bas, haut, bas, haut. C'est ce qu'on appelle l'aller-retour. Pas de grand geste : un petit mouvement suffit.\nPour attaquer, vise la zone entre les micros et le chevalet, ou au-dessus du manche. Teste, écoute, et garde ce qui sonne le mieux.\nTon exercice : sur une corde à vide, joue huit coups vers le bas, puis huit coups alternés, à tempo lent. Régulier, détendu, sans te presser. Tu vas voir, ta main va vite prendre le rythme !"
     },
     "title_en": "Using Your Picking Hand and Pick",
     "objective_en": "Hold the pick comfortably and strike the strings consistently."
@@ -1592,7 +1610,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "Let's talk about the notes on the neck. There's one very simple rule: each fret raises the note by a semitone, a tiny step.\nThe natural notes are C, D, E, F, G, A, B. Between two neighbouring notes there are usually two frets, except between E and F, and between B and C, where there's only one. Remember those two exceptions, you'll use them all the time.\nAnd at the twelfth fret, you get the same note as the open string, but higher: that's the octave.\nLet's try on the low E string. Open, it's E. Fret one, F. Fret three, G. Fret five, A. The diagram shows the same idea on the A string.\nYour exercise: slowly play from E to A on the low string, saying each fret and each note out loud. And test yourself with the fretboard quiz in the Tools tab!"
         },
         "fr": {
           "title": "Découvrir les notes et les cases",
@@ -1656,13 +1675,15 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Parlons des notes sur le manche. Il y a une règle toute simple : chaque case fait monter la note d'un demi-ton, un tout petit pas.\nLes notes naturelles sont Do, Ré, Mi, Fa, Sol, La, Si. Entre deux notes voisines, il y a en général deux cases, sauf entre Mi et Fa, et entre Si et Do, où il n'y en a qu'une. Retiens ces deux exceptions, elles te serviront tout le temps.\nEt à la case douze, tu retrouves la même note que la corde à vide, mais plus aiguë : c'est l'octave.\nEssayons sur la corde de Mi grave. À vide, c'est Mi. Case un, Fa. Case trois, Sol. Case cinq, La. Le schéma montre la même idée sur la corde de La.\nTon exercice : joue lentement de Mi à La sur la corde grave, en disant à voix haute chaque case et chaque note. Et teste-toi avec le quiz du manche dans l'onglet Outils !"
         }
       },
       "translation_status": {
         "fr": "source",
         "en": "translated_level_1_v1"
-      }
+      },
+      "audio_script": "Parlons des notes sur le manche. Il y a une règle toute simple : chaque case fait monter la note d'un demi-ton, un tout petit pas.\nLes notes naturelles sont Do, Ré, Mi, Fa, Sol, La, Si. Entre deux notes voisines, il y a en général deux cases, sauf entre Mi et Fa, et entre Si et Do, où il n'y en a qu'une. Retiens ces deux exceptions, elles te serviront tout le temps.\nEt à la case douze, tu retrouves la même note que la corde à vide, mais plus aiguë : c'est l'octave.\nEssayons sur la corde de Mi grave. À vide, c'est Mi. Case un, Fa. Case trois, Sol. Case cinq, La. Le schéma montre la même idée sur la corde de La.\nTon exercice : joue lentement de Mi à La sur la corde grave, en disant à voix haute chaque case et chaque note. Et teste-toi avec le quiz du manche dans l'onglet Outils !"
     },
     "title_en": "Discovering Notes and Frets",
     "objective_en": "Understand the relationship between frets, semitones and note names."
@@ -1832,7 +1853,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "Music is first of all a pulse: a steady beat, like a heart, that everything else is built on.\nThe tempo is its speed. We measure it in BPM, beats per minute. The bigger the number, the faster it goes.\nIn most songs, we count four beats per bar: one, two, three, four. Then we start again.\nDo it right now: count out loud, one, two, three, four, and clap on each beat. Steady, like a clock.\nThen play an open string, keeping exactly the same regularity.\nYour exercise: set the metronome to sixty BPM, in the Tools tab, and play one note on each click for four bars. No racing: what matters most is landing right on the click. You've got rhythm inside you, you just have to listen to it!"
         },
         "fr": {
           "title": "Comprendre la pulsation",
@@ -1896,13 +1918,15 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "La musique, c'est d'abord une pulsation : le battement régulier, comme un cœur, sur lequel tout le reste s'organise.\nLe tempo, c'est sa vitesse. On le mesure en BPM, des battements par minute. Plus le chiffre est grand, plus ça va vite.\nDans la plupart des morceaux, on compte quatre temps par mesure : un, deux, trois, quatre. Puis on recommence.\nFais-le tout de suite : compte à voix haute, un, deux, trois, quatre, et tape dans les mains sur chaque temps. Régulier, comme une horloge.\nEnsuite, joue une corde à vide en gardant exactement la même régularité.\nTon exercice : règle le métronome à soixante BPM, dans l'onglet Outils, et joue une note à chaque clic, pendant quatre mesures. Pas de course : le plus important, c'est d'être pile sur le clic. Tu as le rythme dans la peau, il suffit de l'écouter !"
         }
       },
       "translation_status": {
         "fr": "source",
         "en": "translated_level_1_v1"
-      }
+      },
+      "audio_script": "La musique, c'est d'abord une pulsation : le battement régulier, comme un cœur, sur lequel tout le reste s'organise.\nLe tempo, c'est sa vitesse. On le mesure en BPM, des battements par minute. Plus le chiffre est grand, plus ça va vite.\nDans la plupart des morceaux, on compte quatre temps par mesure : un, deux, trois, quatre. Puis on recommence.\nFais-le tout de suite : compte à voix haute, un, deux, trois, quatre, et tape dans les mains sur chaque temps. Régulier, comme une horloge.\nEnsuite, joue une corde à vide en gardant exactement la même régularité.\nTon exercice : règle le métronome à soixante BPM, dans l'onglet Outils, et joue une note à chaque clic, pendant quatre mesures. Pas de course : le plus important, c'est d'être pile sur le clic. Tu as le rythme dans la peau, il suffit de l'écouter !"
     },
     "title_en": "Understanding the Beat",
     "objective_en": "Feel a steady beat and count it in simple measures."
@@ -2072,7 +2096,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "Now, let's play in rhythm! The secret is to keep it simple and steady. Better to play slowly and cleanly than fast with timing slips.\nStep one: one note per metronome click. Listen closely: does your strike land exactly on the click?\nStep two: two strikes per click. Here, we count: one and, two and, three and, four and. Those are called eighth notes. The notes on the beats are called quarter notes.\nThe trap is speeding up without noticing. So keep the metronome, breathe, and stay calm.\nYour exercise: at sixty BPM, play four bars of quarter notes, then four bars of eighth notes, never speeding up. If you keep it together, well done: you've just turned your guitar into a real rhythm instrument!"
         },
         "fr": {
           "title": "Jouer en rythme",
@@ -2136,13 +2161,15 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Maintenant, on joue en rythme ! Le secret, c'est de rester simple et régulier. Mieux vaut jouer lentement et proprement que vite avec des décalages.\nPremière étape : une note par clic du métronome. Écoute bien : ton attaque tombe-t-elle exactement sur le clic ?\nDeuxième étape : deux attaques par clic. Là, on compte : un et, deux et, trois et, quatre et. On appelle ça des croches. Les notes sur les temps s'appellent des noires.\nLe piège, c'est d'accélérer sans s'en rendre compte. Alors garde le métronome, respire, et reste tranquille.\nTon exercice : à soixante BPM, joue quatre mesures de noires, puis quatre mesures de croches, sans jamais accélérer. Si tu t'y retrouves, bravo : tu viens de faire de ta guitare un vrai instrument rythmique !"
         }
       },
       "translation_status": {
         "fr": "source",
         "en": "translated_level_1_v1"
-      }
+      },
+      "audio_script": "Maintenant, on joue en rythme ! Le secret, c'est de rester simple et régulier. Mieux vaut jouer lentement et proprement que vite avec des décalages.\nPremière étape : une note par clic du métronome. Écoute bien : ton attaque tombe-t-elle exactement sur le clic ?\nDeuxième étape : deux attaques par clic. Là, on compte : un et, deux et, trois et, quatre et. On appelle ça des croches. Les notes sur les temps s'appellent des noires.\nLe piège, c'est d'accélérer sans s'en rendre compte. Alors garde le métronome, respire, et reste tranquille.\nTon exercice : à soixante BPM, joue quatre mesures de noires, puis quatre mesures de croches, sans jamais accélérer. Si tu t'y retrouves, bravo : tu viens de faire de ta guitare un vrai instrument rythmique !"
     },
     "title_en": "Playing in Time",
     "objective_en": "Synchronise your string attacks with the beat and maintain a steady tempo."
@@ -2312,7 +2339,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "Here's the moment you've been waiting for: your first chords! A chord is several notes played at the same time. It's what makes a real song sound like one.\nLook at the diagrams: the neck is drawn horizontally, with the low string at the bottom. The numbers are the fingers to place. A circle means an open string, a cross means don't play it.\nThe first open chords are E minor, E, A minor, A, D, D minor, C and G. Start with three: E minor, A minor and D.\nPlace your fingers one by one, without touching the neighbouring strings. Then play the strings one at a time to check. A muted note? Adjust the finger and try again. When everything rings out, strum the full chord, gently.\nYour challenge: form the chord, strum, switch, and aim for one change per minute to start. You'll see, very soon your fingers find their place on their own. Every chord you learn opens up another song for you!"
         },
         "fr": {
           "title": "Premiers accords ouverts",
@@ -2376,13 +2404,15 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Voici le moment que tu attendais : les premiers accords ! Un accord, ce sont plusieurs notes jouées en même temps. C'est ce qui fait sonner une vraie chanson.\nRegarde les schémas : le manche est dessiné à l'horizontale, la corde grave en bas. Les chiffres sont les doigts à poser. Un rond veut dire corde à vide, une croix veut dire qu'on ne la joue pas.\nLes premiers accords ouverts sont Mi mineur, Mi, La mineur, La, Ré, Ré mineur, Do et Sol. Commence par trois : Mi mineur, La mineur et Ré.\nPose les doigts un par un, sans toucher les cordes voisines. Puis joue les cordes une à une pour vérifier. Une note étouffée ? Ajuste le doigt, et recommence. Quand tout sonne, gratte l'accord complet, doucement.\nTon défi : forme l'accord, gratte, change, et vise un changement par minute pour commencer. Tu verras, très vite, les doigts trouvent seuls leur place. Chaque accord que tu apprends, c'est un morceau de plus qui s'ouvre à toi !"
         }
       },
       "translation_status": {
         "fr": "source",
         "en": "translated_level_1_v1"
-      }
+      },
+      "audio_script": "Voici le moment que tu attendais : les premiers accords ! Un accord, ce sont plusieurs notes jouées en même temps. C'est ce qui fait sonner une vraie chanson.\nRegarde les schémas : le manche est dessiné à l'horizontale, la corde grave en bas. Les chiffres sont les doigts à poser. Un rond veut dire corde à vide, une croix veut dire qu'on ne la joue pas.\nLes premiers accords ouverts sont Mi mineur, Mi, La mineur, La, Ré, Ré mineur, Do et Sol. Commence par trois : Mi mineur, La mineur et Ré.\nPose les doigts un par un, sans toucher les cordes voisines. Puis joue les cordes une à une pour vérifier. Une note étouffée ? Ajuste le doigt, et recommence. Quand tout sonne, gratte l'accord complet, doucement.\nTon défi : forme l'accord, gratte, change, et vise un changement par minute pour commencer. Tu verras, très vite, les doigts trouvent seuls leur place. Chaque accord que tu apprends, c'est un morceau de plus qui s'ouvre à toi !"
     },
     "title_en": "Your First Open Chords",
     "objective_en": "Form and play some of the most common major and minor open chords."
@@ -2544,7 +2574,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "You know a few chords: now we'll chain them to accompany music. That's what playing guitar is all about!\nA sequence of chords is called a progression. We start with a classic: E minor, C, G, D. Four chords, and already hundreds of songs within reach.\nTo accompany, you can strum downwards, steadily. Or alternate down and up. Or play the strings one at a time, as an arpeggio. Choose the simplest to start.\nThe big secret: prepare the next chord before changing. Your eye and your finger are already looking where to go. And above all, keep the pulse, even if you simplify the chord. Rhythm comes first.\nYour exercise: with a slow metronome, play each chord for four beats, then chain the whole progression without stopping. If you slip, keep going anyway! That's how you become a guitarist who can play with others!"
         },
         "fr": {
           "title": "Accompagner une musique avec des accords",
@@ -2604,13 +2635,15 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "Tu connais quelques accords : maintenant, on les enchaîne pour accompagner une musique. C'est ça, jouer de la guitare !\nUne suite d'accords s'appelle une progression. On commence avec une classique : Mi mineur, Do, Sol, Ré. Quatre accords, et déjà des centaines de chansons à portée de main.\nPour accompagner, tu peux gratter vers le bas, régulièrement. Ou alterner bas et haut. Ou jouer les cordes une à une, en arpège. Choisis le plus simple pour commencer.\nLe grand secret : prépare l'accord suivant avant de changer. Ton œil et ton doigt regardent déjà où aller. Et surtout, garde la pulsation, même si tu simplifies l'accord. Le rythme passe avant tout.\nTon exercice : avec un métronome lent, joue chaque accord pendant quatre temps, puis enchaîne toute la progression sans t'arrêter. Si tu te trompes, continue quand même ! C'est comme ça qu'on devient un guitariste qui peut jouer avec les autres !"
         }
       },
       "translation_status": {
         "fr": "source",
         "en": "translated_level_1_v1"
-      }
+      },
+      "audio_script": "Tu connais quelques accords : maintenant, on les enchaîne pour accompagner une musique. C'est ça, jouer de la guitare !\nUne suite d'accords s'appelle une progression. On commence avec une classique : Mi mineur, Do, Sol, Ré. Quatre accords, et déjà des centaines de chansons à portée de main.\nPour accompagner, tu peux gratter vers le bas, régulièrement. Ou alterner bas et haut. Ou jouer les cordes une à une, en arpège. Choisis le plus simple pour commencer.\nLe grand secret : prépare l'accord suivant avant de changer. Ton œil et ton doigt regardent déjà où aller. Et surtout, garde la pulsation, même si tu simplifies l'accord. Le rythme passe avant tout.\nTon exercice : avec un métronome lent, joue chaque accord pendant quatre temps, puis enchaîne toute la progression sans t'arrêter. Si tu te trompes, continue quand même ! C'est comme ça qu'on devient un guitariste qui peut jouer avec les autres !"
     },
     "title_en": "Accompanying Music with Chords",
     "objective_en": "Change between a few chords and accompany a simple progression while keeping time."
@@ -2772,7 +2805,8 @@
             "The student can explain the main principle of the lesson.",
             "The student completes the exercise at a comfortable tempo with a controlled sound.",
             "The student can identify one specific point to improve in the next practice session."
-          ]
+          ],
+          "audio_script": "Here we are: your first complete song! This is where we put everything together: chords, rhythm, changes, and listening.\nA complete song is a structure to follow, bars to count, and a tempo to keep until the end. And here, continuity matters as much as virtuosity. A simple song played to the end beats a complicated one that stops halfway.\nChoose an accessible progression, for example E minor, C, G, D. Split it into sections, count the bars, and work on the transitions first, that's where it gets stuck most. Then play the whole thing.\nYour final challenge: play the progression over four repeated bars, and record yourself. Listen back, then note one thing that went well and one thing to improve. Don't aim for perfection: aim for progress.\nYou went from \"I don't know my guitar\" to \"I play a song\". Take a moment to be proud of that. Well done, really!"
         },
         "fr": {
           "title": "Premier morceau complet",
@@ -2832,13 +2866,15 @@
             "L’élève peut expliquer le principe essentiel de la leçon.",
             "L’élève réalise l’exercice à un tempo confortable avec un son contrôlé.",
             "L’élève peut identifier un point précis à améliorer lors de sa prochaine séance."
-          ]
+          ],
+          "audio_script": "On y est : ton premier morceau complet ! Ici, on assemble tout : les accords, le rythme, les changements, et l'écoute.\nUn morceau complet, c'est une structure à suivre, des mesures à compter, et un tempo à garder jusqu'à la fin. Et ça, la continuité compte autant que la virtuosité. Un morceau simple, joué jusqu'au bout, vaut mieux qu'un morceau compliqué qui s'arrête.\nChoisis une progression accessible, par exemple Mi mineur, Do, Sol, Ré. Découpe-la en sections, compte les mesures, et travaille d'abord les transitions, c'est là que ça coince le plus. Ensuite, joue l'ensemble.\nTon défi final : joue la progression sur quatre mesures répétées, et enregistre-toi. Réécoute, puis note un point réussi et un point à améliorer. Ne cherche pas la perfection : cherche le progrès.\nTu es passé de « je ne connais pas ma guitare » à « je joue un morceau ». Prends un instant pour en être fier. Bravo, vraiment !"
         }
       },
       "translation_status": {
         "fr": "source",
         "en": "translated_level_1_v1"
-      }
+      },
+      "audio_script": "On y est : ton premier morceau complet ! Ici, on assemble tout : les accords, le rythme, les changements, et l'écoute.\nUn morceau complet, c'est une structure à suivre, des mesures à compter, et un tempo à garder jusqu'à la fin. Et ça, la continuité compte autant que la virtuosité. Un morceau simple, joué jusqu'au bout, vaut mieux qu'un morceau compliqué qui s'arrête.\nChoisis une progression accessible, par exemple Mi mineur, Do, Sol, Ré. Découpe-la en sections, compte les mesures, et travaille d'abord les transitions, c'est là que ça coince le plus. Ensuite, joue l'ensemble.\nTon défi final : joue la progression sur quatre mesures répétées, et enregistre-toi. Réécoute, puis note un point réussi et un point à améliorer. Ne cherche pas la perfection : cherche le progrès.\nTu es passé de « je ne connais pas ma guitare » à « je joue un morceau ». Prends un instant pour en être fier. Bravo, vraiment !"
     },
     "title_en": "Your First Complete Song",
     "objective_en": "Bring chords, rhythm, chord changes and listening together in a first complete performance."
