@@ -427,4 +427,38 @@ const _ra=renderAll;renderAll=function(){_ra();add()};add();
 })();
 </script>
 
+<script>
+(function(){
+const SS=window.speechSynthesis;
+const TX={fr:{btn:'🔊 Écouter la leçon',pause:'⏸ Pause',resume:'▶ Reprendre',stop:'⏹ Arrêter',speed:'Vitesse',none:'Ton navigateur ne sait pas lire à voix haute.',help:'La leçon est lue à voix haute. Tu peux regarder les schémas pendant ce temps.'},
+en:{btn:'🔊 Listen to the lesson',pause:'⏸ Pause',resume:'▶ Resume',stop:'⏹ Stop',speed:'Speed',none:'Your browser cannot read aloud.',help:'The lesson is read aloud. You can look at the diagrams meanwhile.'}};
+const tt=k=>(TX[language]||TX.fr)[k];
+let queue=[],idx=0,playing=false,paused=false,rate=0.95,bar=null,token=0;
+function voice(){const l=language==='en'?'en':'fr';const v=SS.getVoices().filter(x=>x.lang.toLowerCase().startsWith(l));return v.find(x=>/natural|google|online/i.test(x.name))||v[0]||null}
+function textOf(){const root=document.querySelector('#lessonDetail');if(!root)return[];const out=[];
+root.querySelectorAll('h1,h2,h3,p,li,figcaption').forEach(e=>{if(e.closest('.tl-audio,[role=note]'))return;if(e.tagName==='LI'&&e.closest('ol.legend')==null&&e.closest('ul,ol')==null)return;
+let t=e.textContent.replace(/\s+/g,' ').replace(/[🖼🎯✅📌]/g,'').trim();if(t.length>1)out.push(t)});
+const chunks=[];out.forEach(t=>{(t.match(/[^.!?;:]+[.!?;:]?/g)||[t]).forEach(s=>{s=s.trim();if(s)chunks.push(s)})});return chunks}
+function ui(){if(!bar)return;bar.querySelector('.a-main').textContent=playing?(paused?tt('resume'):tt('pause')):tt('btn');bar.querySelector('.a-stop').hidden=!playing}
+function next(tk){if(tk!==token)return;if(idx>=queue.length){playing=false;paused=false;ui();return}
+const u=new SpeechSynthesisUtterance(queue[idx++]);u.lang=language==='en'?'en-US':'fr-FR';const v=voice();if(v)u.voice=v;u.rate=rate;
+u.onend=()=>next(tk);u.onerror=()=>{if(tk===token){playing=false;ui()}};SS.speak(u)}
+function stop(){token++;try{SS.cancel()}catch(e){}playing=false;paused=false;ui()}
+function start(){stop();queue=textOf();idx=0;playing=true;paused=false;ui();next(token)}
+function toggle(){if(!playing)return start();if(paused){SS.resume();paused=false}else{SS.pause();paused=true}ui()}
+function mount(){const d=document.querySelector('#lessonDetail');if(!d)return;stop();const old=d.querySelector('.tl-audio');if(old)old.remove();
+bar=document.createElement('div');bar.className='tl-audio';
+if(!SS){bar.textContent=tt('none')}else{bar.innerHTML=`<button class="a-main" type="button"></button> <button class="a-stop" type="button" hidden></button> <label>${tt('speed')} <select class="a-rate"><option value="0.8">0.8×</option><option value="0.95" selected>1×</option><option value="1.15">1.2×</option></select></label><span class="a-help">${tt('help')}</span>`;
+bar.querySelector('.a-stop').textContent=tt('stop');bar.querySelector('.a-main').onclick=toggle;bar.querySelector('.a-stop').onclick=stop;
+bar.querySelector('.a-rate').onchange=e=>{rate=+e.target.value;if(playing&&!paused){const i=Math.max(0,idx-1);stop();queue=textOf();idx=i;playing=true;ui();next(token)}}}
+d.prepend(bar);ui()}
+const o=window.openLesson;window.openLesson=function(){const r=o.apply(this,arguments);mount();return r};
+if(SS)SS.getVoices();
+const ls=document.getElementById('languageSelect');if(ls)ls.addEventListener('change',()=>{stop()});
+document.addEventListener('click',e=>{if(e.target.closest('.nav,[data-view]'))stop()},true);
+window.addEventListener('pagehide',stop);
+})();
+</script>
+<style>.tl-audio{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 14px;padding:10px 12px;border:1px solid rgba(34,211,238,.35);border-radius:12px;background:rgba(34,211,238,.07)}.tl-audio button{font:inherit;font-weight:700;padding:8px 14px;border-radius:10px;border:0;cursor:pointer;background:#22d3ee;color:#041018}.tl-audio .a-stop{background:#334155;color:#fff}.tl-audio select{font:inherit}.tl-audio .a-help{flex-basis:100%;font-size:.9rem;opacity:.8}</style>
+
 </body></html>
