@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guitar Academy — V3 illustrée</title>
+<style>
+:root{--bg:#050b16;--panel:#0c1729;--panel2:#101e35;--line:#1d4264;--cyan:#00cfff;--violet:#a43cff;--txt:#f4f8ff;--muted:#a9bdd3;--green:#21d887}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% 0%,#201044 0,#071326 42%,#030812 100%);color:var(--txt);font:15px/1.5 Inter,system-ui,sans-serif}
+header{display:flex;align-items:center;justify-content:space-between;padding:15px 22px;border-bottom:1px solid #163653;background:#050b16ed;position:sticky;top:0;z-index:5}
+.brand{font-weight:900;letter-spacing:.04em;font-size:20px}.brand b{color:var(--cyan)}.muted{color:var(--muted)}.layout{display:grid;grid-template-columns:235px 1fr;min-height:calc(100vh - 65px)}
+aside{padding:18px 13px;border-right:1px solid #153451;background:#07101f}.nav{display:block;width:100%;text-align:left;padding:12px 14px;margin:5px 0;border:1px solid transparent;border-radius:12px;background:transparent;color:#dcecff;cursor:pointer;font-size:14px}
+.nav.active,.nav:hover{background:linear-gradient(100deg,#0065a9,#302080);border-color:#00bfff;box-shadow:0 0 18px #00aaff55}
+main{padding:24px;min-width:0}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}h1{font-size:clamp(25px,3vw,36px);margin:0}h1 span{color:var(--cyan)}
+.panel{background:linear-gradient(145deg,#0b1a2eeb,#11132beF);border:1px solid #22517b;border-radius:16px;padding:17px;box-shadow:0 10px 35px #0005}
+.hero{margin-top:18px;display:grid;grid-template-columns:1.4fr 1fr;gap:15px;align-items:center;background:linear-gradient(100deg,#07172b,#17103a);overflow:hidden}
+.hero h2{font-size:clamp(23px,3vw,34px);margin:0 0 5px}.hero p{color:#c6d7e9;margin:0}.stats{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.stat{padding:9px 12px;border:1px solid #24547a;border-radius:10px;background:#07172b}.stat strong{color:var(--cyan)}
+.controls{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}.controls input,.controls select{background:#0b1b30;color:white;border:1px solid #315779;border-radius:10px;padding:11px 13px;min-width:180px}
+.levels{display:grid;grid-template-columns:repeat(4,minmax(210px,1fr));gap:13px}.level{border-radius:14px;padding:13px;background:#0a1a2e;border:1px solid #1d7ab0}.level:nth-child(2){border-color:#8546c6}.level:nth-child(3){border-color:#c03cbd}.level:nth-child(4){border-color:#b68a28}
+.lesson{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 7px;border-top:1px solid #1d3550;cursor:pointer;border-radius:7px}.lesson:hover{background:#12304c}.lesson small{color:var(--muted);white-space:nowrap}.done{color:var(--green);font-weight:800}
+button{font:inherit}.action{background:linear-gradient(100deg,#00aeea,#762be4);border:0;border-radius:10px;color:white;padding:11px 16px;font-weight:800;cursor:pointer}.secondary{background:#10233b;border:1px solid #315779;color:white;border-radius:9px;padding:9px 12px;cursor:pointer}
+.detail{margin-top:16px}.detail h2{margin:0 0 5px}.detail h3{color:#55dfff;margin:18px 0 5px}.detail p{white-space:pre-wrap}.exercise{padding:12px;margin:9px 0;border-radius:10px;background:#0b2038;border:1px solid #1d4264}
+.quizq{padding:12px;margin:10px 0;border:1px solid #274c70;border-radius:10px}.answer{display:block;width:100%;text-align:left;margin:6px 0;padding:9px;border-radius:8px;background:#10233b;border:1px solid #345879;color:white;cursor:pointer}.answer.correct{border-color:var(--green);background:#073a31}.answer.wrong{border-color:#ef657b;background:#401a2a}
+.progress{height:9px;background:#263a58;border-radius:20px;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,#00d4ff,#a13cff)}
+.hidden{display:none}.foot{margin-top:20px;color:var(--muted);font-size:12px}
+@media(max-width:900px){.levels{grid-template-columns:repeat(2,minmax(200px,1fr))}.layout{grid-template-columns:1fr}aside{display:flex;overflow:auto;gap:4px;padding:8px}.nav{white-space:nowrap;width:auto;margin:0}}
+@media(max-width:560px){main{padding:13px}.levels{grid-template-columns:1fr}.hero{grid-template-columns:1fr}}
+
+.level{padding:0;overflow:hidden}.level h3,.level .muted,.level .lesson{margin-left:13px;margin-right:13px}.level h3{margin-top:12px}.level .level-art{width:100%;height:118px;object-fit:cover;display:block;border-bottom:1px solid #27577b}.level .lesson:last-child{margin-bottom:10px}
+.hero{position:relative;isolation:isolate;min-height:220px}.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#07172bf7 0%,#10132ce8 55%,#11102c55 100%)}.hero-art{position:absolute;right:0;top:0;width:48%;height:100%;object-fit:cover;z-index:-2;opacity:.9}
+.coach-card{margin-top:22px;padding:0;overflow:hidden}.coach-card img{width:100%;height:210px;object-fit:cover;display:block}.coach-card .coach-copy{padding:14px}.feature-image{width:100%;max-height:300px;object-fit:cover;border-radius:13px;border:1px solid #24547a;margin:12px 0}
+#lessonDetail .lesson-art{width:100%;height:210px;object-fit:cover;border-radius:12px;margin:12px 0 16px;border:1px solid #315779}
+.resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.resource-grid img{width:100%;height:150px;object-fit:cover;border-radius:10px}
+@media(max-width:700px){.hero-art{width:100%;opacity:.25}.resource-grid{grid-template-columns:1fr}}
+
+.coach-chat{max-width:900px}.coach-toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0}.coach-toolbar select{max-width:220px}.coach-messages{background:#071426;border:1px solid #244c70;border-radius:12px;padding:14px;min-height:180px;max-height:360px;overflow:auto}.coach-msg{padding:10px 13px;border-radius:12px;margin:8px 0;max-width:90%;line-height:1.5}.coach-msg.bot{background:#111d3a;border:1px solid #31547c}.coach-msg.user{background:#142c48;border:1px solid #087ea8;margin-left:auto}.coach-msg p{margin:5px 0}.coach-compose{display:flex;gap:8px;margin-top:12px}.coach-compose input{flex:1;min-width:0}.resource-cards .panel{padding:12px}.resource-cards h3{margin:8px 0}.resource-detail h2{color:#20cfff}.resource-detail li{margin:7px 0}.resource-detail .tip{border-left:3px solid #16cfff;padding:9px 12px;background:#0b1c32;border-radius:5px;margin:12px 0}
+@media(max-width:600px){.coach-compose{flex-direction:column}.coach-toolbar{align-items:flex-start}.coach-toolbar select{width:100%;max-width:none}}
+
+.auth-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.auth-btn{border:1px solid #1675a5;background:#0b2943;color:#eaf8ff;padding:8px 12px;border-radius:9px;cursor:pointer}
+.auth-dialog{position:fixed;inset:0;background:#000b;z-index:20;display:none;align-items:center;justify-content:center;padding:18px}
+.auth-dialog.open{display:flex}.auth-box{width:min(440px,100%);background:#0c1729;border:1px solid #1d7aaa;border-radius:16px;padding:22px;box-shadow:0 20px 70px #000b}
+.auth-box input{width:100%;margin:7px 0 12px;padding:12px;border-radius:8px;border:1px solid #34516d;background:#07101f;color:#fff}
+.auth-box button{margin:5px 5px 5px 0}.auth-message{min-height:24px;color:#8fe5ff}
+@media(max-width:700px){header{align-items:flex-start;flex-direction:column}.auth-actions{width:100%}}
+</style></head><body>
+<header><div><div class="brand">🎸 GUITAR <b>ACADEMY</b></div><div class="muted" style="font-size:11px">ELECTRIC GUITAR LEARNING · V4 COACH & RESSOURCES</div></div><div style="display:flex;align-items:center;gap:14px"><label for="languageSelect" class="muted" id="languageLabel">Langue</label><select id="languageSelect" aria-label="Language"><option value="fr">Français</option><option value="en">English</option></select>
+<div class="muted" id="headerProgress">0 / 48 leçons validées</div>
+<div class="auth-actions"><span class="muted" id="authUserLabel"></span>
+<button class="auth-btn" id="authOpenBtn">Connexion / Inscription</button>
+<button class="auth-btn" id="authLogoutBtn" style="display:none">Déconnexion</button></div></div></header>
+<div class="auth-dialog" id="authDialog" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+ <div class="auth-box"><h2 id="authTitle">Compte Guitar Academy</h2>
+ <p class="muted" id="authIntro">Connecte-toi ou crée ton compte pour retrouver ta progression sur tes appareils.</p>
+ <div id="authPseudoGroup" style="display:none"><label for="authPseudo">Pseudo</label><input id="authPseudo" type="text" autocomplete="nickname" maxlength="30" placeholder="Choisis ton pseudo"></div>
+ <label for="authEmail">Adresse e-mail</label><input id="authEmail" type="email" autocomplete="email" required>
+ <label for="authPassword">Mot de passe</label><input id="authPassword" type="password" autocomplete="current-password" minlength="6">
+ <div><button class="action" id="authSignIn">Se connecter</button><button class="secondary" id="authSignUp">Créer un compte</button><button class="secondary" id="authSavePseudo" style="display:none">Enregistrer mon pseudo</button><button class="secondary" id="authUpdatePassword" style="display:none">Enregistrer le nouveau mot de passe</button></div>
+ <div><button class="secondary" id="authReset">Mot de passe oublié ?</button><button class="secondary" id="authClose">Fermer</button></div>
+ <p class="auth-message" id="authMessage" role="status"></p></div></div>
+
+<div class="layout"><aside>
+<button class="nav active" data-view="home">⌂ Accueil</button>
+<button class="nav" data-view="catalog">▤ Catalogue des leçons</button>
+<button class="nav" data-view="progress">▥ Ma progression</button>
+<button class="nav" data-view="coach">♧ Guitar Coach</button>
+<button class="nav" data-view="resources">▱ Ressources</button>
+<div class="panel coach-card"><img src="assets/coach.jpg" alt="Le professeur Guitar Coach avec sa guitare"><div class="coach-copy"><h3 style="margin:0;color:#00cfff">Guitar Coach</h3><p class="muted" id="coachCardText">Ton professeur personnel pour progresser.</p><button class="action" id="coachShortcut">Discuter avec le Coach</button></div></div>
+</aside><main>
+<section id="homeView">
+<div class="top"><div><h1><span id="homeWelcome">Bienvenue sur</span> <span>Guitar Academy</span></h1><div class="muted" id="homeSubtitle">Ta méthode progressive pour la guitare électrique.</div></div><button class="action" id="resumeBtn">Reprendre ma leçon</button></div>
+<div class="panel hero"><img class="hero-art" src="assets/hero_guitar.jpg" alt="Guitare électrique sunburst en studio"><div><h2 id="heroTitle">Joue. Progresse. Recommence.</h2><p id="heroText">48 leçons organisées en quatre niveaux, avec objectifs, méthodes, exercices et vérifications des acquis.</p><div class="stats"><div class="stat"><strong id="homeCount">0/48</strong><br><small id="homeDoneLabel">Leçons terminées</small></div><div class="stat"><strong id="homeLevelsLabel">4 niveaux</strong><br><small id="homeStructuredLabel">Progression structurée</small></div></div></div><div><div class="muted" id="globalProgressLabel">Progression globale</div><h2 id="homePct">0 %</h2><div class="progress"><i id="homeBar" style="width:0%"></i></div></div></div>
+<h2 id="accessTitle">Accéder aux leçons</h2><div class="levels" id="homeLevels"></div>
+</section>
+<section id="catalogView" class="hidden"><div class="top"><div><h1><span id="catalogTitle">Catalogue des</span> <span>48 leçons</span></h1><div class="muted" id="catalogSub">Sélectionne une leçon pour ouvrir son cours.</div></div></div>
+<div class="controls"><input id="search" placeholder="Rechercher une leçon…"><select id="levelFilter"><option value="">Tous les niveaux</option><option value="N1">Niveau 1 — Débutant</option><option value="N2">Niveau 2 — Intermédiaire</option><option value="N3">Niveau 3 — Avancé</option><option value="N4">Niveau 4 — Expert</option></select></div>
+<div id="catalogLevels" class="levels"></div></section>
+<section id="detailView" class="hidden"><button class="secondary" id="backCatalog">← Retour au catalogue</button><div id="lessonDetail" class="panel detail"></div></section>
+<section id="progressView" class="hidden"><h1><span id="progressTitle">Ma</span> <span id="progressTitleAccent">progression</span></h1><div class="panel" style="margin-top:15px"><h2 id="progressCount">0 / 48</h2><div class="progress"><i id="progressBar" style="width:0%"></i></div><p class="muted" id="progressStorageText">Les validations sont conservées dans ce navigateur sur cet appareil.</p><div id="progressLevels" class="levels"></div></div></section>
+<section id="coachView" class="hidden"><h1>Guitar <span>Coach</span></h1><img class="feature-image" src="assets/coach.jpg" alt="Ton professeur Guitar Coach">
+<div class="panel coach-chat" style="margin-top:15px"><h2 id="coachHeading">Ton coach pédagogique</h2>
+<p class="muted" id="coachIntro">Coach interactif intégré : conseils guidés et réponses pédagogiques locales. Il ne s'agit pas encore d'une IA connectée ni d'une analyse audio de ton jeu.</p>
+<div class="coach-toolbar"><label for="coachLevel" id="coachLevelLabel">Ton niveau</label><select id="coachLevel"><option value="N1">Débutant</option><option value="N2">Intermédiaire</option><option value="N3">Avancé</option><option value="N4">Expert</option></select>
+<label for="coachTopic" id="coachTopicLabel">Sujet</label><select id="coachTopic"><option value="practice">Organiser ma pratique</option><option value="chords">Accords et changements</option><option value="rhythm">Rythme et précision</option><option value="scales">Gammes et improvisation</option><option value="technique">Technique et propreté</option><option value="theory">Théorie et manche</option><option value="gear">Son et matériel</option></select></div>
+<div id="coachMessages" class="coach-messages" aria-live="polite"><div class="coach-msg bot"><b>Guitar Coach</b><p>Salut ! Dis-moi ce que tu travailles. Choisis un sujet ou écris ta question : je te proposerai une piste de travail et un exercice.</p></div></div>
+<div class="coach-compose"><input id="coachInput" placeholder="Ex. : mes changements d’accords sont trop lents…"><button class="action" id="coachSend">Envoyer</button></div>
+<div class="controls"><button class="secondary" id="coachLesson">Ouvrir la leçon 1</button><button class="secondary" id="coachClear">Effacer la conversation</button></div></div></section>
+<section id="resourcesView" class="hidden"><h1><span id="resourcesHeading">Bibliothèque</span> <span>Ressources</span></h1><p class="muted" id="resourcesIntro">Fiches de référence et supports pour accompagner les 48 leçons.</p>
+<div class="resource-grid resource-cards" style="margin-top:15px">
+<div class="panel"><img src="assets/level_beginner.jpg" alt="Accords"><h3 data-resource-title="chords">Accords ouverts</h3><p data-resource-desc="chords">Repères essentiels pour les premiers accompagnements.</p><button class="action resource-open" data-resource="chords">Consulter</button></div>
+<div class="panel"><img src="assets/level_intermediate.jpg" alt="Manche"><h3 data-resource-title="fretboard">Repères sur le manche</h3><p data-resource-desc="fretboard">Notes, cordes à vide et méthode de mémorisation.</p><button class="action resource-open" data-resource="fretboard">Consulter</button></div>
+<div class="panel"><img src="assets/level_advanced.jpg" alt="Gammes"><h3 data-resource-title="pentatonic">Gamme pentatonique</h3><p data-resource-desc="pentatonic">Structure et routine de travail en position.</p><button class="action resource-open" data-resource="pentatonic">Consulter</button></div>
+<div class="panel"><img src="assets/level_expert.jpg" alt="Son"><h3 data-resource-title="gear">Réglages et matériel</h3><p data-resource-desc="gear">Chaîne du signal et réglages de départ.</p><button class="action resource-open" data-resource="gear">Consulter</button></div>
+<div class="panel"><h3 data-resource-title="routine">Routine de pratique</h3><p data-resource-desc="routine">Une séance équilibrée et progressive.</p><button class="action resource-open" data-resource="routine">Consulter</button></div>
+<div class="panel"><h3 id="lessonSheetsTitle">Fiches des 48 cours</h3><p id="lessonSheetsText">Retrouve les documents PDF associés à chaque leçon.</p><button class="action" id="resourceLessons">Voir le catalogue</button></div></div>
+<div id="resourceDetail" class="panel hidden" style="margin-top:16px"></div>
+<div class="panel" style="margin-top:16px"><h3 id="courseDocsTitle">Documents de cours</h3><p class="muted" id="courseDocsText">Les PDF sont accessibles depuis chaque leçon du catalogue. Sélectionne une leçon pour ouvrir sa fiche.</p><button class="action" id="firstPdf">Ouvrir la fiche de la leçon 1</button></div></section>
+<div class="foot" id="footerText">48 cours, fiches PDF, quiz, coach pédagogique local et progression sauvegardée sur cet appareil ou synchronisée avec un compte.</div>
+</main></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script>
+<script>
+let lessons=[], completed=JSON.parse(localStorage.getItem('ga_completed')||'[]'), current=null;
+let supabaseClient=null, authUser=null, authBusy=false;
+function authMessage(msg){const el=$('#authMessage');if(el)el.textContent=msg||'';}
+function openAuth(){ $('#authDialog').classList.add('open'); authMessage(''); }
+function closeAuth(){ $('#authDialog').classList.remove('open'); }
+function getUserPseudo(user=authUser){return (user?.user_metadata?.pseudo||'').trim();}
+function updatePseudoLabels(){const en=language==='en';$('#authPseudoGroup').querySelector('label').textContent=en?'Username':'Pseudo';$('#authPseudo').placeholder=en?'Choose your username':'Choisis ton pseudo';$('#authSavePseudo').textContent=en?'Save my username':'Enregistrer mon pseudo';}
+function updateAuthUI(){
+ const label=$('#authUserLabel'), open=$('#authOpenBtn'), logout=$('#authLogoutBtn');
+ if(!label||!open||!logout)return;
+ const pseudo=getUserPseudo();
+ label.textContent=authUser?(pseudo||(language==='en'?'Choose a username':'Choisis ton pseudo')):'';
+ open.style.display=authUser?'none':'inline-block'; logout.style.display=authUser?'inline-block':'none';
+}
+async function fetchRemoteValidations(){
+ if(!supabaseClient||!authUser)return [];
+ const {data,error}=await supabaseClient.from('lesson_validations').select('lesson_id');
+ if(error)throw error;
+ return (data||[]).map(x=>x.lesson_id);
+}
+async function syncProgressFromAccount(){
+ if(!supabaseClient||!authUser)return;
+ const owner=localStorage.getItem('ga_progress_owner');
+ const local=(owner&&owner!==authUser.id)?[]:[...new Set(completed)];
+ if(local.length){
+  const rows=local.map(lesson_id=>({user_id:authUser.id,lesson_id}));
+  const {error}=await supabaseClient.from('lesson_validations').upsert(rows,{onConflict:'user_id,lesson_id',ignoreDuplicates:true});
+  if(error)throw error;
+ }
+ const remote=await fetchRemoteValidations();
+ completed=[...new Set([...local,...remote])];
+ localStorage.setItem('ga_completed',JSON.stringify(completed));
+ localStorage.setItem('ga_progress_owner',authUser.id);
+ renderAll();
+ if(current)openLesson(current.id);
+}
+async function persistValidation(lessonId){
+ localStorage.setItem('ga_completed',JSON.stringify(completed));
+ renderProgress();
+ if(supabaseClient&&authUser){
+  const {error}=await supabaseClient.from('lesson_validations').upsert(
+   [{user_id:authUser.id,lesson_id:lessonId}],
+   {onConflict:'user_id,lesson_id',ignoreDuplicates:true}
+  );
+  if(error){console.error('Supabase validation sync:',error);authMessage(language==='en'?'Saved on this device; cloud sync will retry after reconnecting.':'Enregistrée sur cet appareil ; la synchronisation reprendra après reconnexion.');}
+ }
+}
+function initSupabaseAuth(){
+ const cfg=window.GUITAR_ACADEMY_SUPABASE_CONFIG;
+ if(!window.supabase?.createClient||!cfg?.url||!cfg?.publishableKey){
+  $('#authOpenBtn').disabled=true;$('#authOpenBtn').title='Configuration Supabase indisponible';return;
+ }
+ supabaseClient=window.supabase.createClient(cfg.url,cfg.publishableKey);
+ supabaseClient.auth.onAuthStateChange(async(event,session)=>{
+  if(event==='PASSWORD_RECOVERY'){openAuth();$('#authTitle').textContent=language==='en'?'Choose a new password':'Choisis un nouveau mot de passe';$('#authUpdatePassword').style.display='inline-block';$('#authSignIn').style.display='none';$('#authSignUp').style.display='none';$('#authReset').style.display='none';}
+  authUser=session?.user||null;updateAuthUI();
+  if(authUser){
+   try{await syncProgressFromAccount();}
+   catch(e){console.error(e);authMessage(language==='en'?'Account connected, but sync failed. Check database setup.':'Compte connecté, mais synchronisation impossible. Vérifie la configuration de la base.');}
+   if(!getUserPseudo()){
+    $('#authTitle').textContent=language==='en'?'Choose your username':'Choisis ton pseudo';
+    $('#authIntro').textContent=language==='en'?'Your username will be shown on the home page instead of your email address.':'Ton pseudo apparaîtra sur la page principale à la place de ton adresse e-mail.';
+    $('#authPseudoGroup').style.display='block';$('#authSavePseudo').style.display='inline-block';
+    $('#authSignIn').style.display='none';$('#authSignUp').style.display='none';$('#authReset').style.display='none';openAuth();
+   }else if(event==='SIGNED_IN')authMessage(language==='en'?'Progress synchronized.':'Progression synchronisée.');
+  }
+ });
+}
+async function doAuth(action){
+ if(authBusy||!supabaseClient){authMessage(language==='en'?'Authentication is not configured yet.':'La connexion Supabase n’est pas encore configurée.');return;}
+ const email=$('#authEmail').value.trim(),password=$('#authPassword').value,pseudo=$('#authPseudo').value.trim();
+ if(action==='signup'&&!pseudo){authMessage(language==='en'?'Choose a username.':'Choisis un pseudo.');$('#authPseudo').focus();return;}
+ if(action==='savePseudo'&&!pseudo){authMessage(language==='en'?'Enter your username.':'Saisis ton pseudo.');$('#authPseudo').focus();return;}
+ if(pseudo.length>30){authMessage(language==='en'?'Username must be 30 characters or fewer.':'Le pseudo ne doit pas dépasser 30 caractères.');return;}
+ if(action!=='savePseudo'&&!email){authMessage(language==='en'?'Enter your email address.':'Saisis ton adresse e-mail.');return;}
+ authBusy=true;authMessage(language==='en'?'Please wait…':'Patiente un instant…');
+ try{
+  let result;
+  if(action==='signup'){
+   if(password.length<6)throw new Error(language==='en'?'Password must contain at least 6 characters.':'Le mot de passe doit contenir au moins 6 caractères.');
+   result=await supabaseClient.auth.signUp({email,password,options:{data:{pseudo}}});
+  }else if(action==='signin'){
+   result=await supabaseClient.auth.signInWithPassword({email,password});
+  }else if(action==='savePseudo'){
+   result=await supabaseClient.auth.updateUser({data:{pseudo}});
+   if(!result.error){authUser=result.data.user;updateAuthUI();$('#authPseudoGroup').style.display='none';$('#authSavePseudo').style.display='none';$('#authSignIn').style.display='inline-block';$('#authSignUp').style.display='inline-block';$('#authReset').style.display='inline-block';closeAuth();}
+  }else if(action==='reset'){
+   result=await supabaseClient.auth.resetPasswordForEmail(email,{redirectTo:window.location.origin+window.location.pathname});
+  }else if(action==='update'){
+   if(password.length<6)throw new Error(language==='en'?'Password must contain at least 6 characters.':'Le mot de passe doit contenir au moins 6 caractères.');
+   result=await supabaseClient.auth.updateUser({password});
+   if(!result.error){$('#authUpdatePassword').style.display='none';$('#authSignIn').style.display='inline-block';$('#authSignUp').style.display='inline-block';}
+  }
+  if(result.error)throw result.error;
+  if(action==='signup'&&!result.data.session)authMessage(language==='en'?'Check your email to confirm your account.':'Consulte ta boîte e-mail pour confirmer ton compte.');
+  else if(action==='reset')authMessage(language==='en'?'Password reset link sent by email.':'Lien de réinitialisation envoyé par e-mail.');
+  else{authMessage(language==='en'?'You are signed in.':'Tu es connecté.');}
+ }catch(e){authMessage(e.message||String(e));}
+ finally{authBusy=false;}
+}
+
+let language=localStorage.getItem('ga_language')||'fr';
+const $=s=>document.querySelector(s);
+const ui={
+ fr:{home:'Accueil',catalog:'Catalogue des leçons',progress:'Ma progression',coach:'Guitar Coach',resources:'Ressources',welcome:'Bienvenue sur',subtitle:'Ta méthode progressive pour la guitare électrique.',resume:'Reprendre ma leçon',hero:'Joue. Progresse. Recommence.',heroText:'48 leçons organisées en quatre niveaux, avec objectifs, méthodes, exercices et vérifications des acquis.',done:'Leçons terminées',levels:'niveaux',structured:'Progression structurée',global:'Progression globale',access:'Accéder aux leçons',catalogTitle:'Catalogue des',catalogSub:'Sélectionne une leçon pour ouvrir son cours.',search:'Rechercher une leçon…',allLevels:'Tous les niveaux',back:'← Retour au catalogue',objective:'Objectif',equipment:'Matériel',exercises:'Exercices pratiques',quiz:'Vérifier ses connaissances',answer:'Afficher la réponse',criteria:'Critères de validation',openPdf:'Ouvrir la fiche PDF',validated:'Leçon validée ✓',markDone:'Marquer la leçon comme terminée',none:'Aucune leçon',progressTitle:'leçons validées',completed:'validées',coachChat:'Discuter avec le Coach',language:'Langue',progressStorage:'Les validations sont conservées dans ce navigateur sur cet appareil.',coachHeading:'Ton coach pédagogique',coachIntro:'Coach interactif intégré : conseils guidés et réponses pédagogiques locales. Il ne s\'agit pas encore d\'une IA connectée ni d\'une analyse audio de ton jeu.',coachLevel:'Ton niveau',coachTopic:'Sujet',practice:'Organiser ma pratique',chords:'Accords et changements',rhythm:'Rythme et précision',scales:'Gammes et improvisation',technique:'Technique et propreté',theory:'Théorie et manche',gear:'Son et matériel',send:'Envoyer',coachLesson:'Ouvrir la leçon 1',coachClear:'Effacer la conversation',resourcesHeading:'Bibliothèque',resourcesIntro:'Fiches de référence et supports pour accompagner les 48 leçons.',consult:'Consulter',lessonSheetsTitle:'Fiches des 48 cours',lessonSheetsText:'Retrouve les documents PDF associés à chaque leçon.',viewCatalog:'Voir le catalogue',courseDocsTitle:'Documents de cours',courseDocsText:'Les PDF sont accessibles depuis chaque leçon du catalogue. Sélectionne une leçon pour ouvrir sa fiche.',firstPdf:'Ouvrir la fiche de la leçon 1',footer:'48 cours, fiches PDF, quiz, coach pédagogique local et progression sauvegardée sur cet appareil ou synchronisée avec un compte.',englishUnavailable:'La traduction anglaise de ce cours n’est pas encore disponible. Le contenu est affiché en français.',frenchPdf:'La fiche PDF anglaise n’est pas encore disponible pour ce cours. Le PDF français est proposé.',coachGreeting:'Salut ! Dis-moi ce que tu travailles. Choisis un sujet ou écris ta question : je te proposerai une piste de travail et un exercice.',coachErased:'Conversation effacée. Quel point veux-tu travailler ?',coachYou:'Toi',coachAction:'À faire maintenant :',coachDisclaimer:'Conseil pédagogique guidé — le coach ne peut pas écouter ton jeu ni analyser un enregistrement dans cette version.',resourceUnavailable:'Ressource indisponible.',resourceTitle:{chords:'Accords ouverts',fretboard:'Repères sur le manche',pentatonic:'Gamme pentatonique',gear:'Réglages et matériel',routine:'Routine de pratique'},resourceDesc:{chords:'Repères essentiels pour les premiers accompagnements.',fretboard:'Notes, cordes à vide et méthode de mémorisation.',pentatonic:'Structure et routine de travail en position.',gear:'Chaîne du signal et réglages de départ.',routine:'Une séance équilibrée et progressive.'}},
+ en:{home:'Home',catalog:'Lesson catalog',progress:'My progress',coach:'Guitar Coach',resources:'Resources',welcome:'Welcome to',subtitle:'Your progressive method for electric guitar.',resume:'Resume my lesson',hero:'Play. Progress. Repeat.',heroText:'48 lessons organized into four levels, with goals, methods, exercises and knowledge checks.',done:'Lessons completed',levels:'levels',structured:'Structured learning path',global:'Overall progress',access:'Browse lessons',catalogTitle:'Lesson catalog',catalogSub:'Select a lesson to open its course.',search:'Search lessons…',allLevels:'All levels',back:'← Back to catalog',objective:'Objective',equipment:'Equipment',exercises:'Practical exercises',quiz:'Check your knowledge',answer:'Show answer',criteria:'Completion criteria',openPdf:'Open lesson PDF',validated:'Lesson completed ✓',markDone:'Mark lesson as complete',none:'No lessons',progressTitle:'lessons completed',completed:'completed',coachChat:'Chat with the Coach',language:'Language',progressStorage:'Lesson completions are saved in this browser on this device.',coachHeading:'Your learning coach',coachIntro:'Built-in interactive coach with guided advice and local educational responses. It is not yet connected to an AI service and cannot analyze your playing audio.',coachLevel:'Your level',coachTopic:'Topic',practice:'Organize my practice',chords:'Chords and changes',rhythm:'Rhythm and accuracy',scales:'Scales and improvisation',technique:'Technique and clean playing',theory:'Theory and fretboard',gear:'Tone and equipment',send:'Send',coachLesson:'Open lesson 1',coachClear:'Clear conversation',resourcesHeading:'Library',resourcesIntro:'Reference sheets and supporting materials for the 48 lessons.',consult:'View',lessonSheetsTitle:'Sheets for all 48 lessons',lessonSheetsText:'Find the PDF documents associated with each lesson.',viewCatalog:'View catalog',courseDocsTitle:'Course documents',courseDocsText:'PDFs are available from each lesson in the catalog. Select a lesson to open its sheet.',firstPdf:'Open lesson 1 sheet',footer:'V4: locally guided learning coach, resource library, 48 courses, PDF sheets, quizzes and local progress. No remote AI, audio analysis or MP4 videos yet.',englishUnavailable:'The English translation for this lesson is not available yet. The content is shown in French.',frenchPdf:'An English PDF is not available for this lesson yet. The French PDF is provided.',coachGreeting:'Hi! Tell me what you are working on. Choose a topic or write your question: I will suggest a practice focus and an exercise.',coachErased:'Conversation cleared. What would you like to work on?',coachYou:'You',coachAction:'Try this now:',coachDisclaimer:'Guided learning advice — the coach cannot listen to your playing or analyze a recording in this version.',resourceUnavailable:'Resource unavailable.',resourceTitle:{chords:'Open chords',fretboard:'Fretboard reference',pentatonic:'Pentatonic scale',gear:'Tone and equipment',routine:'Practice routine'},resourceDesc:{chords:'Essential reference for your first chord accompaniments.',fretboard:'Notes, open strings and memorization method.',pentatonic:'Structure and practice routine in position.',gear:'Signal chain and starting settings.',routine:'A balanced, progressive practice session.'}}
+};
+const t=k=>ui[language][k]??ui.fr[k]??k;
+const levelNames=()=>language==='en'?{N1:'Level 1 — Beginner',N2:'Level 2 — Intermediate',N3:'Level 3 — Advanced',N4:'Level 4 — Expert'}:{N1:'Niveau 1 — Débutant',N2:'Niveau 2 — Intermédiaire',N3:'Niveau 3 — Avancé',N4:'Niveau 4 — Expert'};
+function applyStaticTranslations(){
+ const L=levelNames();
+ $('#languageLabel').textContent=t('language');
+ $('#homeWelcome').textContent=t('welcome'); $('#homeSubtitle').textContent=t('subtitle'); $('#resumeBtn').textContent=t('resume');
+ $('#heroTitle').textContent=t('hero'); $('#heroText').textContent=t('heroText'); $('#homeDoneLabel').textContent=t('done'); $('#homeLevelsLabel').textContent='4 '+t('levels'); $('#homeStructuredLabel').textContent=t('structured'); $('#globalProgressLabel').textContent=t('global'); $('#accessTitle').textContent=t('access');
+ $('#catalogTitle').textContent=t('catalogTitle'); $('#catalogSub').textContent=t('catalogSub'); $('#search').placeholder=t('search');
+ const opts=$('#levelFilter').options; opts[0].textContent=t('allLevels'); ['N1','N2','N3','N4'].forEach((lv,i)=>opts[i+1].textContent=L[lv]);
+ $('#backCatalog').textContent=t('back'); $('#progressTitle').textContent=language==='en'?'My':'Ma'; $('#progressTitleAccent').textContent=language==='en'?'progress':'progression'; $('#progressStorageText').textContent=t('progressStorage');
+ $('#coachCardText').textContent=language==='en'?'Your personal teacher to help you improve.':'Ton professeur personnel pour progresser.';
+ $('#coachHeading').textContent=t('coachHeading'); $('#coachIntro').textContent=t('coachIntro'); $('#coachLevelLabel').textContent=t('coachLevel'); $('#coachTopicLabel').textContent=t('coachTopic');
+ const topicOpts=$('#coachTopic').options; ['practice','chords','rhythm','scales','technique','theory','gear'].forEach((k,i)=>topicOpts[i].textContent=t(k));
+ $('#coachInput').placeholder=language==='en'?'e.g. my chord changes are too slow…':'Ex. : mes changements d’accords sont trop lents…'; $('#coachSend').textContent=t('send'); $('#coachLesson').textContent=t('coachLesson'); $('#coachClear').textContent=t('coachClear');
+ $('#resourcesHeading').textContent=t('resourcesHeading'); $('#resourcesIntro').textContent=t('resourcesIntro');
+ document.querySelectorAll('[data-resource-title]').forEach(el=>el.textContent=ui[language].resourceTitle[el.dataset.resourceTitle]);
+ document.querySelectorAll('[data-resource-desc]').forEach(el=>el.textContent=ui[language].resourceDesc[el.dataset.resourceDesc]);
+ document.querySelectorAll('.resource-open').forEach(el=>el.textContent=t('consult'));
+ $('#lessonSheetsTitle').textContent=t('lessonSheetsTitle'); $('#lessonSheetsText').textContent=t('lessonSheetsText'); $('#resourceLessons').textContent=t('viewCatalog'); $('#courseDocsTitle').textContent=t('courseDocsTitle'); $('#courseDocsText').textContent=t('courseDocsText'); $('#firstPdf').textContent=t('firstPdf'); $('#footerText').textContent=t('footer');
+}
+function content(l){const d=l.data||{};if(language==='en'&&d.translations?.en)return d.translations.en;return {title:l.title,objective:l.objective,equipment:d.equipment||[],sections:d.sections||[],exercises:d.exercises||[],knowledge_check:d.knowledge_check||[],completion_criteria:d.completion_criteria||[]};}
+function titleOf(l){return content(l).title||l.title}
+function init(){initSupabaseAuth();return fetch('lessons_index.json').then(r=>r.json()).then(data=>{lessons=data;$('#languageSelect').value=language;renderAll();show('home');updateAuthUI();});}
+function save(){localStorage.setItem('ga_completed',JSON.stringify(completed));renderProgress();}
+function show(view){['home','catalog','detail','progress','coach','resources'].forEach(v=>$('#'+v+'View').classList.toggle('hidden',v!==view));document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.view===view));}
+const levelImages={N1:'assets/level_beginner.jpg',N2:'assets/level_intermediate.jpg',N3:'assets/level_advanced.jpg',N4:'assets/level_expert.jpg'};
+function card(l){return `<div class="lesson" data-id="${l.id}" role="button" tabindex="0"><span>${completed.includes(l.id)?'<b class="done">✓ </b>':''}<b>${l.order}.</b> ${titleOf(l)}</span><small>${l.duration?.min||20}–${l.duration?.max||35} min</small></div>`}
+function groupHTML(arr){return ['N1','N2','N3','N4'].map(lv=>{let items=arr.filter(l=>l.level===lv);return `<div class="level"><img class="level-art" src="${levelImages[lv]}" alt="${levelNames()[lv]}"><h3>${levelNames()[lv]}</h3><div class="muted">${items.length} ${language==='en'?'lessons':'leçons'}</div>${items.map(card).join('')||'<p class="muted">'+t('none')+'</p>'}</div>`}).join('')}
+function renderAll(){document.documentElement.lang=language;applyStaticTranslations();document.querySelectorAll('.nav').forEach((b,i)=>b.textContent=['⌂ '+t('home'),'▤ '+t('catalog'),'▥ '+t('progress'),'♧ '+t('coach'),'▱ '+t('resources')][i]);$('#coachShortcut').textContent=t('coachChat');$('#homeLevels').innerHTML=groupHTML(lessons);renderCatalog();renderProgress();document.querySelectorAll('.lesson').forEach(el=>{el.addEventListener('click',()=>openLesson(el.dataset.id));el.addEventListener('keydown',e=>{if(e.key==='Enter')openLesson(el.dataset.id)})});}
+function renderCatalog(){let q=($('#search')?.value||'').toLowerCase(),lv=$('#levelFilter')?.value||'';let filtered=lessons.filter(l=>(!lv||l.level===lv)&&(!q||titleOf(l).toLowerCase().includes(q)||(content(l).objective||'').toLowerCase().includes(q)));$('#catalogLevels').innerHTML=groupHTML(filtered);$('#catalogLevels').querySelectorAll('.lesson').forEach(el=>el.addEventListener('click',()=>openLesson(el.dataset.id)));}
+function renderProgress(){let n=completed.length,p=Math.round(n/48*100);$('#headerProgress').textContent=`${n} / 48 ${t('progressTitle')}`;$('#homeCount').textContent=`${n}/48`;$('#homePct').textContent=p+' %';$('#homeBar').style.width=p+'%';$('#progressCount').textContent=`${n} / 48 ${t('progressTitle')} · ${p}%`;$('#progressBar').style.width=p+'%';$('#progressLevels').innerHTML=['N1','N2','N3','N4'].map(lv=>{let total=lessons.filter(l=>l.level===lv).length,done=lessons.filter(l=>l.level===lv&&completed.includes(l.id)).length;return `<div class="level"><img class="level-art" src="${levelImages[lv]}" alt="${levelNames()[lv]}"><div style="padding:0 13px 12px"><b>${levelNames()[lv]}</b><p>${done} / ${total} ${t('completed')}</p><div class="progress"><i style="width:${total?done/total*100:0}%"></i></div></div></div>`}).join('');}
+function lessonReminderHTML(){return language==='en'?`<section class="panel" role="note" style="margin:14px 0"><h3>An important tip before starting this lesson</h3><p>At the end of this lesson, you can click on <strong>“Mark lesson as complete”</strong>.</p><p>But be careful: only validate this lesson if you have genuinely understood the explanations and have sufficiently mastered the exercises provided.</p><p>This validation requires self-assessment and honesty with yourself.</p><p>If you have not understood something or are still having difficulties, take the time to work through the lesson again before validating it.</p><p><strong>Why is this so important?</strong></p><p>Guitar Academy follows a learning progression: each lesson prepares you for what comes next. Not understanding a fundamental concept can compromise your understanding and success in subsequent lessons.</p><p>So take the time you need. It is better to progress slowly and solidly than quickly without having mastered the basics.</p><p><strong>You are responsible for your own progress. Be demanding of yourself!</strong></p></section>`:`<section class="panel" role="note" style="margin:14px 0"><h3>Un conseil important avant de commencer cette leçon</h3><p>À la fin de cette leçon, tu pourras cliquer sur <strong>« Marquer la leçon comme terminée »</strong>.</p><p>Mais attention : ne valide cette leçon que si tu as réellement compris les explications et que tu maîtrises suffisamment les exercices proposés.</p><p>Cette validation demande de l'autocontrôle et de l'honnêteté envers toi-même.</p><p>Si tu n'as pas compris un point ou si tu rencontres encore des difficultés, prends le temps de retravailler la leçon avant de la valider.</p><p><strong>Pourquoi est-ce si important ?</strong></p><p>Guitar Academy suit une progression pédagogique : chaque leçon prépare les apprentissages suivants. Ne pas comprendre une notion fondamentale peut compromettre la compréhension et la réussite des leçons suivantes.</p><p>Prends donc le temps nécessaire. Il vaut mieux avancer lentement et solidement que rapidement sans avoir acquis les bases.</p><p><strong>C'est toi qui es responsable de ta progression. Sois exigeant avec toi-même !</strong></p></section>`;}
+function openLesson(id){current=lessons.find(l=>l.id===id);if(!current)return;show('detail');let d=content(current);let needsFrenchFallback=language==='en'&&!current.data?.translations?.en;let sections=(d.sections||[]).map(s=>`<h3>${s.title}</h3><p>${s.content}</p>`).join('');let ex=(d.exercises||[]).map((e,i)=>`<div class="exercise"><b>${e.title||'Exercise '+(i+1)}</b><p>${e.instruction}</p></div>`).join('');let quiz=(d.knowledge_check||[]).map((q,i)=>`<div class="quizq"><b>${i+1}. ${q.question}</b><details><summary>${t('answer')}</summary><p>${q.answer}</p></details></div>`).join('');let pdf=current.pdf?`<a class="action" href="${language==='en'&&current.level==='N1'?'lessons/pdf/'+current.id+'_EN.pdf':current.pdf}" target="_blank">${t('openPdf')}</a>`:'';$('#lessonDetail').innerHTML=`<div class="muted">${levelNames()[current.level]} · ${language==='en'?'Lesson':'Leçon'} ${current.order} · ${current.duration?.min||20}–${current.duration?.max||35} min</div><h2>${d.title||current.title}</h2>${needsFrenchFallback?`<p class="muted" role="note">${t('englishUnavailable')}</p>`:''}${language==='en'&&current.level!=='N1'?`<p class="muted" role="note">${t('frenchPdf')}</p>`:''}<img class="lesson-art" src="${levelImages[current.level]}" alt="${levelNames()[current.level]}">${lessonReminderHTML()}<p><b>${t('objective')}:</b> ${d.objective||''}</p><div class="panel" style="margin:12px 0"><b>${t('equipment')}</b><p>${(d.equipment||[]).join(' · ')}</p></div>${sections}<h3>${t('exercises')}</h3>${ex}<h3>${t('quiz')}</h3>${quiz}<h3>${t('criteria')}</h3><ul>${(d.completion_criteria||[]).map(x=>`<li>${x}</li>`).join('')}</ul><div class="controls">${pdf}<button class="action" id="completeBtn">${completed.includes(current.id)?t('validated'):t('markDone')}</button></div>`;$('#completeBtn').addEventListener('click',async()=>{if(completed.includes(current.id))return;completed.push(current.id);save();await persistValidation(current.id);openLesson(current.id);});}
+$('#search').addEventListener('input',renderCatalog);
+$('#languageSelect').addEventListener('change',e=>{language=e.target.value==='en'?'en':'fr';localStorage.setItem('ga_language',language);renderAll();renderCoachConversation();if(current&&document.querySelector('#detailView:not(.hidden)'))openLesson(current.id);const activeResource=document.querySelector('.resource-open.active-resource');if(activeResource)activeResource.click();});$('#levelFilter').addEventListener('change',renderCatalog);
+document.querySelectorAll('.nav').forEach(b=>b.addEventListener('click',()=>show(b.dataset.view)));
+$('#backCatalog').addEventListener('click',()=>{show('catalog');renderCatalog()});
+$('#resumeBtn').addEventListener('click',()=>openLesson(lessons.find(l=>!completed.includes(l.id))?.id||lessons[0].id));
+$('#coachLesson').addEventListener('click',()=>openLesson('N1-L01'));
+$('#coachShortcut').addEventListener('click',()=>show('coach'));
+$('#firstPdf').addEventListener('click',()=>openLesson('N1-L01'));
+
+const coachReplies={
+practice:{title:"Construis une séance simple",body:"Essaie une séance de 25 minutes : 5 min d’échauffement lent, 8 min sur un point technique, 7 min sur un passage musical, puis 5 min de jeu libre. Garde un tempo où chaque note reste propre. Note ce qui bloque pour la prochaine séance.",task:"Exercice : choisis un seul objectif et répète-le en petites séries de 60 secondes, avec 20 secondes de pause."},
+chords:{title:"Rends tes changements plus fluides",body:"Travaille deux accords à la fois. Prépare la forme de la main juste avant le changement, garde les doigts près des cordes et vérifie que chaque corde sonne. Ne cherche pas la vitesse tant que le son n’est pas net.",task:"Exercice : règle un métronome lent à 50–60 BPM. Fais un changement toutes les quatre pulsations pendant 2 minutes, puis augmente de 3 à 5 BPM si c’est propre."},
+rhythm:{title:"La régularité avant la vitesse",body:"Commence par jouer des cordes étouffées avec un mouvement de médiator régulier. Compte à voix haute et garde le bras détendu. Enregistre-toi si possible pour repérer les accélérations.",task:"Exercice : 2 minutes en noires, 2 minutes en croches, puis 2 minutes en alternant une mesure jouée et une mesure silencieuse."},
+scales:{title:"Travaille une gamme musicalement",body:"Ne te contente pas de monter et descendre la forme. Joue lentement, écoute les notes de repos et crée de petites phrases de trois à cinq notes. Reste dans une seule position avant d’en ajouter une autre.",task:"Exercice : joue la forme lentement au métronome, puis improvise quatre mesures avec seulement trois notes de la gamme."},
+technique:{title:"La propreté d’abord",body:"Réduis le tempo et observe les tensions dans les épaules, le pouce et le poignet. Les mouvements doivent être petits. Si une douleur apparaît, arrête et reprends sans forcer.",task:"Exercice : joue une courte cellule de quatre notes en boucle. Augmente le tempo uniquement après trois répétitions nettes."},
+theory:{title:"Relie la théorie au manche",body:"Apprends les notes sur une corde à la fois, puis retrouve-les sur les cordes voisines. Relie chaque notion à un accord ou à une phrase musicale : la théorie devient plus facile à retenir quand tu l’entends.",task:"Exercice : choisis une note et trouve-la sur les six cordes, en disant son nom à voix haute."},
+gear:{title:"Simplifie ton son",body:"Commence avec un son clair ou légèrement saturé, peu d’effets et un volume modéré. Vérifie l’accordage, le câble et le niveau d’entrée avant de modifier plusieurs réglages à la fois.",task:"Exercice : compare son clair, léger crunch et saturation avec la même phrase. Change un seul réglage à la fois."}
+};
+function coachAnswer(text){
+ const lvl=$('#coachLevel').value, topic=$('#coachTopic').value, q=(text||'').toLowerCase();
+ let chosen=topic;
+ if(/accord|doigt|chord|transition/.test(q))chosen='chords';
+ else if(/rythm|tempo|métronome|puls|timing/.test(q))chosen='rhythm';
+ else if(/gamme|pentaton|impro|solo|scale/.test(q))chosen='scales';
+ else if(/médiator|picking|hammer|pull|vibrato|propre|vitesse|technique/.test(q))chosen='technique';
+ else if(/note|manche|interval|théorie|tonalité/.test(q))chosen='theory';
+ else if(/ampli|son|matériel|effet|pédale/.test(q))chosen='gear';
+ else if(/routine|pratiqu|travail|organis/.test(q))chosen='practice';
+ const fr=coachReplies[chosen];
+ const en={practice:{title:'Build a simple practice session',body:'Try a 25-minute session: 5 minutes of slow warm-up, 8 minutes on one technical point, 7 minutes on a musical passage, then 5 minutes of free playing. Keep a tempo at which every note stays clean. Note what feels difficult for next time.',task:'Exercise: choose one goal and repeat it in short 60-second sets, with a 20-second break.'},chords:{title:'Make your chord changes smoother',body:'Work on two chords at a time. Prepare your hand shape just before the change, keep your fingers close to the strings and check that every string rings clearly. Do not chase speed until the sound is clean.',task:'Exercise: set a slow metronome to 50–60 BPM. Change chords every four beats for 2 minutes, then increase by 3 to 5 BPM if it stays clean.'},rhythm:{title:'Consistency before speed',body:'Start by playing muted strings with a steady pick motion. Count out loud and keep your arm relaxed. Record yourself if possible to spot rushing.',task:'Exercise: 2 minutes in quarter notes, 2 minutes in eighth notes, then 2 minutes alternating one played bar and one silent bar.'},scales:{title:'Make your scale practice musical',body:'Do not only run the shape up and down. Play slowly, listen for resting notes and create short phrases of three to five notes. Stay in one position before adding another.',task:'Exercise: play the shape slowly with a metronome, then improvise four bars using only three scale notes.'},technique:{title:'Clean playing comes first',body:'Slow down and notice tension in your shoulders, thumb and wrist. Keep movements small. If pain appears, stop and resume without forcing it.',task:'Exercise: loop a short four-note cell. Increase the tempo only after three clean repetitions.'},theory:{title:'Connect theory to the fretboard',body:'Learn the notes one string at a time, then find them on neighboring strings. Connect each concept to a chord or musical phrase: theory is easier to remember when you hear it.',task:'Exercise: choose one note and find it on all six strings, saying its name aloud.'},gear:{title:'Keep your tone simple',body:'Start with a clean or lightly overdriven sound, few effects and moderate volume. Check tuning, cable and input level before changing several settings at once.',task:'Exercise: compare clean, light crunch and overdrive using the same phrase. Change only one setting at a time.'}}[chosen];
+ const r=language==='en'?en:fr;
+ const levelHint=language==='en'?{N1:'At your level, prioritize slow playing and relaxed movements.',N2:'At your level, consolidate the basics and connect them to simple songs.',N3:'At your level, work on precision, dynamics and transitions between positions.',N4:'At your level, aim for musical control: intention, dynamics, articulation and harmony.'}[lvl]:{N1:'À ton niveau, privilégie la lenteur et les gestes détendus.',N2:'À ton niveau, consolide les bases puis relie-les à des morceaux simples.',N3:'À ton niveau, travaille la précision, les nuances et les transitions entre positions.',N4:'À ton niveau, vise le contrôle musical : intention, dynamique, articulation et harmonie.'}[lvl];
+ return `<b>${r.title}</b><p>${levelHint} ${r.body}</p><div class="tip"><b>${t('coachAction')}</b> ${r.task}</div><p class="muted">${t('coachDisclaimer')}</p>`;
+}
+function addCoachMessage(text,kind){const box=$('#coachMessages'),el=document.createElement('div');el.className='coach-msg '+kind;el.innerHTML=kind==='user'?`<b>${t('coachYou')}</b><p></p>`:'<b>Guitar Coach</b><div></div>'; if(kind==='user')el.querySelector('p').textContent=text;else el.querySelector('div').innerHTML=text;box.appendChild(el);box.scrollTop=box.scrollHeight;}
+let coachQuestions=[];
+function renderCoachConversation(){
+ const box=$('#coachMessages');
+ box.innerHTML=`<div class="coach-msg bot"><b>Guitar Coach</b><p>${t('coachGreeting')}</p></div>`;
+ coachQuestions.forEach(q=>{addCoachMessage(q,'user');addCoachMessage(coachAnswer(q),'bot');});
+}
+$('#coachSend').addEventListener('click',()=>{const v=$('#coachInput').value.trim();if(!v)return;coachQuestions.push(v);renderCoachConversation();$('#coachInput').value='';});
+$('#coachInput').addEventListener('keydown',e=>{if(e.key==='Enter')$('#coachSend').click();});
+$('#coachClear').addEventListener('click',()=>{coachQuestions=[];$('#coachMessages').innerHTML=`<div class="coach-msg bot"><b>Guitar Coach</b><p>${t('coachErased')}</p></div>`;});
+function getResourceContent(){return {
+ chords:language==='en'?`<h2>Open chords — starter sheet</h2><p>Start with the most common open chord shapes. Place your fingers close to the frets, check each string one by one, then strum slowly to make sure every note rings clearly.</p><ul><li><b>E minor (Em)</b>: two fingers on the 2nd fret of the A and D strings.</li><li><b>A minor (Am)</b>: compact shape on the D, G and B strings, frets 2, 2 and 1.</li><li><b>C major (C)</b>: make sure the low E string does not ring.</li><li><b>G major (G)</b>: keep your fingers curved so neighboring strings can ring.</li><li><b>D major (D)</b>: avoid touching the low E string.</li></ul><div class="tip">Routine: alternate between two chords for 2 minutes at a slow tempo, then change chords every two beats.</div>`:`<h2>Accords ouverts — fiche de départ</h2><p>Commence par les formes ouvertes les plus courantes. Place les doigts près des frettes, corde par corde, puis gratte lentement pour vérifier chaque note.</p><ul><li><b>Mi mineur (Em)</b> : deux doigts sur la 2e case des cordes La et Ré.</li><li><b>La mineur (Am)</b> : forme compacte sur les cordes Ré, Sol et Si, cases 2, 2 et 1.</li><li><b>Do majeur (C)</b> : vérifie que la corde de Mi grave ne sonne pas.</li><li><b>Sol majeur (G)</b> : garde les doigts courbés pour laisser sonner les cordes voisines.</li><li><b>Ré majeur (D)</b> : évite de toucher la corde de Mi grave.</li></ul><div class="tip">Routine : alterne deux accords pendant 2 minutes à tempo lent, puis change d’accord toutes les deux pulsations.</div>`,
+ fretboard:language==='en'?`<h2>Fretboard reference</h2><p>Standard tuning, from the lowest to the highest string: <b>E – A – D – G – B – E</b>.</p><ul><li>Each fret moves up by one semitone.</li><li>The 12th fret is the octave of the open string.</li><li>First locate the natural notes on the low E and A strings.</li><li>Use octave shapes to find the same note on other strings.</li></ul><div class="tip">Exercise: name the notes on one string up to the 12th fret, then check with a tuner.</div>`:`<h2>Repères sur le manche</h2><p>Accordage standard, de la corde la plus grave à la plus aiguë : <b>Mi – La – Ré – Sol – Si – Mi (E–A–D–G–B–E)</b>.</p><ul><li>Les cases avancent par demi-tons.</li><li>La 12e case correspond à l’octave de la corde à vide.</li><li>Repère d’abord les notes naturelles sur les cordes Mi grave et La.</li><li>Utilise les octaves pour retrouver la même note sur d’autres cordes.</li></ul><div class="tip">Exercice : nomme les notes sur une seule corde jusqu’à la 12e case, puis vérifie avec un accordeur.</div>`,
+ pentatonic:language==='en'?`<h2>Minor pentatonic — basics</h2><p>The minor pentatonic scale contains five degrees: <b>1 – ♭3 – 4 – 5 – ♭7</b>. In A minor, the notes are A, C, D, E and G.</p><ul><li>Learn one position at a time.</li><li>Locate the root and finish your phrases on it.</li><li>Practice ascending and descending runs and short rhythmic motifs.</li><li>Use silence: a phrase does not need to be filled with notes.</li></ul><div class="tip">Exercise: improvise using only three notes, then add the other two without speeding up.</div>`:`<h2>Pentatonique mineure — principe</h2><p>La gamme pentatonique mineure contient cinq degrés : <b>1 – ♭3 – 4 – 5 – ♭7</b>. En La mineur, les notes sont La, Do, Ré, Mi et Sol.</p><ul><li>Apprends une position à la fois.</li><li>Repère la tonique et termine tes phrases dessus.</li><li>Travaille les descentes, montées et petits motifs rythmiques.</li><li>Utilise des silences : une phrase n’a pas besoin d’être remplie de notes.</li></ul><div class="tip">Exercice : improvise uniquement avec trois notes, puis ajoute les deux autres sans accélérer.</div>`,
+ gear:language==='en'?`<h2>Tone and equipment — simple signal chain</h2><p>Basic signal chain: <b>guitar → tuner/effects → amplifier</b>. Start with only a few settings and adjust one parameter at a time.</p><ul><li>Tune your guitar before each session.</li><li>Check the cable and power supply if the signal cuts out.</li><li>Start with EQ controls near the middle, then adjust for the room and guitar.</li><li>Keep the volume comfortable to protect your hearing.</li></ul><div class="tip">Compare a clean tone and a light crunch using the same phrase to hear the effect of gain.</div>`:`<h2>Son et matériel — chaîne simple</h2><p>Chaîne de base : <b>guitare → accordeur/effets → ampli</b>. Commence avec peu de réglages et ajuste un paramètre à la fois.</p><ul><li>Accorde la guitare avant chaque séance.</li><li>Vérifie câble et alimentation si le signal coupe.</li><li>Commence avec égalisation proche du milieu, puis ajuste selon la pièce et la guitare.</li><li>Garde un volume confortable pour protéger ton audition.</li></ul><div class="tip">Compare un son clair et un léger crunch avec la même phrase pour entendre l’effet du gain.</div>`,
+ routine:language==='en'?`<h2>Practice routine — 25 minutes</h2><ol><li><b>5 min:</b> gentle warm-up and tuning.</li><li><b>8 min:</b> focused technique, very slowly.</li><li><b>7 min:</b> apply it to a riff, chord or musical phrase.</li><li><b>5 min:</b> free playing and a quick review.</li></ol><p>Note the tempo, the difficult point and what improved. Return to the same goal next session before adding another one.</p><div class="tip">Progress is measured by consistency and sound quality, not speed alone.</div>`:`<h2>Routine de pratique — 25 minutes</h2><ol><li><b>5 min :</b> échauffement doux et accordage.</li><li><b>8 min :</b> technique ciblée, très lentement.</li><li><b>7 min :</b> application sur un riff, un accord ou une phrase musicale.</li><li><b>5 min :</b> jeu libre et bilan rapide.</li></ol><p>Note le tempo, le point difficile et ce qui s’est amélioré. Reprends le même objectif à la séance suivante avant d’en ajouter un autre.</p><div class="tip">La progression se mesure à la régularité et à la qualité du son, pas seulement à la vitesse.</div>`
+};}
+document.querySelectorAll('.resource-open').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.resource-open').forEach(x=>x.classList.remove('active-resource'));b.classList.add('active-resource');const d=$('#resourceDetail');d.classList.remove('hidden');d.classList.add('resource-detail');d.innerHTML=getResourceContent()[b.dataset.resource]||`<p>${t('resourceUnavailable')}</p>`;d.scrollIntoView({behavior:'smooth',block:'start'});}));
+$('#resourceLessons').addEventListener('click',()=>show('catalog'));
+
+
+$('#authOpenBtn').addEventListener('click',()=>{ $('#authPseudoGroup').style.display='none'; $('#authSavePseudo').style.display='none'; $('#authSignIn').style.display='inline-block'; $('#authSignUp').style.display='inline-block'; $('#authReset').style.display='inline-block'; openAuth(); });
+$('#authClose').addEventListener('click',closeAuth);
+$('#authDialog').addEventListener('click',e=>{if(e.target.id==='authDialog')closeAuth();});
+$('#authSignIn').addEventListener('click',()=>doAuth('signin'));
+$('#authSignUp').addEventListener('click',()=>{ updatePseudoLabels(); $('#authIntro').textContent=language==='en'?'Choose a username to personalize your Guitar Academy account.':'Choisis un pseudo pour personnaliser ton compte Guitar Academy.'; $('#authPseudoGroup').style.display='block'; doAuth('signup'); });
+$('#authSavePseudo').addEventListener('click',()=>doAuth('savePseudo'));
+updatePseudoLabels();
+$('#authReset').addEventListener('click',()=>doAuth('reset'));
+$('#authUpdatePassword').addEventListener('click',()=>doAuth('update'));
+$('#authLogoutBtn').addEventListener('click',async()=>{if(supabaseClient){const {error}=await supabaseClient.auth.signOut();if(error)authMessage(error.message);else{authUser=null;completed=[];localStorage.removeItem('ga_completed');localStorage.removeItem('ga_progress_owner');renderAll();updateAuthUI();}}});
+if(!['fr','en'].includes(language))language='fr';
+init().catch(e=>{document.querySelector('main').innerHTML='<div class="panel">Impossible de charger lessons_index.json. Vérifie que le ZIP a été extrait et publié avec tous ses fichiers.</div>';});
+</script>
+<style>
+.tl-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.tl-big{font-size:3.2rem;font-weight:800;line-height:1;margin:10px 0}
+.tl-meter{position:relative;height:10px;border-radius:5px;background:linear-gradient(90deg,#ff5a6a,#21d887 45%,#21d887 55%,#ff5a6a)}
+.tl-needle{position:absolute;top:-6px;width:4px;height:22px;border-radius:2px;background:var(--txt);left:50%;transition:left .1s}
+.tl-btn{font:inherit;border:0;border-radius:10px;padding:10px 18px;background:var(--cyan);color:#041018;font-weight:700;cursor:pointer}
+.tl-dots{display:flex;gap:10px;margin:12px 0}.tl-dots i{width:18px;height:18px;border-radius:50%;background:var(--line)}
+.tl-dots i.on{background:var(--cyan)}.tl-dots i.on.acc{background:var(--violet)}
+.tl-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.tl-muted{color:var(--muted)}
+input[type=range].tl-r{width:100%;accent-color:var(--cyan)}
+</style>
+<script>
+(function(){
+const L=()=>typeof language!=='undefined'?language:'fr';
+const T={fr:{tools:'🎛 Outils',title:'Outils de pratique',tuner:'Accordeur',met:'Métronome',start:'Démarrer',stop:'Arrêter',mic:'Joue une corde à vide près du micro.',deny:'Micro refusé : autorise-le dans les réglages du navigateur.',low:'Trop grave',high:'Trop aigu',ok:'Juste !',beats:'Temps par mesure',str:'Cordes : Mi La Ré Sol Si Mi',tH:'Appuie sur Démarrer, joue une seule corde sans doigt, puis tourne la mécanique jusqu’à « Juste ! ».',mH:'Le métronome donne le tempo : un clic par temps. BPM = nombre de clics par minute.'},
+en:{tools:'🎛 Tools',title:'Practice tools',tuner:'Tuner',met:'Metronome',start:'Start',stop:'Stop',mic:'Play an open string near the mic.',deny:'Mic blocked: allow it in your browser settings.',low:'Too low',high:'Too high',ok:'In tune!',beats:'Beats per bar',str:'Strings: E A D G B E',tH:'Press Start, play one open string, then turn the tuning peg until “In tune!”.',mH:'The metronome keeps time: one click per beat. BPM = clicks per minute.'}};
+const t=k=>(T[L()]||T.fr)[k];
+const NFR=['Do','Do♯','Ré','Ré♯','Mi','Fa','Fa♯','Sol','Sol♯','La','La♯','Si'],NEN=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'];
+const sec=document.createElement('section');sec.id='toolsView';sec.className='hidden';
+document.getElementById('resourcesView').after(sec);
+const btn=document.createElement('button');btn.className='nav';btn.dataset.view='tools';
+document.querySelector('.nav[data-view="resources"]').after(btn);
+btn.addEventListener('click',()=>show('tools'));
+function draw(){btn.textContent=t('tools');sec.innerHTML=`<h2>${t('title')}</h2><div class="tl-grid">
+<div class="panel"><h3>${t('tuner')}</h3><p class="tl-help">${t('tH')}</p><p class="tl-muted">${t('str')}</p><div class="tl-big" id="tlNote">–</div>
+<div class="tl-meter"><div class="tl-needle" id="tlNeedle"></div></div><p id="tlMsg" class="tl-muted">${t('mic')}</p>
+<button class="tl-btn" id="tlTune">${tun?t('stop'):t('start')}</button></div>
+<div class="panel"><h3>${t('met')}</h3><p class="tl-help">${t('mH')}</p><div class="tl-big"><span id="tlBpm">${bpm}</span> <small class="tl-muted">BPM</small></div>
+<input type="range" class="tl-r" id="tlRange" min="40" max="220" value="${bpm}">
+<div class="tl-dots" id="tlDots">${'<i></i>'.repeat(beats)}</div>
+<div class="tl-row"><label class="tl-muted">${t('beats')} <select id="tlBeats">${[2,3,4,6].map(n=>`<option ${n==beats?'selected':''}>${n}</option>`).join('')}</select></label>
+<button class="tl-btn" id="tlMet">${met?t('stop'):t('start')}</button></div></div></div>`;
+$('#tlTune').onclick=()=>tun?stopTune():startTune();$('#tlMet').onclick=()=>met?stopMet():startMet();
+$('#tlRange').oninput=e=>{bpm=+e.target.value;$('#tlBpm').textContent=bpm};
+$('#tlBeats').onchange=e=>{beats=+e.target.value;$('#tlDots').innerHTML='<i></i>'.repeat(beats)};}
+let ctx;const ac=()=>(ctx=ctx||new (window.AudioContext||window.webkitAudioContext)(),ctx.resume(),ctx);
+// Métronome
+let bpm=80,beats=4,met=null,next=0,beat=0;
+function click(time,acc){const c=ac(),o=c.createOscillator(),g=c.createGain();o.frequency.value=acc?1500:1000;g.gain.setValueAtTime(.6,time);g.gain.exponentialRampToValueAtTime(.001,time+.05);o.connect(g).connect(c.destination);o.start(time);o.stop(time+.06);
+const b=beat;setTimeout(()=>{document.querySelectorAll('#tlDots i').forEach((d,i)=>{d.classList.toggle('on',i===b);d.classList.toggle('acc',i===0)})},Math.max(0,(time-c.currentTime)*1000));}
+function sched(){const c=ac();while(next<c.currentTime+.12){click(next,beat===0);next+=60/bpm;beat=(beat+1)%beats}}
+function startMet(){const c=ac();beat=0;next=c.currentTime+.05;met=setInterval(sched,25);$('#tlMet').textContent=t('stop')}
+function stopMet(){clearInterval(met);met=null;$('#tlMet').textContent=t('start')}
+// Accordeur
+let tun=null,stream,an,buf;
+async function startTune(){try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}})}catch(e){$('#tlMsg').textContent=t('deny');return}
+const c=ac();an=c.createAnalyser();an.fftSize=4096;buf=new Float32Array(an.fftSize);c.createMediaStreamSource(stream).connect(an);
+$('#tlTune').textContent=t('stop');tun=requestAnimationFrame(loop)}
+function stopTune(){cancelAnimationFrame(tun);tun=null;stream&&stream.getTracks().forEach(s=>s.stop());$('#tlTune').textContent=t('start');$('#tlNote').textContent='–'}
+function pitch(b,sr){let n=b.length,rms=0;for(const v of b)rms+=v*v;if(Math.sqrt(rms/n)<.01)return -1;
+let best=-1,bc=0;for(let lag=Math.floor(sr/1000);lag<Math.floor(sr/60);lag++){let s=0;for(let i=0;i<n-lag;i++)s+=b[i]*b[i+lag];if(s>bc){bc=s;best=lag}}return best>0?sr/best:-1}
+function loop(){an.getFloatTimeDomainData(buf);const f=pitch(buf,ctx.sampleRate);
+if(f>0){const m=12*Math.log2(f/440)+69,r=Math.round(m),cents=Math.round((m-r)*100);
+$('#tlNote').textContent=(L()==='en'?NEN:NFR)[(r%12+12)%12];$('#tlNeedle').style.left=(50+cents)+'%';
+$('#tlMsg').textContent=Math.abs(cents)<=5?t('ok'):cents<0?t('low')+' ('+cents+')':t('high')+' (+'+cents+')'}
+tun=requestAnimationFrame(loop)}
+const _show=show;show=function(v){if(v==='tools'){['home','catalog','detail','progress','coach','resources'].forEach(x=>$('#'+x+'View').classList.add('hidden'));sec.classList.remove('hidden');document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.view==='tools'))}else{sec.classList.add('hidden');_show(v)}};
+const _ra=renderAll;renderAll=function(){_ra();draw()};
+draw();
+})();
+</script>
+
+<style>
+.ill{margin:12px 0;color:var(--txt);max-width:560px}.ill svg{width:100%;height:auto;display:block;margin:6px 0}.ill div svg{width:120px}.ill figcaption{color:var(--muted);font-size:.92rem;margin-top:6px}.tl-help{font-size:.9rem;color:var(--muted);margin:0 0 8px}
+.fq-scroll{overflow-x:auto;border-radius:10px;margin:10px 0}
+.fq-board{display:grid;grid-template-columns:repeat(13,1fr);min-width:560px;background:#3b2418;padding:4px 0}
+.fq-c{height:34px;border:0;background:transparent;position:relative;cursor:pointer;border-right:3px solid #c9ccd1;color:#fff;font:inherit;font-size:.75rem}
+.fq-c:nth-child(13n+1){border-right:6px solid #ede6d6}
+.fq-c::before{content:"";position:absolute;left:0;right:0;top:50%;height:var(--h);background:#d9d2c4}
+.fq-c.ok,.fq-c.ko{z-index:1}.fq-c.ok::after,.fq-c.ko::after{content:attr(data-n);position:absolute;inset:4px;border-radius:99px;display:grid;place-items:center;font-weight:700}
+.fq-c.ok::after{background:#1f9a6a}.fq-c.ko::after{background:#c0392b}
+.fq-nums{display:grid;grid-template-columns:repeat(13,1fr);min-width:560px;font-size:.7rem;text-align:center;color:var(--muted)}
+.ch-list{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ch-list button{font:inherit;border:1px solid var(--line);background:transparent;color:var(--txt);border-radius:8px;padding:6px 10px;cursor:pointer}
+.ch-list button.on{background:var(--cyan);color:#041018;border-color:var(--cyan)}
+.ch-svg{width:170px;height:auto;display:block;margin:6px 0}
+</style>
+<script>
+(function(){
+const L=()=>typeof language!=='undefined'?language:'fr';
+const T={fr:{quiz:'Trouve la note sur le manche',on:'sur la corde',str:['Mi aigu','Si','Sol','Ré','La','Mi grave'],good:'Bravo !',wrongS:'Pas la bonne corde.',wrong:'Ça, c’est un',skip:'Note suivante',score:'Série',best:'Record',ch:'Accords de base',play:'▶ Écouter',chH:'Touche un accord pour voir où poser les doigts et l’entendre.',leg:'Chiffre = doigt (1 index, 2 majeur, 3 annulaire, 4 auriculaire) · ○ = corde à vide · ✕ = ne pas jouer · Corde grave à gauche.',qH:'Case 0 = corde jouée sans doigt. Touche la case où se trouve la note demandée, sur la corde indiquée. La corde du haut est la plus fine.'},
+en:{quiz:'Find the note on the neck',on:'on the',str:['high E','B','G','D','A','low E'],good:'Well done!',wrongS:'Wrong string.',wrong:'That’s a',skip:'Next note',score:'Streak',best:'Best',ch:'Basic chords',play:'▶ Listen',chH:'Tap a chord to see where to put your fingers and hear it.',leg:'Number = finger (1 index, 2 middle, 3 ring, 4 pinky) · ○ = open string · ✕ = don’t play · Low string on the left.',qH:'Fret 0 = string played with no finger. Tap the fret where the note is, on the string shown. The top string is the thinnest.'}};
+const t=k=>(T[L()]||T.fr)[k];
+const NF=['Do','Do♯','Ré','Ré♯','Mi','Fa','Fa♯','Sol','Sol♯','La','La♯','Si'],NE=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'];
+const nn=i=>(L()==='en'?NE:NF)[i];
+const OPEN=[64,59,55,50,45,40];// corde 1 (Mi aigu) -> 6 (Mi grave)
+let c2;const ac=()=>(c2=c2||new (window.AudioContext||window.webkitAudioContext)(),c2.resume(),c2);
+function pluck(m,d=0){const c=ac(),o=c.createOscillator(),g=c.createGain(),s=c.currentTime+d;o.type='triangle';o.frequency.value=440*2**((m-69)/12);g.gain.setValueAtTime(.25,s);g.gain.exponentialRampToValueAtTime(.001,s+1.5);o.connect(g).connect(c.destination);o.start(s);o.stop(s+1.5)}
+// Quiz du manche
+let q=null,streak=0,best=+(localStorage.getItem('ga_fq_best')||0),chord='C';
+function newQ(){q={s:Math.floor(Math.random()*6),n:Math.floor(Math.random()*12)}}newQ();
+const CH={C:['Do','C',[0,1,0,2,3,-1],[0,1,0,2,3,0]],D:['Ré','D',[2,3,2,0,-1,-1],[2,3,1,0,0,0]],Dm:['Ré m','Dm',[1,3,2,0,-1,-1],[1,3,2,0,0,0]],E:['Mi','E',[0,0,1,2,2,0],[0,0,1,3,2,0]],Em:['Mi m','Em',[0,0,0,2,2,0],[0,0,0,3,2,0]],F:['Fa','F',[1,1,2,3,3,1],[1,1,2,4,3,1]],G:['Sol','G',[3,0,0,0,2,3],[3,0,0,0,1,2]],A:['La','A',[0,2,2,2,0,-1],[0,3,2,1,0,0]],Am:['La m','Am',[0,1,2,2,0,-1],[0,1,3,2,0,0]]};
+function svg(fr,fg){let s='<svg class="ch-svg" viewBox="0 0 130 150" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-width="1.5">';
+for(let i=0;i<6;i++)s+=`<line x1="${15+i*20}" y1="25" x2="${15+i*20}" y2="145"/>`;
+for(let f=0;f<=4;f++)s+=`<line x1="15" y1="${25+f*30}" x2="115" y2="${25+f*30}" stroke-width="${f?1.5:5}"/>`;s+='</g>';
+fr.forEach((f,i)=>{const x=15+(5-i)*20;if(f<0)s+=`<text x="${x}" y="17" text-anchor="middle" font-size="13" fill="currentColor">✕</text>`;else if(f===0)s+=`<circle cx="${x}" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/>`;else s+=`<circle cx="${x}" cy="${25+f*30-15}" r="9" fill="#22d3ee"/><text x="${x}" y="${25+f*30-11}" text-anchor="middle" font-size="11" font-weight="700" fill="#041018">${fg[i]}</text>`});
+return s+'</svg>'}
+function add(){const grid=document.querySelector('#toolsView .tl-grid');if(!grid)return;
+const p1=document.createElement('div');p1.className='panel';p1.style.gridColumn='1/-1';
+p1.innerHTML=`<h3>${t('quiz')}</h3><p class="tl-help">${t('qH')}</p><div class="tl-big" style="font-size:2.2rem">${nn(q.n)} <small class="tl-muted" style="font-size:1rem">${t('on')} ${t('str')[q.s]}</small></div>
+<div class="fq-scroll"><div class="fq-board" id="fqB"></div><div class="fq-nums">${[...Array(13)].map((_,i)=>`<span>${i}</span>`).join('')}</div></div>
+<p id="fqMsg" class="tl-muted" aria-live="polite"></p><div class="tl-row"><span>${t('score')} : <b id="fqS">${streak}</b></span><span>${t('best')} : <b id="fqR">${best}</b></span><button class="tl-btn" id="fqSkip">${t('skip')}</button></div>`;
+grid.appendChild(p1);const b=p1.querySelector('#fqB');
+OPEN.forEach((o,s)=>{for(let f=0;f<13;f++){const c=document.createElement('button');c.className='fq-c';c.style.setProperty('--h',(1+s*.5)+'px');c.setAttribute('aria-label',t('str')[s]+' '+f);c.onclick=()=>tap(s,f,c);b.appendChild(c)}});
+p1.querySelector('#fqSkip').onclick=()=>{streak=0;newQ();redraw()};
+const p2=document.createElement('div');p2.className='panel';
+p2.innerHTML=`<h3>${t('ch')}</h3><p class="tl-help">${t('chH')}</p><div class="ch-list">${Object.keys(CH).map(k=>`<button data-k="${k}" class="${k===chord?'on':''}">${L()==='en'?CH[k][1]:CH[k][0]}</button>`).join('')}</div><div id="chD">${svg(CH[chord][2],CH[chord][3])}</div><p class="tl-help">${t('leg')}</p><button class="tl-btn" id="chP">${t('play')}</button>`;
+grid.appendChild(p2);
+p2.querySelectorAll('.ch-list button').forEach(x=>x.onclick=()=>{chord=x.dataset.k;redraw();strum()});
+p2.querySelector('#chP').onclick=strum}
+function strum(){CH[chord][2].map((f,i)=>[f,i]).reverse().forEach(([f,i],k)=>{if(f>=0)pluck(OPEN[i]+f,k*.045)})}
+function tap(s,f,c){const m=OPEN[s]+f,n=m%12;pluck(m);c.dataset.n=nn(n);const msg=document.getElementById('fqMsg');
+if(s===q.s&&n===q.n){c.classList.add('ok');streak++;if(streak>best){best=streak;try{localStorage.setItem('ga_fq_best',best)}catch(e){}}msg.textContent=t('good');setTimeout(()=>{newQ();redraw()},900)}
+else{c.classList.add('ko');streak=0;msg.textContent=s!==q.s?t('wrongS'):t('wrong')+' '+nn(n)+'.'}
+document.getElementById('fqS').textContent=streak;document.getElementById('fqR').textContent=best}
+function redraw(){document.querySelectorAll('#toolsView .tl-grid > .panel').forEach((p,i)=>{if(i>1)p.remove()});add()}
+const _ra=renderAll;renderAll=function(){_ra();add()};add();
+})();
+</script>
+
+</body></html>

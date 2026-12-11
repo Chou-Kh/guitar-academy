@@ -1,0 +1,548 @@
+{
+  "project": "GUITAR ACADEMY",
+  "version": "V1 — adaptation pédagogique de Bass Academy V8",
+  "language": "fr",
+  "instrument": "Guitare électrique six cordes",
+  "standard_tuning_low_to_high": [
+    "E",
+    "A",
+    "D",
+    "G",
+    "B",
+    "E"
+  ],
+  "lesson_count": 48,
+  "levels": 4,
+  "lessons_per_level": 12,
+  "source_project": "BASS_ACADEMY prototype V8 fourni par l'utilisateur",
+  "files": [
+    {
+      "level": 1,
+      "lesson": 1,
+      "id": "N1-L01",
+      "title": {
+        "fr": "Comprendre la guitare électrique",
+        "en": "Comprendre la guitare électrique"
+      },
+      "json": "lessons/json/GU_ACADEMY_N1_L01_comprendre_la_guitare_lectrique.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N1_L01_comprendre_la_guitare_lectrique.pdf"
+    },
+    {
+      "level": 1,
+      "lesson": 2,
+      "id": "N1-L02",
+      "title": {
+        "fr": "Tenir correctement sa guitare",
+        "en": "Tenir correctement sa guitare"
+      },
+      "json": "lessons/json/GU_ACADEMY_N1_L02_tenir_correctement_sa_guitare.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N1_L02_tenir_correctement_sa_guitare.pdf"
+    },
+    {
+      "level": 1,
+      "lesson": 3,
+      "id": "N1-L03",
+      "title": {
+        "fr": "Les six cordes et leur accordage standard",
+        "en": "Les six cordes et leur accordage standard"
+      },
+      "json": "lessons/json/GU_ACADEMY_N1_L03_les_six_cordes_et_leur_accordage_standard.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N1_L03_les_six_cordes_et_leur_accordage_standard.pdf"
+    },
+    {
+      "level": 1,
+      "lesson": 4,
+      "id": "N1-L04",
+      "title": {
+        "fr": "Accorder sa guitare",
+        "en": "Accorder sa guitare"
+      },
+      "json": "lessons/json/GU_ACADEMY_N1_L04_accorder_sa_guitare.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N1_L04_accorder_sa_guitare.pdf"
+    },
+    {
+      "level": 1,
+      "lesson": 5,
+      "id": "N1-L05",
+      "title": {
+        "fr": "Utiliser la main gauche",
+        "en": "Utiliser la main gauche"
+      },
+      "json": "lessons/json/GU_ACADEMY_N1_L05_utiliser_la_main_gauche.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N1_L05_utiliser_la_main_gauche.pdf"
+    },
+    {
+      "level": 1,
+      "lesson": 6,
+      "id": "N1-L06",
+      "title": {
+        "fr": "Utiliser la main droite et le médiator",
+        "en": "Utiliser la main droite et le médiator"
+      },
+      "json": "lessons/json/GU_ACADEMY_N1_L06_utiliser_la_main_droite_et_le_m_diator.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N1_L06_utiliser_la_main_droite_et_le_m_diator.pdf"
+    },
+    {
+      "level": 1,
+      "lesson": 7,
+      "id": "N1-L07",
+      "title": {
+        "fr": "Découvrir les notes et les cases",
+        "en": "Découvrir les notes et les cases"
+      },
+      "json": "lessons/json/GU_ACADEMY_N1_L07_d_couvrir_les_notes_et_les_cases.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N1_L07_d_couvrir_les_notes_et_les_cases.pdf"
+    },
+    {
+      "level": 1,
+      "lesson": 8,
+      "id": "N1-L08",
+      "title": {
+        "fr": "Comprendre la pulsation",
+        "en": "Comprendre la pulsation"
+      },
+      "json": "lessons/json/GU_ACADEMY_N1_L08_comprendre_la_pulsation.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N1_L08_comprendre_la_pulsation.pdf"
+    },
+    {
+      "level": 1,
+      "lesson": 9,
+      "id": "N1-L09",
+      "title": {
+        "fr": "Jouer en rythme",
+        "en": "Jouer en rythme"
+      },
+      "json": "lessons/json/GU_ACADEMY_N1_L09_jouer_en_rythme.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N1_L09_jouer_en_rythme.pdf"
+    },
+    {
+      "level": 1,
+      "lesson": 10,
+      "id": "N1-L10",
+      "title": {
+        "fr": "Premiers accords ouverts",
+        "en": "Premiers accords ouverts"
+      },
+      "json": "lessons/json/GU_ACADEMY_N1_L10_premiers_accords_ouverts.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N1_L10_premiers_accords_ouverts.pdf"
+    },
+    {
+      "level": 1,
+      "lesson": 11,
+      "id": "N1-L11",
+      "title": {
+        "fr": "Accompagner une musique avec des accords",
+        "en": "Accompagner une musique avec des accords"
+      },
+      "json": "lessons/json/GU_ACADEMY_N1_L11_accompagner_une_musique_avec_des_accords.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N1_L11_accompagner_une_musique_avec_des_accords.pdf"
+    },
+    {
+      "level": 1,
+      "lesson": 12,
+      "id": "N1-L12",
+      "title": {
+        "fr": "Premier morceau complet",
+        "en": "Premier morceau complet"
+      },
+      "json": "lessons/json/GU_ACADEMY_N1_L12_premier_morceau_complet.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N1_L12_premier_morceau_complet.pdf"
+    },
+    {
+      "level": 2,
+      "lesson": 1,
+      "id": "N2-L01",
+      "title": {
+        "fr": "Les notes sur tout le manche",
+        "en": "Les notes sur tout le manche"
+      },
+      "json": "lessons/json/GU_ACADEMY_N2_L01_les_notes_sur_tout_le_manche.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N2_L01_les_notes_sur_tout_le_manche.pdf"
+    },
+    {
+      "level": 2,
+      "lesson": 2,
+      "id": "N2-L02",
+      "title": {
+        "fr": "Les altérations : dièses et bémols",
+        "en": "Les altérations : dièses et bémols"
+      },
+      "json": "lessons/json/GU_ACADEMY_N2_L02_les_alt_rations_di_ses_et_b_mols.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N2_L02_les_alt_rations_di_ses_et_b_mols.pdf"
+    },
+    {
+      "level": 2,
+      "lesson": 3,
+      "id": "N2-L03",
+      "title": {
+        "fr": "Les intervalles",
+        "en": "Les intervalles"
+      },
+      "json": "lessons/json/GU_ACADEMY_N2_L03_les_intervalles.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N2_L03_les_intervalles.pdf"
+    },
+    {
+      "level": 2,
+      "lesson": 4,
+      "id": "N2-L04",
+      "title": {
+        "fr": "Les gammes majeures",
+        "en": "Les gammes majeures"
+      },
+      "json": "lessons/json/GU_ACADEMY_N2_L04_les_gammes_majeures.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N2_L04_les_gammes_majeures.pdf"
+    },
+    {
+      "level": 2,
+      "lesson": 5,
+      "id": "N2-L05",
+      "title": {
+        "fr": "Les gammes mineures naturelles",
+        "en": "Les gammes mineures naturelles"
+      },
+      "json": "lessons/json/GU_ACADEMY_N2_L05_les_gammes_mineures_naturelles.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N2_L05_les_gammes_mineures_naturelles.pdf"
+    },
+    {
+      "level": 2,
+      "lesson": 6,
+      "id": "N2-L06",
+      "title": {
+        "fr": "Construire et comprendre les accords",
+        "en": "Construire et comprendre les accords"
+      },
+      "json": "lessons/json/GU_ACADEMY_N2_L06_construire_et_comprendre_les_accords.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N2_L06_construire_et_comprendre_les_accords.pdf"
+    },
+    {
+      "level": 2,
+      "lesson": 7,
+      "id": "N2-L07",
+      "title": {
+        "fr": "Les octaves et les repères du manche",
+        "en": "Les octaves et les repères du manche"
+      },
+      "json": "lessons/json/GU_ACADEMY_N2_L07_les_octaves_et_les_rep_res_du_manche.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N2_L07_les_octaves_et_les_rep_res_du_manche.pdf"
+    },
+    {
+      "level": 2,
+      "lesson": 8,
+      "id": "N2-L08",
+      "title": {
+        "fr": "Rythmes binaires et ternaires",
+        "en": "Rythmes binaires et ternaires"
+      },
+      "json": "lessons/json/GU_ACADEMY_N2_L08_rythmes_binaires_et_ternaires.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N2_L08_rythmes_binaires_et_ternaires.pdf"
+    },
+    {
+      "level": 2,
+      "lesson": 9,
+      "id": "N2-L09",
+      "title": {
+        "fr": "Les croches et les doubles croches",
+        "en": "Les croches et les doubles croches"
+      },
+      "json": "lessons/json/GU_ACADEMY_N2_L09_les_croches_et_les_doubles_croches.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N2_L09_les_croches_et_les_doubles_croches.pdf"
+    },
+    {
+      "level": 2,
+      "lesson": 10,
+      "id": "N2-L10",
+      "title": {
+        "fr": "Premiers riffs et accompagnements",
+        "en": "Premiers riffs et accompagnements"
+      },
+      "json": "lessons/json/GU_ACADEMY_N2_L10_premiers_riffs_et_accompagnements.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N2_L10_premiers_riffs_et_accompagnements.pdf"
+    },
+    {
+      "level": 2,
+      "lesson": 11,
+      "id": "N2-L11",
+      "title": {
+        "fr": "Les changements d’accords et les renversements",
+        "en": "Les changements d’accords et les renversements"
+      },
+      "json": "lessons/json/GU_ACADEMY_N2_L11_les_changements_d_accords_et_les_renversements.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N2_L11_les_changements_d_accords_et_les_renversements.pdf"
+    },
+    {
+      "level": 2,
+      "lesson": 12,
+      "id": "N2-L12",
+      "title": {
+        "fr": "Évaluation des fondamentaux",
+        "en": "Évaluation des fondamentaux"
+      },
+      "json": "lessons/json/GU_ACADEMY_N2_L12_valuation_des_fondamentaux.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N2_L12_valuation_des_fondamentaux.pdf"
+    },
+    {
+      "level": 3,
+      "lesson": 1,
+      "id": "N3-L01",
+      "title": {
+        "fr": "La gamme pentatonique mineure",
+        "en": "La gamme pentatonique mineure"
+      },
+      "json": "lessons/json/GU_ACADEMY_N3_L01_la_gamme_pentatonique_mineure.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N3_L01_la_gamme_pentatonique_mineure.pdf"
+    },
+    {
+      "level": 3,
+      "lesson": 2,
+      "id": "N3-L02",
+      "title": {
+        "fr": "La gamme blues",
+        "en": "La gamme blues"
+      },
+      "json": "lessons/json/GU_ACADEMY_N3_L02_la_gamme_blues.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N3_L02_la_gamme_blues.pdf"
+    },
+    {
+      "level": 3,
+      "lesson": 3,
+      "id": "N3-L03",
+      "title": {
+        "fr": "Les modes musicaux",
+        "en": "Les modes musicaux"
+      },
+      "json": "lessons/json/GU_ACADEMY_N3_L03_les_modes_musicaux.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N3_L03_les_modes_musicaux.pdf"
+    },
+    {
+      "level": 3,
+      "lesson": 4,
+      "id": "N3-L04",
+      "title": {
+        "fr": "Les arpèges et le jeu mélodique",
+        "en": "Les arpèges et le jeu mélodique"
+      },
+      "json": "lessons/json/GU_ACADEMY_N3_L04_les_arp_ges_et_le_jeu_m_lodique.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N3_L04_les_arp_ges_et_le_jeu_m_lodique.pdf"
+    },
+    {
+      "level": 3,
+      "lesson": 5,
+      "id": "N3-L05",
+      "title": {
+        "fr": "Le jeu en accords et les voicings",
+        "en": "Le jeu en accords et les voicings"
+      },
+      "json": "lessons/json/GU_ACADEMY_N3_L05_le_jeu_en_accords_et_les_voicings.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N3_L05_le_jeu_en_accords_et_les_voicings.pdf"
+    },
+    {
+      "level": 3,
+      "lesson": 6,
+      "id": "N3-L06",
+      "title": {
+        "fr": "Le groove funk et les cocottes",
+        "en": "Le groove funk et les cocottes"
+      },
+      "json": "lessons/json/GU_ACADEMY_N3_L06_le_groove_funk_et_les_cocottes.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N3_L06_le_groove_funk_et_les_cocottes.pdf"
+    },
+    {
+      "level": 3,
+      "lesson": 7,
+      "id": "N3-L07",
+      "title": {
+        "fr": "Le jeu au médiator : alternate picking",
+        "en": "Le jeu au médiator : alternate picking"
+      },
+      "json": "lessons/json/GU_ACADEMY_N3_L07_le_jeu_au_m_diator_alternate_picking.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N3_L07_le_jeu_au_m_diator_alternate_picking.pdf"
+    },
+    {
+      "level": 3,
+      "lesson": 8,
+      "id": "N3-L08",
+      "title": {
+        "fr": "Les palm mutes et les ghost notes",
+        "en": "Les palm mutes et les ghost notes"
+      },
+      "json": "lessons/json/GU_ACADEMY_N3_L08_les_palm_mutes_et_les_ghost_notes.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N3_L08_les_palm_mutes_et_les_ghost_notes.pdf"
+    },
+    {
+      "level": 3,
+      "lesson": 9,
+      "id": "N3-L09",
+      "title": {
+        "fr": "Slides et hammer-ons",
+        "en": "Slides et hammer-ons"
+      },
+      "json": "lessons/json/GU_ACADEMY_N3_L09_slides_et_hammer_ons.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N3_L09_slides_et_hammer_ons.pdf"
+    },
+    {
+      "level": 3,
+      "lesson": 10,
+      "id": "N3-L10",
+      "title": {
+        "fr": "Pull-offs et vibrato",
+        "en": "Pull-offs et vibrato"
+      },
+      "json": "lessons/json/GU_ACADEMY_N3_L10_pull_offs_et_vibrato.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N3_L10_pull_offs_et_vibrato.pdf"
+    },
+    {
+      "level": 3,
+      "lesson": 11,
+      "id": "N3-L11",
+      "title": {
+        "fr": "Construire un solo mélodique",
+        "en": "Construire un solo mélodique"
+      },
+      "json": "lessons/json/GU_ACADEMY_N3_L11_construire_un_solo_m_lodique.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N3_L11_construire_un_solo_m_lodique.pdf"
+    },
+    {
+      "level": 3,
+      "lesson": 12,
+      "id": "N3-L12",
+      "title": {
+        "fr": "Jouer avec un groupe et écouter les autres",
+        "en": "Jouer avec un groupe et écouter les autres"
+      },
+      "json": "lessons/json/GU_ACADEMY_N3_L12_jouer_avec_un_groupe_et_couter_les_autres.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N3_L12_jouer_avec_un_groupe_et_couter_les_autres.pdf"
+    },
+    {
+      "level": 4,
+      "lesson": 1,
+      "id": "N4-L01",
+      "title": {
+        "fr": "Harmonie avancée et fonctions tonales",
+        "en": "Harmonie avancée et fonctions tonales"
+      },
+      "json": "lessons/json/GU_ACADEMY_N4_L01_harmonie_avanc_e_et_fonctions_tonales.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N4_L01_harmonie_avanc_e_et_fonctions_tonales.pdf"
+    },
+    {
+      "level": 4,
+      "lesson": 2,
+      "id": "N4-L02",
+      "title": {
+        "fr": "Substitutions harmoniques",
+        "en": "Substitutions harmoniques"
+      },
+      "json": "lessons/json/GU_ACADEMY_N4_L02_substitutions_harmoniques.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N4_L02_substitutions_harmoniques.pdf"
+    },
+    {
+      "level": 4,
+      "lesson": 3,
+      "id": "N4-L03",
+      "title": {
+        "fr": "Accords enrichis et extensions",
+        "en": "Accords enrichis et extensions"
+      },
+      "json": "lessons/json/GU_ACADEMY_N4_L03_accords_enrichis_et_extensions.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N4_L03_accords_enrichis_et_extensions.pdf"
+    },
+    {
+      "level": 4,
+      "lesson": 4,
+      "id": "N4-L04",
+      "title": {
+        "fr": "Improvisation avancée et notes cibles",
+        "en": "Improvisation avancée et notes cibles"
+      },
+      "json": "lessons/json/GU_ACADEMY_N4_L04_improvisation_avanc_e_et_notes_cibles.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N4_L04_improvisation_avanc_e_et_notes_cibles.pdf"
+    },
+    {
+      "level": 4,
+      "lesson": 5,
+      "id": "N4-L05",
+      "title": {
+        "fr": "Maîtriser les modes sur des accords statiques",
+        "en": "Maîtriser les modes sur des accords statiques"
+      },
+      "json": "lessons/json/GU_ACADEMY_N4_L05_ma_triser_les_modes_sur_des_accords_statiques.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N4_L05_ma_triser_les_modes_sur_des_accords_statiques.pdf"
+    },
+    {
+      "level": 4,
+      "lesson": 6,
+      "id": "N4-L06",
+      "title": {
+        "fr": "Rythme avancé, accents et métriques",
+        "en": "Rythme avancé, accents et métriques"
+      },
+      "json": "lessons/json/GU_ACADEMY_N4_L06_rythme_avanc_accents_et_m_triques.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N4_L06_rythme_avanc_accents_et_m_triques.pdf"
+    },
+    {
+      "level": 4,
+      "lesson": 7,
+      "id": "N4-L07",
+      "title": {
+        "fr": "Techniques avancées : bends, tapping et legato",
+        "en": "Techniques avancées : bends, tapping et legato"
+      },
+      "json": "lessons/json/GU_ACADEMY_N4_L07_techniques_avanc_es_bends_tapping_et_legato.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N4_L07_techniques_avanc_es_bends_tapping_et_legato.pdf"
+    },
+    {
+      "level": 4,
+      "lesson": 8,
+      "id": "N4-L08",
+      "title": {
+        "fr": "Slap et percussif à la guitare",
+        "en": "Slap et percussif à la guitare"
+      },
+      "json": "lessons/json/GU_ACADEMY_N4_L08_slap_et_percussif_la_guitare.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N4_L08_slap_et_percussif_la_guitare.pdf"
+    },
+    {
+      "level": 4,
+      "lesson": 9,
+      "id": "N4-L09",
+      "title": {
+        "fr": "Lecture et déchiffrage avancés",
+        "en": "Lecture et déchiffrage avancés"
+      },
+      "json": "lessons/json/GU_ACADEMY_N4_L09_lecture_et_d_chiffrage_avanc_s.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N4_L09_lecture_et_d_chiffrage_avanc_s.pdf"
+    },
+    {
+      "level": 4,
+      "lesson": 10,
+      "id": "N4-L10",
+      "title": {
+        "fr": "Composition et arrangement de parties de guitare",
+        "en": "Composition et arrangement de parties de guitare"
+      },
+      "json": "lessons/json/GU_ACADEMY_N4_L10_composition_et_arrangement_de_parties_de_guitare.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N4_L10_composition_et_arrangement_de_parties_de_guitare.pdf"
+    },
+    {
+      "level": 4,
+      "lesson": 11,
+      "id": "N4-L11",
+      "title": {
+        "fr": "Analyser un morceau et son son de guitare",
+        "en": "Analyser un morceau et son son de guitare"
+      },
+      "json": "lessons/json/GU_ACADEMY_N4_L11_analyser_un_morceau_et_son_son_de_guitare.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N4_L11_analyser_un_morceau_et_son_son_de_guitare.pdf"
+    },
+    {
+      "level": 4,
+      "lesson": 12,
+      "id": "N4-L12",
+      "title": {
+        "fr": "Projet musical final",
+        "en": "Projet musical final"
+      },
+      "json": "lessons/json/GU_ACADEMY_N4_L12_projet_musical_final.json",
+      "pdf": "lessons/pdf/GU_ACADEMY_N4_L12_projet_musical_final.pdf"
+    }
+  ]
+}
