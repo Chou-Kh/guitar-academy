@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Guitar Academy — V3 illustrée</title>
+<title>Guitar Academy</title>
 <style>
 :root{--bg:#050b16;--panel:#0c1729;--panel2:#101e35;--line:#1d4264;--cyan:#00cfff;--violet:#a43cff;--txt:#f4f8ff;--muted:#a9bdd3;--green:#21d887}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% 0%,#201044 0,#071326 42%,#030812 100%);color:var(--txt);font:15px/1.5 Inter,system-ui,sans-serif}
@@ -40,7 +40,7 @@ button{font:inherit}.action{background:linear-gradient(100deg,#00aeea,#762be4);b
 .auth-box input{width:100%;margin:7px 0 12px;padding:12px;border-radius:8px;border:1px solid #34516d;background:#07101f;color:#fff}
 .auth-box button{margin:5px 5px 5px 0}.auth-message{min-height:24px;color:#8fe5ff}
 @media(max-width:700px){header{align-items:flex-start;flex-direction:column}.auth-actions{width:100%}}
-</style></head><body>
+</style></head><body class="gated gate-loading">
 <header><div><div class="brand">🎸 GUITAR <b>ACADEMY</b></div><div class="muted" style="font-size:11px">ELECTRIC GUITAR LEARNING · V4 COACH & RESSOURCES</div></div><div style="display:flex;align-items:center;gap:14px"><label for="languageSelect" class="muted" id="languageLabel">Langue</label><select id="languageSelect" aria-label="Language"><option value="fr">Français</option><option value="en">English</option></select>
 <div class="muted" id="headerProgress">0 / 48 leçons validées</div>
 <div class="auth-actions"><span class="muted" id="authUserLabel"></span>
@@ -94,7 +94,7 @@ button{font:inherit}.action{background:linear-gradient(100deg,#00aeea,#762be4);b
 <div class="panel" style="margin-top:16px"><h3 id="courseDocsTitle">Documents de cours</h3><p class="muted" id="courseDocsText">Les PDF sont accessibles depuis chaque leçon du catalogue. Sélectionne une leçon pour ouvrir sa fiche.</p><button class="action" id="firstPdf">Ouvrir la fiche de la leçon 1</button></div></section>
 <div class="foot" id="footerText">48 cours, fiches PDF, quiz, coach pédagogique local et progression sauvegardée sur cet appareil ou synchronisée avec un compte.</div>
 </main></div>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="pricing-config.js"></script>
 <script>
 let lessons=[], completed=JSON.parse(localStorage.getItem('ga_completed')||'[]'), current=null;
 let supabaseClient=null, authUser=null, authBusy=false;
@@ -461,5 +461,221 @@ window.addEventListener('pagehide',stop);
 })();
 </script>
 <style>.tl-audio{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 14px;padding:10px 12px;border:1px solid rgba(34,211,238,.35);border-radius:12px;background:rgba(34,211,238,.07)}.tl-audio button{font:inherit;font-weight:700;padding:8px 14px;border-radius:10px;border:0;cursor:pointer;background:#22d3ee;color:#041018}.tl-audio .a-stop{background:#334155;color:#fff}.tl-audio select{font:inherit}.tl-audio .a-help{flex-basis:100%;font-size:.9rem;opacity:.8}</style>
+
+<!--gate:start-->
+<style id="gate-css">
+body.gated{overflow:hidden}
+body.gated>header,body.gated>.layout{display:none}
+#landing{position:fixed;inset:0;overflow:auto;z-index:15;background:radial-gradient(ellipse at 70% 0%,#201044 0,#071326 42%,#030812 100%);color:var(--txt);display:none}
+body.gated #landing{display:block}
+body.gate-loading #landing .cta-area{visibility:hidden}
+#landing .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+#landing .bar{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+#landing .bar select{background:#0b1b30;color:#fff;border:1px solid #315779;border-radius:9px;padding:8px 10px}
+#landing .hero2{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:center;padding:18px 0 34px}
+#landing h1{font-size:clamp(28px,4.4vw,48px);line-height:1.1;margin:0 0 12px}
+#landing .lead{font-size:clamp(16px,1.8vw,19px);color:#c6d7e9;margin:0 0 20px}
+#landing .cta-area{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+#landing .cta-area button{font-size:16px;padding:13px 20px}
+#landing .ph{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%;border-radius:20px;border:1px solid #22517b;box-shadow:0 20px 60px #0008}
+#landing h2{font-size:clamp(22px,3vw,30px);margin:34px 0 6px}
+#landing .sub{color:var(--muted);margin:0 0 16px}
+#landing .feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#landing .feat div{background:#0a1a2e;border:1px solid #1d4264;border-radius:14px;padding:14px}
+#landing .feat b{display:block;color:var(--cyan);margin-bottom:4px}
+#landing .feat span{color:#c6d7e9;font-size:14px}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.plan{background:linear-gradient(145deg,#0b1a2e,#14123a);border:1px solid #22517b;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.plan h3{margin:0;font-size:19px}.plan .pr{font-size:28px;font-weight:800;color:var(--cyan)}.plan .pr small{font-size:14px;font-weight:600;color:var(--muted)}
+.plan .pt{color:var(--muted);font-size:14px}.plan .tag{align-self:flex-start;font-size:12px;font-weight:700;color:#041018;background:var(--green);border-radius:99px;padding:3px 10px}
+.plan button{margin-top:8px}
+.freebox{background:linear-gradient(100deg,#07311f,#0a2540);border:1px solid #21d88766;border-radius:16px;padding:16px 18px;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.freebox b{color:var(--green)}
+#landing .foot2{color:var(--muted);font-size:13px;padding:30px 0 40px;text-align:center}
+#payNote{min-height:22px;color:#8fe5ff;margin:10px 0 0}
+#planBanner{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:0 0 14px;padding:12px 16px;border:1px solid #21d88766;border-radius:14px;background:#07311f55}
+.lesson.locked{opacity:.78}
+@media(max-width:760px){#landing .hero2{grid-template-columns:1fr}#landing .feat,.plans{grid-template-columns:1fr}#landing .ph{aspect-ratio:16/10}}
+</style>
+<div id="landing" role="main">
+ <div class="wrap">
+  <div class="bar"><div class="brand">🎸 GUITAR <b>ACADEMY</b></div><select id="landLang" aria-label="Language"><option value="fr">Français</option><option value="en">English</option></select></div>
+  <div class="hero2">
+   <div>
+    <h1 id="lTitle"></h1>
+    <p class="lead" id="lLead"></p>
+    <div class="cta-area"><button class="action" id="lSignup"></button><button class="secondary" id="lSignin"></button></div>
+    <p class="muted" id="lSmall" style="margin-top:12px"></p>
+   </div>
+   <img class="ph" src="assets/coach.jpg" alt="Guitar Coach">
+  </div>
+  <h2 id="lFeatTitle"></h2><p class="sub" id="lFeatSub"></p>
+  <div class="feat" id="lFeat"></div>
+  <h2 id="lOfferTitle"></h2>
+  <div class="freebox"><span style="font-size:28px">🎁</span><div id="lFree"></div></div>
+  <div class="plans" id="lPlans"></div>
+  <div class="cta-area" style="margin-top:22px"><button class="action" id="lSignup2"></button><button class="secondary" id="lSignin2"></button></div>
+  <div class="foot2" id="lFoot"></div>
+ </div>
+</div>
+<div class="auth-dialog" id="payDialog" role="dialog" aria-modal="true" aria-labelledby="payTitle">
+ <div class="auth-box" style="width:min(640px,100%);max-height:92vh;overflow:auto">
+  <h2 id="payTitle"></h2><p class="muted" id="payIntro"></p>
+  <div class="plans" id="payPlans"></div>
+  <p id="payNote" role="status"></p>
+  <button class="secondary" id="payClose"></button>
+ </div>
+</div>
+<script id="gate-js">
+(function(){
+const CFG=window.GUITAR_ACADEMY_PRICING||{};
+const FREE=Number.isFinite(CFG.freeLessons)?CFG.freeLessons:3;
+const G={
+fr:{
+ title:'Apprends la guitare électrique, pas à pas.',
+ lead:'48 leçons en 4 niveaux, avec ton coach Guitar Academy : schémas, photos, explications audio, exercices et outils pour progresser sans te décourager.',
+ signup:'Créer mon compte',signin:'J’ai déjà un compte',
+ small:'Compte avec pseudo, e-mail et mot de passe. Tes 3 premières leçons sont gratuites.',
+ featTitle:'Ce que tu trouves dans Guitar Academy',featSub:'Une méthode complète, pensée pour ceux qui partent de zéro.',
+ feat:[['48 leçons, 4 niveaux','De la première corde au projet final : Débutant, Fondamentaux, Intermédiaire, Avancé.'],
+  ['Des illustrations partout','Schémas clairs et photos du coach dans chaque leçon : tu vois ce que tu dois faire.'],
+  ['Une explication audio par leçon','Ton coach t’explique l’essentiel à l’oral, sans te faire relire la fiche.'],
+  ['Exercices et contrôle','Des exercices précis, des questions de vérification et des critères pour savoir si tu as réussi.'],
+  ['Des outils intégrés','Accordeur, métronome, quiz du manche et bibliothèque d’accords.'],
+  ['Ta progression sauvegardée','Retrouve tes leçons validées sur tous tes appareils. Disponible en français et en anglais.']],
+ offerTitle:'Commence gratuitement, continue quand tu veux',
+ free:'<b>Les 3 premières leçons sont gratuites.</b><br>Crée ton compte et teste la méthode sans payer. Pour accéder aux 45 leçons suivantes, choisis une formule mensuelle ou annuelle.',
+ foot:'© Guitar Academy · Application en cours de lancement',
+ monthly:'Formule mensuelle',yearly:'Formule annuelle',perMonth:'/ mois',perYear:'/ an',
+ mText:'Tu paies chaque mois.',yText:'Tu paies une fois par an.',soon:'Tarif bientôt annoncé',
+ save:'Économie de {p} % par rapport au mensuel',
+ choose:'Choisir cette formule',
+ payTitle:'Débloque toutes les leçons',payIntro:'Les 3 premières leçons sont gratuites. Pour continuer, choisis ta formule.',
+ payClose:'Plus tard',notOpen:'Les abonnements ne sont pas encore ouverts. Ton compte est prêt.',
+ planBtn:'⭐ Abonnement',
+ banner:'Version gratuite : leçons 1 à 3. Les {n} autres leçons sont réservées aux abonnés.',bannerBtn:'Voir les abonnements',
+ loginTitle:'Crée ton compte',loginIntro:'Choisis un pseudo, puis ton e-mail et ton mot de passe.',
+ inTitle:'Connexion',inIntro:'Connecte-toi pour retrouver ta progression.',
+ lockedTip:'Réservé aux abonnés'},
+en:{
+ title:'Learn electric guitar, step by step.',
+ lead:'48 lessons in 4 levels, with your Guitar Academy coach: diagrams, photos, audio explanations, exercises and tools to keep you progressing.',
+ signup:'Create my account',signin:'I already have an account',
+ small:'Account with username, email and password. Your first 3 lessons are free.',
+ featTitle:'What you get in Guitar Academy',featSub:'A complete method, designed for people starting from zero.',
+ feat:[['48 lessons, 4 levels','From the first string to the final project: Beginner, Fundamentals, Intermediate, Advanced.'],
+  ['Illustrations everywhere','Clear diagrams and coach photos in every lesson: you see what to do.'],
+  ['An audio explanation per lesson','Your coach explains the essentials out loud, without just reading the sheet.'],
+  ['Exercises and checks','Precise exercises, check questions and criteria to know whether you nailed it.'],
+  ['Built-in tools','Tuner, metronome, fretboard quiz and chord library.'],
+  ['Your progress saved','Find your completed lessons on all your devices. Available in French and English.']],
+ offerTitle:'Start for free, continue when you want',
+ free:'<b>The first 3 lessons are free.</b><br>Create your account and try the method without paying. To access the next 45 lessons, choose a monthly or yearly plan.',
+ foot:'© Guitar Academy · App being launched',
+ monthly:'Monthly plan',yearly:'Yearly plan',perMonth:'/ month',perYear:'/ year',
+ mText:'You pay every month.',yText:'You pay once a year.',soon:'Price coming soon',
+ save:'Save {p}% compared with monthly',
+ choose:'Choose this plan',
+ payTitle:'Unlock all lessons',payIntro:'The first 3 lessons are free. To continue, choose your plan.',
+ payClose:'Later',notOpen:'Subscriptions are not open yet. Your account is ready.',
+ planBtn:'⭐ Subscribe',
+ banner:'Free version: lessons 1 to 3. The other {n} lessons are for subscribers.',bannerBtn:'See plans',
+ loginTitle:'Create your account',loginIntro:'Choose a username, then your email and password.',
+ inTitle:'Sign in',inIntro:'Sign in to get your progress back.',
+ lockedTip:'Subscribers only'}
+};
+const g=()=>G[language==='en'?'en':'fr'];
+const isFree=l=>l.level==='N1'&&l.order<=FREE;
+const isSub=()=>{const s=String(authUser?.app_metadata?.subscription_status||'').toLowerCase();return s==='active'||s==='trialing';};
+const locked=l=>!isFree(l)&&!isSub();
+window.gateIsLocked=locked;
+function money(v){try{return new Intl.NumberFormat(language==='en'?'en-GB':'fr-FR',{style:'currency',currency:CFG.currency||'EUR'}).format(v);}catch(e){return v+' '+(CFG.currency||'EUR');}}
+function plansHTML(active){
+ const T=g(),m=CFG.monthly||{},y=CFG.yearly||{};
+ let save='';
+ if(Number.isFinite(m.price)&&Number.isFinite(y.price)&&m.price>0){const p=Math.round((1-y.price/(12*m.price))*100);if(p>0)save=`<span class="tag">${T.save.replace('{p}',p)}</span>`;}
+ const card=(k,name,price,per,txt,tag)=>`<div class="plan"><h3>${name}</h3>${tag||''}<div class="pr">${Number.isFinite(price)?money(price)+' <small>'+per+'</small>':'<small>'+T.soon+'</small>'}</div><div class="pt">${txt}</div>${active?`<button class="action" data-plan="${k}">${T.choose}</button>`:''}</div>`;
+ return card('monthly',T.monthly,m.price,T.perMonth,T.mText,'')+card('yearly',T.yearly,y.price,T.perYear,T.yText,save);
+}
+function renderLanding(){
+ const T=g();const set=(id,v)=>{const e=document.getElementById(id);if(e)e.textContent=v;};
+ set('lTitle',T.title);set('lLead',T.lead);set('lSignup',T.signup);set('lSignin',T.signin);set('lSignup2',T.signup);set('lSignin2',T.signin);set('lSmall',T.small);
+ set('lFeatTitle',T.featTitle);set('lFeatSub',T.featSub);set('lOfferTitle',T.offerTitle);set('lFoot',T.foot);
+ document.getElementById('lFeat').innerHTML=T.feat.map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join('');
+ document.getElementById('lFree').innerHTML=T.free;
+ document.getElementById('lPlans').innerHTML=plansHTML(false);
+ document.getElementById('landLang').value=language==='en'?'en':'fr';
+}
+function renderPay(){
+ const T=g();set2('payTitle',T.payTitle);set2('payIntro',T.payIntro);set2('payClose',T.payClose);
+ document.getElementById('payPlans').innerHTML=plansHTML(true);
+ document.querySelectorAll('#payPlans [data-plan]').forEach(b=>b.addEventListener('click',()=>subscribe(b.dataset.plan)));
+}
+function set2(id,v){const e=document.getElementById(id);if(e)e.textContent=v;}
+function subscribe(k){
+ const T=g(),p=CFG[k]||{};
+ if(!p.checkoutUrl){set2('payNote',T.notOpen);return;}
+ const u=p.checkoutUrl+(p.checkoutUrl.includes('?')?'&':'?')+'prefilled_email='+encodeURIComponent(authUser?.email||'')+'&client_reference_id='+encodeURIComponent(authUser?.id||'');
+ window.open(u,'_blank','noopener');
+}
+window.showPaywall=function(){renderPay();set2('payNote','');document.getElementById('payDialog').classList.add('open');};
+function authMode(mode){
+ const T=g();openAuth();
+ const up=mode==='signup';
+ $('#authTitle').textContent=up?T.loginTitle:T.inTitle;
+ $('#authIntro').textContent=up?T.loginIntro:T.inIntro;
+ $('#authPseudoGroup').style.display=up?'block':'none';
+ updatePseudoLabels();
+ $('#authSavePseudo').style.display='none';$('#authUpdatePassword').style.display='none';
+ $('#authSignIn').style.display=up?'none':'inline-block';$('#authSignUp').style.display=up?'inline-block':'none';$('#authReset').style.display='inline-block';
+ setTimeout(()=>{(up?$('#authPseudo'):$('#authEmail')).focus();},50);
+}
+function renderBanner(){
+ let b=document.getElementById('planBanner');
+ const show=authUser&&!isSub()&&lessons.length;
+ if(!show){if(b)b.remove();return;}
+ const T=g();
+ if(!b){b=document.createElement('div');b.id='planBanner';const hv=document.getElementById('homeView');hv.insertBefore(b,hv.firstChild);}
+ b.innerHTML=`<span>${T.banner.replace('{n}',Math.max(0,lessons.length-FREE))}</span><button class="action" id="bannerBtn">${T.bannerBtn}</button>`;
+ document.getElementById('bannerBtn').onclick=window.showPaywall;
+}
+function renderPlanBtn(){
+ let b=document.getElementById('planBtn');
+ const show=authUser&&!isSub();
+ if(!show){if(b)b.remove();return;}
+ if(!b){b=document.createElement('button');b.className='auth-btn';b.id='planBtn';b.onclick=window.showPaywall;const lo=document.getElementById('authLogoutBtn');lo.parentNode.insertBefore(b,lo);}
+ b.textContent=g().planBtn;
+}
+let decided=false;
+function applyGate(){
+ const logged=!!authUser;
+ document.body.classList.toggle('gated',!logged);
+ if(!decided){decided=true;document.body.classList.remove('gate-loading');}
+ renderLanding();
+ if(logged){
+  if(lessons.length){try{renderAll();}catch(e){console.error(e);}}
+  renderBanner();renderPlanBtn();
+  document.getElementById('landing').scrollTop=0;
+ }else{renderBanner();renderPlanBtn();current=null;}
+}
+// --- wrappers ---
+const _upd=updateAuthUI;
+updateAuthUI=function(){_upd.apply(this,arguments);applyGate();};
+const _card=card;
+card=function(l){let h=_card(l);if(locked(l)){h=h.replace('class="lesson"','class="lesson locked" title="'+g().lockedTip+'"').replace('<span>','<span>🔒 ');}return h;};
+const _open=openLesson;
+openLesson=function(id){const l=(lessons||[]).find(x=>x.id===id);if(l&&locked(l)){window.showPaywall();return;}return _open.apply(this,arguments);};
+// --- events ---
+document.getElementById('lSignup').onclick=document.getElementById('lSignup2').onclick=()=>authMode('signup');
+document.getElementById('lSignin').onclick=document.getElementById('lSignin2').onclick=()=>authMode('signin');
+document.getElementById('payClose').onclick=()=>document.getElementById('payDialog').classList.remove('open');
+document.getElementById('payDialog').addEventListener('click',e=>{if(e.target.id==='payDialog')e.target.classList.remove('open');});
+document.getElementById('landLang').addEventListener('change',e=>{const s=document.getElementById('languageSelect');s.value=e.target.value;s.dispatchEvent(new Event('change'));renderLanding();});
+document.getElementById('languageSelect').addEventListener('change',()=>{renderLanding();renderBanner();renderPlanBtn();if(document.getElementById('payDialog').classList.contains('open'))renderPay();});
+setTimeout(()=>{if(!decided)applyGate();},3500);
+renderLanding();
+})();
+</script>
+<!--gate:end-->
 
 </body></html>
