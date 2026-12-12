@@ -433,7 +433,8 @@ const SS=window.speechSynthesis;
 const TX={fr:{voice:'Voix',btn:'🔊 Écouter la leçon',pause:'⏸ Pause',resume:'▶ Reprendre',stop:'⏹ Arrêter',speed:'Vitesse',none:'Ton navigateur ne sait pas lire à voix haute.',help:'La leçon est lue à voix haute. Tu peux regarder les schémas pendant ce temps.'},
 en:{voice:'Voice',btn:'🔊 Listen to the lesson',pause:'⏸ Pause',resume:'▶ Resume',stop:'⏹ Stop',speed:'Speed',none:'Your browser cannot read aloud.',help:'The lesson is read aloud. You can look at the diagrams meanwhile.'}};
 const tt=k=>(TX[language]||TX.fr)[k];
-let queue=[],idx=0,playing=false,paused=false,rate=0.95,bar=null,token=0;
+let queue=[],idx=0,playing=false,paused=false,rate=0.95,bar=null,token=0,fileUrl=null,au=null;
+const frate=()=>({0.8:0.85,0.95:1,1.15:1.15})[rate]||1;
 function vlist(){const l=language==='en'?'en':'fr';let v=[];try{v=SS.getVoices().filter(x=>String(x.lang).toLowerCase().replace('_','-').startsWith(l))}catch(e){}
 const sc=x=>(/natural|neural|premium|enhanced|online/i.test(x.name)?4:0)+(/google/i.test(x.name)?2:0)+(((l==='fr'&&/fr-fr/i.test(x.lang))||(l==='en'&&/en-(gb|us)/i.test(x.lang)))?1:0)-(/compact|espeak/i.test(x.name)?3:0);
 return v.map((x,i)=>[x,i]).sort((a,b)=>sc(b[0])-sc(a[0])||a[1]-b[1]).map(p=>p[0])}
@@ -450,20 +451,23 @@ function next(tk){if(tk!==token)return;if(idx>=queue.length){playing=false;pause
 const k=idx++;const tx=queue[k];const u=new SpeechSynthesisUtterance(tx);u.lang=language==='en'?'en-US':'fr-FR';const v=voice();if(v){u.voice=v;if(v.lang)u.lang=v.lang}
 const vr=[1,1.02,0.985][k%3],vp=[1,1.04,0.97][k%3];u.rate=rate*vr*(/!\s*$/.test(tx)?1.04:1);u.pitch=vp+(/\?\s*$/.test(tx)?0.06:0);
 u.onend=()=>{if(tk===token)setTimeout(()=>next(tk),PZ[k]||240)};u.onerror=()=>{if(tk===token){playing=false;ui()}};SS.speak(u)}
-function stop(){token++;try{SS.cancel()}catch(e){}playing=false;paused=false;ui()}
-function start(){stop();queue=textOf();idx=0;playing=true;paused=false;ui();next(token)}
-function toggle(){if(!playing)return start();if(paused){SS.resume();paused=false}else{SS.pause();paused=true}ui()}
+function stop(){token++;if(au){try{au.pause()}catch(e){}au=null}try{SS.cancel()}catch(e){}playing=false;paused=false;ui()}
+function playFile(){const a=new Audio(fileUrl);au=a;a.playbackRate=frate();a.onended=()=>{if(au===a){au=null;playing=false;paused=false;ui()}};a.onerror=()=>{if(au===a){au=null;fileUrl=null;start()}};playing=true;paused=false;ui();const pr=a.play();if(pr&&pr.catch)pr.catch(()=>{if(au===a){au=null;playing=false;ui()}})}
+function checkFile(){fileUrl=null;try{fillVoices()}catch(e){}if(typeof current==='undefined'||!current)return;const id=current.id,lg=language==='en'?'en':'fr',u='assets/audio/'+lg+'/'+id+'.mp3';
+try{fetch(u,{method:'HEAD'}).then(r=>{if(r.ok&&current&&current.id===id&&(language==='en'?'en':'fr')===lg){fileUrl=u;if(bar){const v=bar.querySelector('.a-voice');if(v)v.parentElement.hidden=true}}}).catch(()=>{})}catch(e){}}
+function start(){stop();if(fileUrl)return playFile();queue=textOf();idx=0;playing=true;paused=false;ui();next(token)}
+function toggle(){if(!playing)return start();if(au){if(paused){au.play();paused=false}else{au.pause();paused=true}ui();return}if(paused){SS.resume();paused=false}else{SS.pause();paused=true}ui()}
 function fillVoices(){if(!bar)return;const sel=bar.querySelector('.a-voice');if(!sel)return;const v=vlist(),cur=voice();sel.innerHTML=v.map(x=>`<option value="${x.name.replace(/"/g,'&quot;')}"${cur&&cur.name===x.name?' selected':''}>${x.name.replace(/Microsoft\s+/,'').replace(/\s*-\s*(French|English).*$/,'')}</option>`).join('');sel.parentElement.hidden=v.length<2}
 function mount(){const d=document.querySelector('#lessonDetail');if(!d)return;stop();const old=d.querySelector('.tl-audio');if(old)old.remove();bar=null;if(!getScript())return;
 bar=document.createElement('div');bar.className='tl-audio';
 if(!SS){bar.textContent=tt('none')}else{bar.innerHTML=`<button class="a-main" type="button"></button> <button class="a-stop" type="button" hidden></button> <label>${tt('speed')} <select class="a-rate"><option value="0.8">0.8×</option><option value="0.95" selected>1×</option><option value="1.15">1.2×</option></select></label> <label>${tt('voice')} <select class="a-voice"></select></label><span class="a-help">${tt('help')}</span>`;
 bar.querySelector('.a-stop').textContent=tt('stop');bar.querySelector('.a-main').onclick=toggle;bar.querySelector('.a-stop').onclick=stop;
 fillVoices();bar.querySelector('.a-voice').onchange=e=>{try{localStorage.setItem(vkey(),e.target.value)}catch(x){}if(playing&&!paused){const i=Math.max(0,idx-1);stop();queue=textOf();idx=i;playing=true;ui();next(token)}};
-bar.querySelector('.a-rate').onchange=e=>{rate=+e.target.value;if(playing&&!paused){const i=Math.max(0,idx-1);stop();queue=textOf();idx=i;playing=true;ui();next(token)}}}
-d.prepend(bar);ui()}
+bar.querySelector('.a-rate').onchange=e=>{rate=+e.target.value;if(au){au.playbackRate=frate();return}if(playing&&!paused){const i=Math.max(0,idx-1);stop();queue=textOf();idx=i;playing=true;ui();next(token)}}}
+d.prepend(bar);ui();checkFile()}
 const o=window.openLesson;window.openLesson=function(){const r=o.apply(this,arguments);mount();return r};
 if(SS){SS.getVoices();try{SS.addEventListener('voiceschanged',fillVoices)}catch(e){}}
-const ls=document.getElementById('languageSelect');if(ls)ls.addEventListener('change',()=>{stop()});
+const ls=document.getElementById('languageSelect');if(ls)ls.addEventListener('change',()=>{stop();setTimeout(checkFile,80)});
 document.addEventListener('click',e=>{if(e.target.closest('.nav,[data-view]'))stop()},true);
 window.addEventListener('pagehide',stop);
 })();
