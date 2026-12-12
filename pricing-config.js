@@ -9,6 +9,6 @@
 window.GUITAR_ACADEMY_PRICING = Object.freeze({
   freeLessons: 3,
   currency: 'EUR',
-  monthly: { price: null, checkoutUrl: '' },
-  yearly:  { price: null, checkoutUrl: '' }
+  monthly: { price: 7.99, checkoutUrl: '' },
+  yearly:  { price: 79.99, checkoutUrl: '' }
 });
