@@ -430,31 +430,39 @@ const _ra=renderAll;renderAll=function(){_ra();add()};add();
 <script>
 (function(){
 const SS=window.speechSynthesis;
-const TX={fr:{btn:'🔊 Écouter la leçon',pause:'⏸ Pause',resume:'▶ Reprendre',stop:'⏹ Arrêter',speed:'Vitesse',none:'Ton navigateur ne sait pas lire à voix haute.',help:'La leçon est lue à voix haute. Tu peux regarder les schémas pendant ce temps.'},
-en:{btn:'🔊 Listen to the lesson',pause:'⏸ Pause',resume:'▶ Resume',stop:'⏹ Stop',speed:'Speed',none:'Your browser cannot read aloud.',help:'The lesson is read aloud. You can look at the diagrams meanwhile.'}};
+const TX={fr:{voice:'Voix',btn:'🔊 Écouter la leçon',pause:'⏸ Pause',resume:'▶ Reprendre',stop:'⏹ Arrêter',speed:'Vitesse',none:'Ton navigateur ne sait pas lire à voix haute.',help:'La leçon est lue à voix haute. Tu peux regarder les schémas pendant ce temps.'},
+en:{voice:'Voice',btn:'🔊 Listen to the lesson',pause:'⏸ Pause',resume:'▶ Resume',stop:'⏹ Stop',speed:'Speed',none:'Your browser cannot read aloud.',help:'The lesson is read aloud. You can look at the diagrams meanwhile.'}};
 const tt=k=>(TX[language]||TX.fr)[k];
 let queue=[],idx=0,playing=false,paused=false,rate=0.95,bar=null,token=0;
-function voice(){const l=language==='en'?'en':'fr';const v=SS.getVoices().filter(x=>x.lang.toLowerCase().startsWith(l));return v.find(x=>/natural|google|online/i.test(x.name))||v[0]||null}
+function vlist(){const l=language==='en'?'en':'fr';let v=[];try{v=SS.getVoices().filter(x=>String(x.lang).toLowerCase().replace('_','-').startsWith(l))}catch(e){}
+const sc=x=>(/natural|neural|premium|enhanced|online/i.test(x.name)?4:0)+(/google/i.test(x.name)?2:0)+(((l==='fr'&&/fr-fr/i.test(x.lang))||(l==='en'&&/en-(gb|us)/i.test(x.lang)))?1:0)-(/compact|espeak/i.test(x.name)?3:0);
+return v.map((x,i)=>[x,i]).sort((a,b)=>sc(b[0])-sc(a[0])||a[1]-b[1]).map(p=>p[0])}
+function vkey(){return 'ga_voice_'+(language==='en'?'en':'fr')}
+function voice(){const v=vlist();let n='';try{n=localStorage.getItem(vkey())||''}catch(e){}return v.find(x=>x.name===n)||v[0]||null}
+let PZ=[];
 function getScript(){let sc='';try{const c=content(current);sc=(c&&c.audio_script)||''}catch(e){}if(!sc){try{const tr=current.data.translations;sc=(tr[language]&&tr[language].audio_script)||(tr.fr&&tr.fr.audio_script)||current.data.audio_script||''}catch(e){}}return sc}
-function textOf(){const root=document.querySelector('#lessonDetail');if(!root)return[];const sc=getScript();if(sc){const ch=[];sc.split(/\n+/).forEach(par=>{(par.match(/[^.!?;:]+[.!?;:]?/g)||[par]).forEach(s=>{s=s.trim();if(s)ch.push(s)})});return ch}const out=[];
+function textOf(){const root=document.querySelector('#lessonDetail');if(!root)return[];const sc=getScript();PZ=[];if(sc){const ch=[];sc.split(/\n+/).forEach(par=>{const ss=(par.match(/\S.*?[.!?…](?=\s|$)|\S.*$/g)||[par]).map(x=>x.trim()).filter(Boolean);let cur='';ss.forEach(x=>{if(cur&&(cur+' '+x).length>200){ch.push(cur);PZ.push(260);cur=x}else cur=cur?cur+' '+x:x});if(cur){ch.push(cur);PZ.push(520)}});return ch}const out=[];
 root.querySelectorAll('h1,h2,h3,p,li,figcaption').forEach(e=>{if(e.closest('.tl-audio,[role=note]'))return;if(e.tagName==='LI'&&e.closest('ol.legend')==null&&e.closest('ul,ol')==null)return;
 let t=e.textContent.replace(/\s+/g,' ').replace(/[🖼🎯✅📌]/g,'').trim();if(t.length>1)out.push(t)});
-const chunks=[];out.forEach(t=>{(t.match(/[^.!?;:]+[.!?;:]?/g)||[t]).forEach(s=>{s=s.trim();if(s)chunks.push(s)})});return chunks}
+const chunks=[];out.forEach(t=>{(t.match(/\S.*?[.!?…](?=\s|$)|\S.*$/g)||[t]).forEach(x=>{x=x.trim();if(x){chunks.push(x);PZ.push(260)}})});return chunks}
 function ui(){if(!bar)return;bar.querySelector('.a-main').textContent=playing?(paused?tt('resume'):tt('pause')):tt('btn');bar.querySelector('.a-stop').hidden=!playing}
 function next(tk){if(tk!==token)return;if(idx>=queue.length){playing=false;paused=false;ui();return}
-const u=new SpeechSynthesisUtterance(queue[idx++]);u.lang=language==='en'?'en-US':'fr-FR';const v=voice();if(v)u.voice=v;u.rate=rate;
-u.onend=()=>next(tk);u.onerror=()=>{if(tk===token){playing=false;ui()}};SS.speak(u)}
+const k=idx++;const tx=queue[k];const u=new SpeechSynthesisUtterance(tx);u.lang=language==='en'?'en-US':'fr-FR';const v=voice();if(v){u.voice=v;if(v.lang)u.lang=v.lang}
+const vr=[1,1.02,0.985][k%3],vp=[1,1.04,0.97][k%3];u.rate=rate*vr*(/!\s*$/.test(tx)?1.04:1);u.pitch=vp+(/\?\s*$/.test(tx)?0.06:0);
+u.onend=()=>{if(tk===token)setTimeout(()=>next(tk),PZ[k]||240)};u.onerror=()=>{if(tk===token){playing=false;ui()}};SS.speak(u)}
 function stop(){token++;try{SS.cancel()}catch(e){}playing=false;paused=false;ui()}
 function start(){stop();queue=textOf();idx=0;playing=true;paused=false;ui();next(token)}
 function toggle(){if(!playing)return start();if(paused){SS.resume();paused=false}else{SS.pause();paused=true}ui()}
+function fillVoices(){if(!bar)return;const sel=bar.querySelector('.a-voice');if(!sel)return;const v=vlist(),cur=voice();sel.innerHTML=v.map(x=>`<option value="${x.name.replace(/"/g,'&quot;')}"${cur&&cur.name===x.name?' selected':''}>${x.name.replace(/Microsoft\s+/,'').replace(/\s*-\s*(French|English).*$/,'')}</option>`).join('');sel.parentElement.hidden=v.length<2}
 function mount(){const d=document.querySelector('#lessonDetail');if(!d)return;stop();const old=d.querySelector('.tl-audio');if(old)old.remove();bar=null;if(!getScript())return;
 bar=document.createElement('div');bar.className='tl-audio';
-if(!SS){bar.textContent=tt('none')}else{bar.innerHTML=`<button class="a-main" type="button"></button> <button class="a-stop" type="button" hidden></button> <label>${tt('speed')} <select class="a-rate"><option value="0.8">0.8×</option><option value="0.95" selected>1×</option><option value="1.15">1.2×</option></select></label><span class="a-help">${tt('help')}</span>`;
+if(!SS){bar.textContent=tt('none')}else{bar.innerHTML=`<button class="a-main" type="button"></button> <button class="a-stop" type="button" hidden></button> <label>${tt('speed')} <select class="a-rate"><option value="0.8">0.8×</option><option value="0.95" selected>1×</option><option value="1.15">1.2×</option></select></label> <label>${tt('voice')} <select class="a-voice"></select></label><span class="a-help">${tt('help')}</span>`;
 bar.querySelector('.a-stop').textContent=tt('stop');bar.querySelector('.a-main').onclick=toggle;bar.querySelector('.a-stop').onclick=stop;
+fillVoices();bar.querySelector('.a-voice').onchange=e=>{try{localStorage.setItem(vkey(),e.target.value)}catch(x){}if(playing&&!paused){const i=Math.max(0,idx-1);stop();queue=textOf();idx=i;playing=true;ui();next(token)}};
 bar.querySelector('.a-rate').onchange=e=>{rate=+e.target.value;if(playing&&!paused){const i=Math.max(0,idx-1);stop();queue=textOf();idx=i;playing=true;ui();next(token)}}}
 d.prepend(bar);ui()}
 const o=window.openLesson;window.openLesson=function(){const r=o.apply(this,arguments);mount();return r};
-if(SS)SS.getVoices();
+if(SS){SS.getVoices();try{SS.addEventListener('voiceschanged',fillVoices)}catch(e){}}
 const ls=document.getElementById('languageSelect');if(ls)ls.addEventListener('change',()=>{stop()});
 document.addEventListener('click',e=>{if(e.target.closest('.nav,[data-view]'))stop()},true);
 window.addEventListener('pagehide',stop);
@@ -529,13 +537,13 @@ body.gate-loading #landing .cta-area{visibility:hidden}
 <script id="gate-js">
 (function(){
 const CFG=window.GUITAR_ACADEMY_PRICING||{};
-const FREE=Number.isFinite(CFG.freeLessons)?CFG.freeLessons:3;
+const FREE=Number.isFinite(CFG.freeLessons)?CFG.freeLessons:5;
 const G={
 fr:{
  title:'Apprends la guitare électrique, pas à pas.',
  lead:'48 leçons en 4 niveaux, avec ton coach Guitar Academy : schémas, photos, explications audio, exercices et outils pour progresser sans te décourager.',
  signup:'Créer mon compte',signin:'J’ai déjà un compte',
- small:'Compte avec pseudo, e-mail et mot de passe. Tes 3 premières leçons sont gratuites.',
+ small:'Compte avec pseudo, e-mail et mot de passe. Tes {f} premières leçons sont gratuites.',
  featTitle:'Ce que tu trouves dans Guitar Academy',featSub:'Une méthode complète, pensée pour ceux qui partent de zéro.',
  feat:[['48 leçons, 4 niveaux','De la première corde au projet final : Débutant, Fondamentaux, Intermédiaire, Avancé.'],
   ['Des illustrations partout','Schémas clairs et photos du coach dans chaque leçon : tu vois ce que tu dois faire.'],
@@ -544,16 +552,16 @@ fr:{
   ['Des outils intégrés','Accordeur, métronome, quiz du manche et bibliothèque d’accords.'],
   ['Ta progression sauvegardée','Retrouve tes leçons validées sur tous tes appareils. Disponible en français et en anglais.']],
  offerTitle:'Commence gratuitement, continue quand tu veux',
- free:'<b>Les 3 premières leçons sont gratuites.</b><br>Crée ton compte et teste la méthode sans payer. Pour accéder aux 45 leçons suivantes, choisis une formule mensuelle ou annuelle.',
+ free:'<b>Les {f} premières leçons sont gratuites.</b><br>Crée ton compte et teste la méthode sans payer. Pour accéder aux {r} leçons suivantes, choisis une formule mensuelle ou annuelle.',
  foot:'© Guitar Academy · Application en cours de lancement',
  monthly:'Formule mensuelle',yearly:'Formule annuelle',perMonth:'/ mois',perYear:'/ an',
  mText:'Sans engagement : tu arrêtes quand tu veux.',yText:'Tu paies une fois par an.',soon:'Tarif bientôt annoncé',
  save:'Économie de {p} % par rapport au mensuel',
  choose:'Choisir cette formule',
- payTitle:'Débloque toutes les leçons',payIntro:'Les 3 premières leçons sont gratuites. Pour continuer, choisis ta formule.',
+ payTitle:'Débloque toutes les leçons',payIntro:'Les {f} premières leçons sont gratuites. Pour continuer, choisis ta formule.',
  payClose:'Plus tard',notOpen:'Les abonnements ne sont pas encore ouverts. Ton compte est prêt.',
  planBtn:'⭐ Abonnement',
- banner:'Version gratuite : leçons 1 à 3. Les {n} autres leçons sont réservées aux abonnés.',bannerBtn:'Voir les abonnements',
+ banner:'Version gratuite : leçons 1 à {f}. Les {n} autres leçons sont réservées aux abonnés.',bannerBtn:'Voir les abonnements',
  loginTitle:'Crée ton compte',loginIntro:'Choisis un pseudo, puis ton e-mail et ton mot de passe.',
  inTitle:'Connexion',inIntro:'Connecte-toi pour retrouver ta progression.',
  lockedTip:'Réservé aux abonnés'},
@@ -561,7 +569,7 @@ en:{
  title:'Learn electric guitar, step by step.',
  lead:'48 lessons in 4 levels, with your Guitar Academy coach: diagrams, photos, audio explanations, exercises and tools to keep you progressing.',
  signup:'Create my account',signin:'I already have an account',
- small:'Account with username, email and password. Your first 3 lessons are free.',
+ small:'Account with username, email and password. Your first {f} lessons are free.',
  featTitle:'What you get in Guitar Academy',featSub:'A complete method, designed for people starting from zero.',
  feat:[['48 lessons, 4 levels','From the first string to the final project: Beginner, Fundamentals, Intermediate, Advanced.'],
   ['Illustrations everywhere','Clear diagrams and coach photos in every lesson: you see what to do.'],
@@ -570,21 +578,22 @@ en:{
   ['Built-in tools','Tuner, metronome, fretboard quiz and chord library.'],
   ['Your progress saved','Find your completed lessons on all your devices. Available in French and English.']],
  offerTitle:'Start for free, continue when you want',
- free:'<b>The first 3 lessons are free.</b><br>Create your account and try the method without paying. To access the next 45 lessons, choose a monthly or yearly plan.',
+ free:'<b>The first {f} lessons are free.</b><br>Create your account and try the method without paying. To access the next {r} lessons, choose a monthly or yearly plan.',
  foot:'© Guitar Academy · App being launched',
  monthly:'Monthly plan',yearly:'Yearly plan',perMonth:'/ month',perYear:'/ year',
  mText:'No commitment: cancel any time.',yText:'You pay once a year.',soon:'Price coming soon',
  save:'Save {p}% compared with monthly',
  choose:'Choose this plan',
- payTitle:'Unlock all lessons',payIntro:'The first 3 lessons are free. To continue, choose your plan.',
+ payTitle:'Unlock all lessons',payIntro:'The first {f} lessons are free. To continue, choose your plan.',
  payClose:'Later',notOpen:'Subscriptions are not open yet. Your account is ready.',
  planBtn:'⭐ Subscribe',
- banner:'Free version: lessons 1 to 3. The other {n} lessons are for subscribers.',bannerBtn:'See plans',
+ banner:'Free version: lessons 1 to {f}. The other {n} lessons are for subscribers.',bannerBtn:'See plans',
  loginTitle:'Create your account',loginIntro:'Choose a username, then your email and password.',
  inTitle:'Sign in',inIntro:'Sign in to get your progress back.',
  lockedTip:'Subscribers only'}
 };
-const g=()=>G[language==='en'?'en':'fr'];
+const sub=x=>typeof x==='string'?x.replace(/\{f\}/g,FREE).replace(/\{r\}/g,Math.max(0,((window.lessons&&lessons.length)||48)-FREE)):Array.isArray(x)?x.map(sub):(x&&typeof x==='object')?Object.fromEntries(Object.entries(x).map(([k,v])=>[k,sub(v)])):x;
+const g=()=>sub(G[language==='en'?'en':'fr']);
 const isFree=l=>l.level==='N1'&&l.order<=FREE;
 const isSub=()=>{const s=String(authUser?.app_metadata?.subscription_status||'').toLowerCase();return s==='active'||s==='trialing';};
 const locked=l=>!isFree(l)&&!isSub();

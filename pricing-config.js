@@ -7,7 +7,7 @@
  * Ne jamais mettre ici de clé secrète.
  */
 window.GUITAR_ACADEMY_PRICING = Object.freeze({
-  freeLessons: 3,
+  freeLessons: 5,
   currency: 'EUR',
   monthly: { price: 7.99, checkoutUrl: '' },
   yearly:  { price: 79.99, checkoutUrl: '' }
