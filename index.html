@@ -1422,8 +1422,8 @@ function nextOf(){if(typeof lessons==='undefined'||!lessons.length||typeof compl
 const nx=lessons.find(l=>!completed.includes(l.id));if(!nx)return null;
 const dn=[...lessons].reverse().find(l=>completed.includes(l.id));
 return{next:true,lesson:nx.id,last:dn?dn.id:null,t:+localStorage.getItem('ga_done_t')||0}}
-function stamp(){const e=document.getElementById('verStamp');if(!e)return;if(phone()){const n=nextOf();e.textContent='Version V108'+(n&&n.last?' · '+(lg()==='en'?'last lesson completed':'dernière leçon validée')+' : '+(lessons.find(l=>l.id===n.last)||{}).order:'');return}const o=rd();
-e.textContent='Version V108'+(()=>{const n=nextOf();return n&&n.last?' · '+(lg()==='en'?'last lesson completed':'dernière leçon validée')+' : '+(lessons.find(l=>l.id===n.last)||{}).order:''})()+(o?' · '+(lg()==='en'?'saved position':'position enregistrée')+' : '+label(o)+(o.y>0?' ('+o.y+' px)':'')+' · '+ago(o.t):'')}
+function stamp(){const e=document.getElementById('verStamp');if(!e)return;if(phone()){const n=nextOf();e.textContent='Version V109'+(n&&n.last?' · '+(lg()==='en'?'last lesson completed':'dernière leçon validée')+' : '+(lessons.find(l=>l.id===n.last)||{}).order:'');return}const o=rd();
+e.textContent='Version V109'+(()=>{const n=nextOf();return n&&n.last?' · '+(lg()==='en'?'last lesson completed':'dernière leçon validée')+' : '+(lessons.find(l=>l.id===n.last)||{}).order:''})()+(o?' · '+(lg()==='en'?'saved position':'position enregistrée')+' : '+label(o)+(o.y>0?' ('+o.y+' px)':'')+' · '+ago(o.t):'')}
 stamp();setInterval(stamp,3000);
 window.__resumeSnap=snap;
 })();
@@ -1706,6 +1706,7 @@ function openPdf(name,a){
 }
 
 const VT={fr:{h:'Bien se tenir : la vidéo',cap:'Regarde la mauvaise position, puis la bonne.',fs:'Plein écran',err:'Vidéo indisponible pour le moment.'},en:{h:'Sitting well: the video',cap:'Watch the bad position, then the good one.',fs:'Full screen',err:'Video unavailable right now.'}};
+const VID={'N1-L02':{src:'lecon2-posture-voix.mp4'},'N1-L03':{src:'lecon3-cordes-voix.mp4',frOnly:1,h:'Les six cordes : la vidéo',cap:'Chaque corde s’allume quand la voix la nomme.'}};
 const ENL={Do:'C','Ré':'D',Re:'D',Mi:'E',Fa:'F',Sol:'G',La:'A',Si:'B'};
 function addEn(l){
  if(language==='en')return;
@@ -1734,13 +1735,13 @@ function addEn(l){
  });
 }
 function addAnim(l){
- if(!l||l.id!=='N1-L02')return;
+ const V=l&&VID[l.id];if(!V||(V.frOnly&&language==='en'))return;
  const d=document.getElementById('lessonDetail');if(!d||d.querySelector('.ra-fig'))return;
- const A=VT[language==='en'?'en':'fr'];
+ const A=Object.assign({},VT[language==='en'?'en':'fr']);if(V.h){A.h=V.h;A.cap=V.cap}
  const fig=document.createElement('figure');fig.className='ra-fig';
  fig.style.cssText='margin:14px 0;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--panel2)';
  fig.innerHTML='<div style="font-weight:700;margin-bottom:8px">'+A.h+'</div>'+
- '<video id="raVid" controls playsinline webkit-playsinline preload="metadata" src="lecon2-posture-voix.mp4" style="width:100%;max-width:720px;display:block;margin:0 auto;border-radius:10px;background:#000"></video>'+
+ '<video id="raVid" controls playsinline webkit-playsinline preload="metadata" src="'+V.src+'" style="width:100%;max-width:720px;display:block;margin:0 auto;border-radius:10px;background:#000"></video>'+
  '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px"><button class="action" id="raFs" type="button">'+A.fs+'</button><span class="muted" style="font-size:13px">'+A.cap+'</span></div>';
  const ref=d.querySelector('figure.ill');
  if(ref&&ref.parentNode)ref.parentNode.insertBefore(fig,ref.nextSibling);else d.appendChild(fig);
