@@ -1432,8 +1432,8 @@ function nextOf(){if(typeof lessons==='undefined'||!lessons.length||typeof compl
 const nx=lessons.find(l=>!completed.includes(l.id));if(!nx)return null;
 const dn=[...lessons].reverse().find(l=>completed.includes(l.id));
 return{next:true,lesson:nx.id,last:dn?dn.id:null,t:+localStorage.getItem('ga_done_t')||0}}
-function stamp(){const e=document.getElementById('verStamp');if(!e)return;if(phone()){const n=nextOf();e.textContent='Version V124'+(n&&n.last?' · '+(lg()==='en'?'last lesson completed':'dernière leçon validée')+' : '+(lessons.find(l=>l.id===n.last)||{}).order:'');return}const o=rd();
-e.textContent='Version V124'+(()=>{const n=nextOf();return n&&n.last?' · '+(lg()==='en'?'last lesson completed':'dernière leçon validée')+' : '+(lessons.find(l=>l.id===n.last)||{}).order:''})()+(o?' · '+(lg()==='en'?'saved position':'position enregistrée')+' : '+label(o)+(o.y>0?' ('+o.y+' px)':'')+' · '+ago(o.t):'')}
+function stamp(){const e=document.getElementById('verStamp');if(!e)return;if(phone()){const n=nextOf();e.textContent='Version V125'+(n&&n.last?' · '+(lg()==='en'?'last lesson completed':'dernière leçon validée')+' : '+(lessons.find(l=>l.id===n.last)||{}).order:'');return}const o=rd();
+e.textContent='Version V125'+(()=>{const n=nextOf();return n&&n.last?' · '+(lg()==='en'?'last lesson completed':'dernière leçon validée')+' : '+(lessons.find(l=>l.id===n.last)||{}).order:''})()+(o?' · '+(lg()==='en'?'saved position':'position enregistrée')+' : '+label(o)+(o.y>0?' ('+o.y+' px)':'')+' · '+ago(o.t):'')}
 stamp();setInterval(stamp,3000);
 window.__resumeSnap=snap;
 })();
@@ -1954,6 +1954,180 @@ $('ncrGo').onclick=()=>{if(run)stop(true);else start().catch(e=>{msg(t('err')+' 
 $('ncrBpm').oninput=e=>{bpm=+e.target.value;$('ncrBpmV').textContent=bpm;sv('ga_ncr_bpm',bpm)};$('ncrFs').onclick=()=>fsToggle()};
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&run)stop(true)});
 window.__ncr={Sess,COUNT,NB,REST,state:()=>({running:!!run,bpm})};
+})();
+</script>
+<script>
+(function(){
+const L=()=>typeof language!=='undefined'?language:'fr';
+const lg=()=>L()==='en'?'en':'fr';
+const $=id=>document.getElementById(id);
+const ls=(k,d)=>{try{const v=localStorage.getItem(k);return v===null?d:v}catch(e){return d}};
+const sv=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const to=(p,ms)=>Promise.race([p,new Promise((_,j)=>setTimeout(()=>j(new Error('timeout')),ms))]);
+/* Accords de la progression : Em - C - G - D (doigtés : de la corde de Mi grave vers Mi aigu ; -1 = non jouée) */
+const CH={
+ Em:{fr:'Mi m',en:'Em',pcs:[4,7,11],fr_:[0,2,2,0,0,0],fg:[0,2,3,0,0,0]},
+ C:{fr:'Do',en:'C',pcs:[0,4,7],fr_:[-1,3,2,0,1,0],fg:[0,3,2,0,1,0]},
+ G:{fr:'Sol',en:'G',pcs:[7,11,2],fr_:[3,2,0,0,0,3],fg:[2,1,0,0,0,3]},
+ D:{fr:'Ré',en:'D',pcs:[2,6,9],fr_:[-1,-1,0,2,3,2],fg:[0,0,0,1,3,2]}
+};
+const PROG=['Em','C','G','D'];
+const nameOf=k=>lg()==='en'?CH[k].en:CH[k].fr+' ('+CH[k].en+')';
+/* ---------- Détection d'accord (chromagramme) ---------- */
+function chromaFromSpectrum(db,sr,fft){
+ const ch=new Float32Array(12),bh=sr/fft;
+ for(let k=Math.ceil(75/bh);k<=Math.floor(1100/bh);k++){
+  const f=k*bh,m=12*Math.log2(f/440)+69,r=Math.round(m),d=Math.abs(m-r);if(d>.38)continue;
+  const mag=Math.pow(10,db[k]/20)*(1-d/.5)*(300/f);ch[((r%12)+12)%12]+=mag}
+ return ch}
+function classify(ch,cands){
+ let tot=0;for(let i=0;i<12;i++)tot+=ch[i];if(tot<=0)return {best:null,scores:{},frac:0};
+ const sc={};
+ cands.forEach(k=>{const p=CH[k].pcs;let s=0;p.forEach(x=>s+=ch[x]);const frac=s/tot,mean=s/3,cov=Math.min(...p.map(x=>ch[x]))/(mean||1);sc[k]=cov>=.3?frac:frac*.5});
+ let best=null,bs=-1;cands.forEach(k=>{if(sc[k]>bs){bs=sc[k];best=k}});
+ return {best,scores:sc,frac:bs}}
+/* ---------- Textes ---------- */
+const TX={fr:{
+ h:'Exercice : joue les accords, l’appli t’écoute',
+ intro:'Le micro écoute ta guitare. Deux façons de t’entraîner : reconnaître l’accord demandé, ou enchaîner la progression Mi m – Do – Sol – Ré en rythme. Utilise un casque si possible et joue près du micro.',
+ tab1:'Joue l’accord demandé',tab2:'Progression en rythme',
+ go:'Commencer',stop:'Arrêter',tempo:'Tempo',
+ ask:'Joue cet accord, tous les doigts posés, puis gratte doucement.',
+ ok:'✅ C’est bien cet accord !',heard:'J’entends plutôt',none:'Je n’entends rien : gratte plus fort ou rapproche la guitare du micro.',
+ wait:'Écoute le clic… tu commences après 4 clics.',nowp:'À toi : un accord par mesure, change sur le premier temps !',
+ streak:'Série',best:'Record',
+ bar:'Mesure',beat:'temps',
+ lgd:['Bon accord','Autre accord','Rien entendu'],
+ res:'Accords justes : {n} sur {m}',
+ great:'Bravo, ta progression est propre !',
+ t1:'Certains accords étaient d’autres accords : prépare le doigté suivant avant le changement, et vérifie chaque corde.',
+ t2:'Plusieurs accords n’ont pas été entendus : gratte plus fort ou rapproche l’appareil de ta guitare.',
+ again:'Tu peux recommencer, ou baisser le tempo.',
+ deny:'Micro refusé : autorise le micro dans les réglages du navigateur.',err:'Le micro ne démarre pas.',
+ next:'Accord suivant',lvl:'Niveau du micro'},
+en:{
+ h:'Exercise: play the chords, the app listens',
+ intro:'The microphone listens to your guitar. Two ways to practise: recognise the requested chord, or play the Em – C – G – D progression in time. Headphones help; play close to the mic.',
+ tab1:'Play the requested chord',tab2:'Progression in time',
+ go:'Start',stop:'Stop',tempo:'Tempo',
+ ask:'Play this chord with all your fingers down, then strum gently.',
+ ok:'✅ That is the right chord!',heard:'I rather hear',none:'I hear nothing: strum harder or move the guitar closer to the mic.',
+ wait:'Listen to the click… you start after 4 clicks.',nowp:'Your turn: one chord per bar, change on the first beat!',
+ streak:'Streak',best:'Best',
+ bar:'Bar',beat:'beat',
+ lgd:['Right chord','Other chord','Nothing heard'],
+ res:'Right chords: {n} of {m}',
+ great:'Well done, a clean progression!',
+ t1:'Some chords sounded like other chords: prepare the next fingering before the change and check every string.',
+ t2:'Several chords were not heard: strum harder or move the device closer to your guitar.',
+ again:'You can try again, or lower the tempo.',
+ deny:'Microphone refused: allow it in your browser settings.',err:'The microphone does not start.',
+ next:'Next chord',lvl:'Mic level'}};
+const t=k=>TX[lg()][k];
+/* ---------- Schéma d'accord (manche horizontal, Mi grave en bas, cordes prolongées à gauche du sillet) ---------- */
+function diagram(k){const c=CH[k],nm=['Mi','Si','Sol','Ré','La','Mi'];
+ let s='<svg viewBox="0 0 392 190" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto"><g stroke="currentColor">';
+ [130,192,254,316,378].forEach((x,i)=>s+=`<line x1="${x}" y1="34" x2="${x}" y2="164" stroke-width="${i?2.5:7}"/>`);
+ for(let i=0;i<6;i++)s+=`<line x1="88" y1="${44+i*20}" x2="378" y2="${44+i*20}" stroke-width="${1.2+i*.5}" opacity=".85"/>`;
+ s+='</g>';
+ for(let i=0;i<6;i++)s+=`<text x="6" y="${49+i*20}" font-size="14" fill="currentColor">${nm[i]}</text>`;
+ c.fr_.forEach((f,i)=>{const y=44+(5-i)*20;if(f<0)return;if(f===0)s+=`<circle cx="110" cy="${y}" r="6" fill="none" stroke="currentColor" stroke-width="2"/>`;
+  else{const x=130+(f-.5)*62;s+=`<circle cx="${x}" cy="${y}" r="9.5" fill="#22d3ee"/><text x="${x}" y="${y+5}" text-anchor="middle" font-size="13" font-weight="700" fill="#041018">${c.fg[i]}</text>`}});
+ return s+'</svg>'}
+/* ---------- Styles ---------- */
+const css=document.createElement('style');css.textContent='#chpPanel{margin:16px 0}#chpPanel h3{margin:0 0 6px}.chp-tabs{display:flex;gap:8px;margin:10px 0;flex-wrap:wrap}.chp-tabs button{background:#0b2038;color:inherit;border:1px solid #31506b;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer}.chp-tabs button.on{background:#55dfff;color:#04101f}'
++'.chp-now{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:10px 0}.chp-big{font-size:2.6rem;font-weight:800;min-height:1.2em}.chp-dg{width:min(100%,360px);color:var(--txt,#eef)}.chp-sub{color:var(--muted,#99a);min-height:1.3em}'
++'.chp-row{display:flex;gap:8px;align-items:center;margin:6px 0;flex-wrap:wrap}.chp-d{width:34px;height:34px;border-radius:50%;background:#12304a;border:2px solid #31506b;display:inline-block;text-align:center;line-height:30px;font-size:.8rem;font-weight:700}.chp-d.cur{border-color:#55dfff;background:#0e4a66}.chp-d.good{background:#34d399;border-color:#34d399;color:#04101f}.chp-d.bad{background:#f87171;border-color:#f87171;color:#04101f}.chp-d.none{background:#64748b;border-color:#64748b;color:#04101f}'
++'.chp-meter{display:inline-block;width:140px;height:8px;border-radius:6px;background:#12304a;overflow:hidden}.chp-meter i{display:block;height:100%;width:0;background:#34d399}.chp-ctl{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:8px 0}';
+document.head.appendChild(css);
+/* ---------- État ---------- */
+let run=null,mode=+ls('ga_chp_mode',1)||1,bpm=+ls('ga_chp_bpm',0)||50,streak=0,best=+ls('ga_chp_best',0)||0,target='Em';
+function msg(s,c){const e=$('chpMsg');if(e){e.innerHTML=s;e.style.color=c||''}}
+function clickAt(c,time,acc){const o=c.createOscillator(),g=c.createGain();o.frequency.value=acc?1500:1000;g.gain.setValueAtTime(.0001,time);g.gain.linearRampToValueAtTime(.45,time+.002);g.gain.exponentialRampToValueAtTime(.001,time+.05);o.connect(g);g.connect(c.destination);o.start(time);o.stop(time+.06)}
+function cleanup(){const r=run;run=null;if(!r)return;r.done=true;clearInterval(r.timer);r.timers.forEach(clearTimeout);try{r.src.disconnect()}catch(e){}try{r.an.disconnect()}catch(e){}try{r.mute.disconnect()}catch(e){}try{r.stream.getTracks().forEach(x=>x.stop())}catch(e){}const g=$('chpGo');if(g)g.textContent=t('go')}
+function stop(manual){cleanup();if(manual){msg('');const b=$('chpBig');if(b)b.innerHTML='&nbsp;';const s=$('chpSub');if(s)s.textContent='';const R=$('chpRes');if(R)R.innerHTML=''}}
+async function openMic(){
+ try{window.__stopTune&&window.__stopTune();window.__stopNote&&window.__stopNote();window.__stopMet&&window.__stopMet()}catch(e){}
+ msg('…');const gp=navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});gp.catch(()=>{});
+ const AC=window.AudioContext||window.webkitAudioContext,c=window.__ac?window.__ac():new AC();try{typeof unlockAudio==='function'&&unlockAudio()}catch(e){}try{await to(c.resume(),1500)}catch(e){}
+ let stream;try{stream=await to(gp,25000)}catch(e){msg((e&&e.name==='NotAllowedError'?t('deny'):t('err'))+' ['+(e&&(e.name||e.message)||'?')+']');return null}
+ try{if(c.state!=='running')await to(c.resume(),1500)}catch(e){}
+ const r={c,stream,timers:[],done:false,frames:[]};
+ r.src=c.createMediaStreamSource(stream);r.an=c.createAnalyser();r.an.fftSize=16384;r.an.smoothingTimeConstant=0;
+ r.db=new Float32Array(r.an.frequencyBinCount);r.td=new Float32Array(2048);r.mute=c.createGain();r.mute.gain.value=0;
+ r.src.connect(r.an);r.an.connect(r.mute);r.mute.connect(c.destination);return r}
+function sample(r){ // une image de chromagramme
+ r.an.getFloatFrequencyData(r.db);r.an.getFloatTimeDomainData(r.td);let s=0;for(let i=0;i<r.td.length;i++)s+=r.td[i]*r.td[i];const rms=Math.sqrt(s/r.td.length);
+ return {t:r.c.currentTime,rms,ch:chromaFromSpectrum(r.db,r.c.sampleRate,r.an.fftSize)}}
+const MINRMS=.004;
+function avg(frames){const ch=new Float32Array(12);let n=0;frames.forEach(f=>{if(f.rms<MINRMS)return;let tot=0;for(let i=0;i<12;i++)tot+=f.ch[i];if(tot<=0)return;for(let i=0;i<12;i++)ch[i]+=f.ch[i]/tot;n++});return {ch,n}}
+/* ---------- Mode 1 : reconnaître l'accord demandé ---------- */
+function showTarget(){const b=$('chpBig'),d=$('chpDg'),s=$('chpSub');if(b)b.textContent=nameOf(target);if(d)d.innerHTML=diagram(target);if(s)s.textContent=t('ask')}
+function pickTarget(){let k;do{k=PROG[Math.floor(Math.random()*4)]}while(k===target&&Math.random()<.9);target=k;showTarget()}
+async function startRecog(){
+ const r=await openMic();if(!r)return;run=r;r.mode=1;$('chpGo').textContent=t('stop');showTarget();msg(t('ask'));
+ let hit=0,other=0,last=null,quiet=0,cool=0;
+ r.timer=setInterval(()=>{if(!$('chpPanel')){cleanup();return}
+  const f=sample(r);r.frames.push(f);if(r.frames.length>12)r.frames.shift();
+  const lv=$('chpLv');if(lv)lv.style.width=Math.min(100,Math.sqrt(f.rms)*260)+'%';
+  if(cool>0){cool--;return}
+  const recent=r.frames.slice(-6);const a=avg(recent);
+  if(a.n<3){quiet++;hit=0;other=0;if(quiet===60)msg(t('none'));return}
+  quiet=0;const cl=classify(a.ch,PROG);
+  if(cl.best===target&&cl.frac>=.5){hit++;other=0;if(hit>=3){streak++;if(streak>best){best=streak;sv('ga_chp_best',best)}const sE=$('chpS'),bE=$('chpB');if(sE)sE.textContent=streak;if(bE)bE.textContent=best;msg(t('ok'),'#34d399');hit=0;cool=15;r.frames.length=0;setTimeout(()=>{if(run===r){pickTarget();msg(t('ask'),'')}},1400)}}
+  else{hit=0;if(cl.best&&cl.best!==target&&cl.frac>=.5){if(last===cl.best)other++;else{other=1;last=cl.best}if(other===8){msg(t('heard')+' '+nameOf(cl.best)+'. '+t('ask'),'#fbbf24');other=0}}}
+ },100)}
+/* ---------- Mode 2 : progression en rythme ---------- */
+const COUNT=4,BARS=8;
+async function startProg(){
+ const r=await openMic();if(!r)return;run=r;r.mode=2;const c=r.c,bd=60/bpm,t0=c.currentTime+.6;r.t0=t0;r.bd=bd;r.res=[];
+ $('chpGo').textContent=t('stop');msg(t('wait'));document.querySelectorAll('#chpPanel .chp-d').forEach(d=>d.className='chp-d');
+ let nextK=0;const total=COUNT+BARS*4;
+ r.timer=setInterval(()=>{if(!$('chpPanel')){cleanup();return}const now=c.currentTime;
+  const f=sample(r);r.frames.push(f);const lv=$('chpLv');if(lv)lv.style.width=Math.min(100,Math.sqrt(f.rms)*260)+'%';
+  while(nextK<total&&t0+nextK*bd<now+.15){const k=nextK,T=t0+k*bd;clickAt(c,T,k%4===0);
+   r.timers.push(setTimeout(()=>{if(run!==r)return;const big=$('chpBig'),sub=$('chpSub'),dg=$('chpDg');
+    if(k<COUNT){if(big)big.textContent=String(k+1);if(sub)sub.textContent='';if(dg)dg.innerHTML=diagram(PROG[0])}
+    else{const bar=Math.floor((k-COUNT)/4),j=(k-COUNT)%4,ch=PROG[bar%4];if(big)big.textContent=nameOf(ch);if(sub)sub.textContent=t('bar')+' '+(bar+1)+' · '+t('beat')+' '+(j+1);
+     if(j===0&&dg)dg.innerHTML=diagram(ch);
+     if(j===2){const nx=PROG[(bar+1)%4];if(bar<BARS-1&&dg)dg.innerHTML=diagram(nx)} /* prépare le doigté suivant : on affiche l'accord suivant à mi-mesure */
+     if(j===0){document.querySelectorAll('#chpPanel .chp-d').forEach((d,i)=>d.classList.toggle('cur',i===bar));if(bar===0)msg(t('nowp'))}}},Math.max(0,(T-now)*1000)));
+   if(k>=COUNT&&(k-COUNT)%4===3){const bar=Math.floor((k-COUNT)/4);r.timers.push(setTimeout(()=>evalBar(r,bar),Math.max(0,(T+bd-now)*1000)+300))}
+   nextK++}
+  r.frames=r.frames.filter(x=>x.t>now-8)},100)}
+function evalBar(r,bar){if(run!==r)return;const bd=r.bd,T=r.t0+(COUNT+bar*4)*bd,exp=PROG[bar%4];
+ const fr=r.frames.filter(f=>f.t>=T+bd*1.0&&f.t<=T+bd*4.05),a=avg(fr);let st='none',heard=null;
+ if(a.n>=3){const cl=classify(a.ch,PROG);heard=cl.best;st=(cl.best===exp&&cl.frac>=.5)?'good':'bad'}
+ r.res[bar]={st,heard};const d=$('chpD'+bar);if(d)d.className='chp-d '+st;
+ if(bar===BARS-1)setTimeout(()=>finish(r),200)}
+function finish(r){if(run!==r)return;cleanup();const g=r.res.filter(x=>x&&x.st==='good').length,bad=r.res.filter(x=>x&&x.st==='bad').length;
+ document.querySelectorAll('#chpPanel .chp-d').forEach(d=>d.classList.remove('cur'));const b=$('chpBig');if(b)b.innerHTML='&nbsp;';const s=$('chpSub');if(s)s.textContent='';
+ const tip=g>=BARS*.75?t('great'):(bad>=r.res.length-g-bad?t('t1'):t('t2'));
+ const R=$('chpRes');if(R)R.innerHTML=`<p><b>${t('res').replace('{n}',g).replace('{m}',BARS)}</b></p><p>${tip}</p>`;msg(t('again'))}
+/* ---------- Panneau ---------- */
+function build(){const p=document.createElement('div');p.className='panel';p.id='chpPanel';p.dataset.keep='1';
+ const dots=Array.from({length:BARS},(_,i)=>`<span class="chp-d" id="chpD${i}">${nameOfShort(PROG[i%4])}</span>`).join('');
+ p.innerHTML=`<h3>${t('h')}</h3><p class="tl-help">${t('intro')}</p>
+<div class="chp-tabs"><button type="button" id="chpT1">${t('tab1')}</button><button type="button" id="chpT2">${t('tab2')}</button></div>
+<div class="chp-ctl"><button class="tl-btn" id="chpGo" type="button">${t('go')}</button><span class="chp-m2"><label class="tl-muted">${t('tempo')} <input type="range" id="chpBpm" min="40" max="90" value="${bpm}"> <b id="chpBpmV">${bpm}</b> BPM</label></span><span class="chp-m1 tl-muted">${t('streak')} : <b id="chpS">${streak}</b> · ${t('best')} : <b id="chpB">${best}</b></span><span class="tl-muted" style="display:flex;align-items:center;gap:6px">${t('lvl')} <span class="chp-meter"><i id="chpLv"></i></span></span></div>
+<div class="chp-now"><div class="chp-dg" id="chpDg"></div><div><div class="chp-big" id="chpBig">&nbsp;</div><div class="chp-sub" id="chpSub"></div></div></div>
+<div class="chp-row chp-m2">${dots}</div><div class="chp-row chp-m2 tl-muted" style="font-size:.85rem">🟢 ${t('lgd')[0]} · 🔴 ${t('lgd')[1]} · ⚪ ${t('lgd')[2]}</div>
+<p id="chpMsg" class="tl-muted" aria-live="polite"></p><div id="chpRes"></div>`;return p}
+function nameOfShort(k){return CH[k].en}
+function setMode(m){mode=m;sv('ga_chp_mode',m);stop(true);const T1=$('chpT1'),T2=$('chpT2');if(T1)T1.classList.toggle('on',m===1);if(T2)T2.classList.toggle('on',m===2);
+ document.querySelectorAll('#chpPanel .chp-m1').forEach(e=>e.style.display=m===1?'':'none');document.querySelectorAll('#chpPanel .chp-m2').forEach(e=>e.style.display=m===2?'':'none');
+ const dg=$('chpDg'),big=$('chpBig');if(m===1){showTarget()}else{if(dg)dg.innerHTML=diagram('Em');if(big)big.innerHTML='&nbsp;';const sb=$('chpSub');if(sb)sb.textContent=''}}
+const prevMount=window.__ncrMount;
+window.__ncrMount=function(l){try{prevMount&&prevMount(l)}catch(e){}
+ if(!l||l.id!=='N1-L11')return;const d=$('lessonDetail');if(!d||$('chpPanel'))return;
+ const p=build();const h=[...d.querySelectorAll('h3')];const i=h.findIndex(x=>/Exercices pratiques|Practical exercises/i.test(x.textContent));
+ if(i>=0&&h[i+1])h[i+1].parentNode.insertBefore(p,h[i+1]);else d.appendChild(p);
+ $('chpT1').onclick=()=>setMode(1);$('chpT2').onclick=()=>setMode(2);
+ $('chpGo').onclick=()=>{if(run)stop(true);else(mode===1?startRecog():startProg()).catch(e=>{msg(t('err')+' '+(e&&e.message||e));try{cleanup()}catch(x){}})};
+ $('chpBpm').oninput=e=>{bpm=+e.target.value;$('chpBpmV').textContent=bpm;sv('ga_chp_bpm',bpm)};
+ setMode(mode)};
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&run)stop(true)});
+window.__chp={chromaFromSpectrum,classify,CH,PROG,state:()=>({running:!!run,mode,bpm})};
 })();
 </script>
 </body></html>
