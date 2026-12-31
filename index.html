@@ -1453,8 +1453,8 @@ function nextOf(){if(typeof lessons==='undefined'||!lessons.length||typeof compl
 const nx=lessons.find(l=>!completed.includes(l.id));if(!nx)return null;
 const dn=[...lessons].reverse().find(l=>completed.includes(l.id));
 return{next:true,lesson:nx.id,last:dn?dn.id:null,t:+localStorage.getItem('ga_done_t')||0}}
-function stamp(){const e=document.getElementById('verStamp');if(!e)return;if(phone()){const n=nextOf();e.textContent='Version V135'+(n&&n.last?' · '+(lg()==='en'?'last lesson completed':'dernière leçon validée')+' : '+(lessons.find(l=>l.id===n.last)||{}).order:'');return}const o=rd();
-e.textContent='Version V135'+(()=>{const n=nextOf();return n&&n.last?' · '+(lg()==='en'?'last lesson completed':'dernière leçon validée')+' : '+(lessons.find(l=>l.id===n.last)||{}).order:''})()+(o?' · '+(lg()==='en'?'saved position':'position enregistrée')+' : '+label(o)+(o.y>0?' ('+o.y+' px)':'')+' · '+ago(o.t):'')}
+function stamp(){const e=document.getElementById('verStamp');if(!e)return;if(phone()){const n=nextOf();e.textContent='Version V136'+(n&&n.last?' · '+(lg()==='en'?'last lesson completed':'dernière leçon validée')+' : '+(lessons.find(l=>l.id===n.last)||{}).order:'');return}const o=rd();
+e.textContent='Version V136'+(()=>{const n=nextOf();return n&&n.last?' · '+(lg()==='en'?'last lesson completed':'dernière leçon validée')+' : '+(lessons.find(l=>l.id===n.last)||{}).order:''})()+(o?' · '+(lg()==='en'?'saved position':'position enregistrée')+' : '+label(o)+(o.y>0?' ('+o.y+' px)':'')+' · '+ago(o.t):'')}
 stamp();setInterval(stamp,3000);
 window.__resumeSnap=snap;
 })();
@@ -2470,21 +2470,23 @@ const IV=[
  {k:'p8',s:12,c:'#f472b6',l:'8',fr:"l'octave",en:'the octave'}];
 const ROOT='#a78bfa';
 const TX={fr:{h:'🎯 Les intervalles sur le manche',
- intro:"Un intervalle, c'est la distance entre deux notes, comptée en demi-tons. Tout part d'une <b>fondamentale</b> (la note de départ, en violet). La même note existe à plusieurs endroits du manche : sur la même corde, mais aussi sur la corde voisine, plus haut ou plus bas. Trouve-les toutes !",
+ intro:"<b>Comment jouer ?</b><ol class=\"iv-ol\"><li>Le rond <b style=\"color:#a78bfa\">violet</b> est ta <b>fondamentale</b> : la note de départ.</li><li>Le jeu te demande un intervalle, par exemple la quinte = 7 demi-tons au-dessus. <b>1 case = 1 demi-ton.</b></li><li>Touche sur le manche une case qui donne cette note : compte les cases sur la même corde, ou cherche sur la corde voisine.</li><li>Il y a souvent plusieurs bonnes cases. Trouve-les toutes !</li></ol>",
+ listen:'🔊 Écouter l\'explication',stop:'⏹ Arrêter',fs:'⛶ Plein écran',fsx:'✕ Quitter le plein écran',
  leg:'Intervalles', semi:'demi-tons', root:'Fondamentale', q:'Trouve',
  ok:'Bravo ! ', ko:"Pas celle-là. Cherche une note à ", ko2:' demi-tons de la fondamentale.', again:'Cette case est déjà trouvée.',
  next:'Question suivante',show:'Montrer la réponse',ref:'Montrer les repères',refoff:'Cacher les repères',score:'Score',streak:'Série',
  kbd:'Sur le clavier',tip:"Astuce : sur la même corde, compte les cases (1 case = 1 demi-ton). Sur la corde voisine, la même note est décalée de 5 cases (4 entre Sol et Si).",
  found:'Trouvées',ans:'Voici où se trouve ',ans2:' autour de ta fondamentale.'},
  en:{h:'🎯 Intervals on the neck',
- intro:'An interval is the distance between two notes, counted in semitones. Everything starts from a <b>root</b> (the starting note, in violet). The same note exists in several places on the neck: on the same string, but also on the neighbouring string, higher or lower. Find them all!',
+ intro:'<b>How to play?</b><ol class="iv-ol"><li>The <b style="color:#a78bfa">violet</b> dot is your <b>root</b>: the starting note.</li><li>The game asks for an interval, for example the fifth = 7 semitones above. <b>1 fret = 1 semitone.</b></li><li>Tap a spot on the neck that gives that note: count the frets on the same string, or look on the neighbouring string.</li><li>There are often several right spots. Find them all!</li></ol>',
+ listen:'🔊 Listen to the explanation',stop:'⏹ Stop',fs:'⛶ Full screen',fsx:'✕ Exit full screen',
  leg:'Intervals', semi:'semitones', root:'Root', q:'Find',
  ok:'Well done! ', ko:'Not that one. Look for a note ', ko2:' semitones above the root.', again:'You already found this one.',
  next:'Next question',show:'Show the answer',ref:'Show the guides',refoff:'Hide the guides',score:'Score',streak:'Streak',
  kbd:'On the keyboard',tip:'Tip: on the same string, count the frets (1 fret = 1 semitone). On the neighbouring string, the same note is shifted by 5 frets (4 between G and B).',
  found:'Found',ans:'Here is where to find ',ans2:' around your root.'}};
 const t=k=>(TX[L()]||TX.fr)[k];
-const css=document.createElement('style');css.textContent='#ivPanel{margin:16px 0;width:100%}#ivK{margin-bottom:10px}#ivN{overflow-x:auto}#ivN .iv-svg{min-width:720px}#ivPanel h3{margin:0 0 6px}.iv-p{color:#b9c7dd;margin:6px 0}.iv-leg{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.iv-chip{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:3px 10px;font-size:.82rem;font-weight:700;color:#06131c}.iv-q{font-size:1.15rem;font-weight:800;margin:12px 0 4px}.iv-fb{min-height:1.6em;margin:4px 0;font-weight:700}.iv-fb.ok{color:#34d399}.iv-fb.ko{color:#f87171}.iv-svg{width:100%;height:auto;display:block;background:#10202f;border-radius:12px}.iv-svg .hit{cursor:pointer}.iv-bar{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0;align-items:center}.iv-b{border:1px solid #31506b;background:#17324a;color:#e9f3ff;border-radius:10px;padding:.5rem .9rem;font:inherit;font-weight:700;cursor:pointer;min-height:44px}.iv-b.pri{background:linear-gradient(135deg,#00d1ff,#6a5cff);color:#04121f;border:0}.iv-b.on{background:#22d3ee;color:#06131c}.iv-sc{margin-left:auto;color:#b9c7dd;font-weight:700}.iv-tip{font-size:.88rem;color:#9fb6cc;margin:6px 0}.iv-kt{margin:12px 0 4px;font-weight:700;color:#cfe3f7}';document.head.appendChild(css);
+const css=document.createElement('style');css.textContent='#ivPanel{margin:16px 0;width:100%}#ivK{margin-bottom:10px}.iv-ol{margin:6px 0 6px 1.2em;padding:0;color:#cfe3f7;line-height:1.5}.iv-top{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}#ivPanel.iv-fs{position:fixed;inset:0;z-index:99999;background:#0b1520;overflow:auto;padding:16px max(16px,4vw);margin:0;box-sizing:border-box}#ivPanel.iv-fs .iv-q{font-size:1.4rem}#ivPanel.iv-fs .iv-svg{min-width:900px}body.iv-lock{overflow:hidden}#ivN{overflow-x:auto}#ivN .iv-svg{min-width:720px}#ivPanel h3{margin:0 0 6px}.iv-p{color:#b9c7dd;margin:6px 0}.iv-leg{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.iv-chip{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:3px 10px;font-size:.82rem;font-weight:700;color:#06131c}.iv-q{font-size:1.15rem;font-weight:800;margin:12px 0 4px}.iv-fb{min-height:1.6em;margin:4px 0;font-weight:700}.iv-fb.ok{color:#34d399}.iv-fb.ko{color:#f87171}.iv-svg{width:100%;height:auto;display:block;background:#10202f;border-radius:12px}.iv-svg .hit{cursor:pointer}.iv-bar{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0;align-items:center}.iv-b{border:1px solid #31506b;background:#17324a;color:#e9f3ff;border-radius:10px;padding:.5rem .9rem;font:inherit;font-weight:700;cursor:pointer;min-height:44px}.iv-b.pri{background:linear-gradient(135deg,#00d1ff,#6a5cff);color:#04121f;border:0}.iv-b.on{background:#22d3ee;color:#06131c}.iv-sc{margin-left:auto;color:#b9c7dd;font-weight:700}.iv-tip{font-size:.88rem;color:#9fb6cc;margin:6px 0}.iv-kt{margin:12px 0 4px;font-weight:700;color:#cfe3f7}';document.head.appendChild(css);
 let AC=null;
 function beep(m,d){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();const f=440*Math.pow(2,(m-69)/12),n=AC.currentTime;
  [[1,.35],[2,.12],[3,.05]].forEach(([h,g])=>{const o=AC.createOscillator(),a=AC.createGain();o.type='triangle';o.frequency.value=f*h;a.gain.setValueAtTime(0,n);a.gain.linearRampToValueAtTime(g,n+.01);a.gain.exponentialRampToValueAtTime(.0008,n+(d||1.4));o.connect(a);a.connect(AC.destination);o.start(n);o.stop(n+(d||1.4)+.05)})}catch(e){}}
@@ -2516,7 +2518,7 @@ function kbdSvg(root,iv,showT){
  function keyX(m){const o=Math.floor(m/12),p=m%12;if(wn.includes(p))return (o*7+wn.indexOf(p))*kw+kw/2-1;const i=bk[p];return (o*7+i)*kw+kw*.68+kw*.31}}
 function build(){
  const p=document.createElement('section');p.id='ivPanel';
- p.innerHTML='<h3>'+t('h')+'</h3><p class="iv-p">'+t('intro')+'</p><div class="iv-leg" id="ivLeg"></div><div class="iv-q" id="ivQ"></div><div id="ivN"></div><div class="iv-fb" id="ivFb" aria-live="polite"></div><div class="iv-bar"><button class="iv-b pri" id="ivNext" type="button">'+t('next')+'</button><button class="iv-b" id="ivShow" type="button">'+t('show')+'</button><button class="iv-b" id="ivRef" type="button">'+t('ref')+'</button><span class="iv-sc" id="ivSc"></span></div><p class="iv-tip">'+t('tip')+'</p>';
+ p.innerHTML='<h3>'+t('h')+'</h3><div class="iv-top"><button class="iv-b" id="ivAud" type="button">'+t('listen')+'</button><button class="iv-b" id="ivFs" type="button">'+t('fs')+'</button></div><div class="iv-p">'+t('intro')+'</div><div class="iv-leg" id="ivLeg"></div><div class="iv-q" id="ivQ"></div><div id="ivN"></div><div class="iv-fb" id="ivFb" aria-live="polite"></div><div class="iv-bar"><button class="iv-b pri" id="ivNext" type="button">'+t('next')+'</button><button class="iv-b" id="ivShow" type="button">'+t('show')+'</button><button class="iv-b" id="ivRef" type="button">'+t('ref')+'</button><span class="iv-sc" id="ivSc"></span></div><p class="iv-tip">'+t('tip')+'</p>';
  return p}
 function init(p){
  const st={root:0,rs:0,rf:0,iv:IV[0],sc:0,tot:0,streak:0,found:[],showA:false,ref:false,done:false};
@@ -2549,6 +2551,13 @@ function init(p){
  const oldNew=newQ;$('ivNext').onclick=()=>{st.miss=false;newQ()};
  $('ivShow').onclick=()=>{st.showA=true;if(!st.done&&!st.miss){st.miss=true;st.tot++;st.streak=0}$('ivFb').textContent=t('ans')+st['iv'][L()==='en'?'en':'fr']+t('ans2');$('ivFb').className='iv-fb';draw()};
  $('ivRef').onclick=()=>{st.ref=!st.ref;draw()};
+ let au=null;const aud=$('ivAud');
+ function stopA(){try{au&&au.pause()}catch(e){}try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}au=null;aud.textContent=t('listen')}
+ aud.onclick=()=>{if(au||aud.dataset.on){stopA();delete aud.dataset.on;return}
+  aud.dataset.on=1;aud.textContent=t('stop');
+  if(L()==='en'){try{const u=new SpeechSynthesisUtterance(p.querySelector('.iv-p').innerText);u.lang='en-US';u.onend=()=>{delete aud.dataset.on;aud.textContent=t('listen')};speechSynthesis.speak(u)}catch(e){}return}
+  au=new Audio('assets/audio/fr/outil_intervalles_jeu.mp3');au.onended=()=>{au=null;delete aud.dataset.on;aud.textContent=t('listen')};au.onerror=()=>{au=null;delete aud.dataset.on;aud.textContent=t('listen')};const pr=au.play();if(pr&&pr.catch)pr.catch(()=>{au=null;delete aud.dataset.on;aud.textContent=t('listen')})};
+ $('ivFs').onclick=()=>{const on=!p.classList.contains('iv-fs');p.classList.toggle('iv-fs',on);document.body.classList.toggle('iv-lock',on);$('ivFs').textContent=on?t('fsx'):t('fs');if(on)p.scrollTop=0;else p.scrollIntoView({block:'start'})};
  st.miss=false;newQ();window.__ivState=st}
 const prevMount=window.__ncrMount;
 window.__ncrMount=function(l){try{prevMount&&prevMount(l)}catch(e){}
